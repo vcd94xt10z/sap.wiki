@@ -1,6 +1,6 @@
 Para utilizar a memória compartilhada no SAP, siga os passos.
 
-Criação da classe ROOT
+**Criação da classe ROOT**
 1) Entre na transação "SE24" e crie a classe "ZCL_SHMA_PO_ROOT1".
 2) Marque o flag "Shared-Memory-Enabled"
 3) Implemente a interface "IF_SHM_BUILD_INSTANCE"
@@ -8,8 +8,68 @@ Criação da classe ROOT
 5) Crie métodos set e get para este atributo (é obrigatório)
 6) Entre na implementação do método "IF_SHM_BUILD_INSTANCE~BUILD" e coloque um comentário qualquer dentro
 7) Ative a classe inteira
+8) Segue abaixo o código fonte da classe caso queira copiar e colar
 
-Criação da área de memória
+```abap
+class ZCL_SHMA_PO_ROOT1 definition
+  public
+  final
+  create public
+  shared memory enabled .
+
+public section.
+
+  interfaces IF_SHM_BUILD_INSTANCE .
+
+  data MD_NAME type STRING .
+
+  methods SET_NAME
+    importing
+      !ID_NAME type STRING .
+  methods GET_NAME
+    returning
+      value(RD_NAME) type STRING .
+protected section.
+private section.
+ENDCLASS.
+
+
+
+CLASS ZCL_SHMA_PO_ROOT1 IMPLEMENTATION.
+
+
+* <SIGNATURE>---------------------------------------------------------------------------------------+
+* | Instance Public Method ZCL_SHMA_PO_ROOT1->GET_NAME
+* +-------------------------------------------------------------------------------------------------+
+* | [<-()] RD_NAME                        TYPE        STRING
+* +--------------------------------------------------------------------------------------</SIGNATURE>
+method GET_NAME.
+  rd_name = me->md_name.
+endmethod.
+
+
+* <SIGNATURE>---------------------------------------------------------------------------------------+
+* | Static Public Method ZCL_SHMA_PO_ROOT1=>IF_SHM_BUILD_INSTANCE~BUILD
+* +-------------------------------------------------------------------------------------------------+
+* | [--->] INST_NAME                      TYPE        SHM_INST_NAME (default =CL_SHM_AREA=>DEFAULT_INSTANCE)
+* | [--->] INVOCATION_MODE                TYPE        SHM_CONSTR_INVOCATION_MODE (default =CL_SHM_AREA=>INVOCATION_MODE_EXPLICIT)
+* +--------------------------------------------------------------------------------------</SIGNATURE>
+method IF_SHM_BUILD_INSTANCE~BUILD.
+endmethod.
+
+
+* <SIGNATURE>---------------------------------------------------------------------------------------+
+* | Instance Public Method ZCL_SHMA_PO_ROOT1->SET_NAME
+* +-------------------------------------------------------------------------------------------------+
+* | [--->] ID_NAME                        TYPE        STRING
+* +--------------------------------------------------------------------------------------</SIGNATURE>
+method SET_NAME.
+  md_name = id_name.
+endmethod.
+ENDCLASS.
+```
+
+**Criação da área de memória**
 1) Entre na transação "SHMA"
 2) Crie a área de memória com o nome "ZCL_SHMA_PO_AREA1"
 3) Informe a root class "ZCL_SHMA_PO_ROOT1"
@@ -18,12 +78,14 @@ Criação da área de memória
 6) No campo "Area Structure" informe "Auto Start for Read Request and Every Invalidation"
 7) Salve
 
-Report para ler e gravar na área de memória
+![image](https://user-images.githubusercontent.com/1169971/154479256-d45ae5d5-e785-4b8a-8a3b-37e9da5f6553.png)
+
+**Ler / gravar na memória compartilhada**
 1) Entre na transação "SE38"
 2) Crie o report "ZTEST_SHMA"
 3) Copie e cole o código fonte abaixo
 
-```php
+```abap
 REPORT ZTEST_SHMA.
 
 SELECTION-SCREEN BEGIN OF BLOCK main WITH FRAME.
