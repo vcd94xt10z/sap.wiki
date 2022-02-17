@@ -181,5 +181,18 @@ FORM write.
 endform.
 ```
 
+Testes
+Para ver tudo funcionando, siga os passos:
+1) Execute o report "ZTEST_SHMA"
+2) Informe um nome qualquer
+3) Execute (F8)
+4) Veja que o report imprime o nome gravado anteriormente, grava o novo nome e depois imprime o nome novamente
+
+Fique a vontade para ver o código fonte, debugar, compartilhar etc. 
+Este é apenas uma simplificação do tutorial abaixo para testes mais rápidos.
+Se você for usar esse recurso de memória compartilhada, claro que você terá outros nomes de classes, área de memória, atributos etc.
+
 Tutorial resumido, adaptado e traduzido do post abaixo
 https://blogs.sap.com/2020/04/28/shared-memory-objects-transfer-data-between-abap-programs/
+
+Palavras chave: SAP, ABAP, SHMA, Memória Compartilhada
