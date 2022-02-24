@@ -3,7 +3,7 @@ Enviar Imagem
 2. Selecione "Bynary data for WebRFC applications" e pressione Enter
 3. Na tela de seleção, pressione F8
 4. Vá para o Menu "Settings > Define MIME Type"
-5. Cadastre o MIME type "image/jpeg" e a extensão "*.jfif"
+5. Cadastre o MIME type "image/jpeg" e a extensão "*.jfif". Após alguns testes, outros formatos como JPG e PNG funcionam também
 6. Clique em New
 7. Informe um nome e uma descrição simples e faça upload a imagem no formato JFIF
 
