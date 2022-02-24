@@ -16,7 +16,7 @@ DELETE FROM SEWB_SETTINGS WHERE attribute = 'WB_NEWS'.
 3. Liste o conteúdo da tabela SEWB_SETTINGS
 4. Crie um novo registro da seguinte forma:
 - Campo ATTRIBUTE "WB_PICTURE"
-- Campo VALUE "<NOME DA IMAGE CRIADA NA SMW0>"
+- Campo VALUE "NOME DA IMAGE CRIADA NA SMW0"
 5. Salve
 6. Acesse a SE80 e dê um sorriso
 
@@ -24,6 +24,6 @@ Habilitar imagem no SAP Easy Access
 1. Acesse a SM30
 2. Edite o conteúdo da tabela SSM_CUST
 3. Clique em novas entradas
-4. Informe o nome START_IMAGE, valor <NOME DA IMAGEM NA SMW0>
+4. Informe o nome START_IMAGE, valor "NOME DA IMAGEM NA SMW0"
 5. Salve
 6. Deslogue e logue novamente para ver a nova imagem e dê um sorriso
