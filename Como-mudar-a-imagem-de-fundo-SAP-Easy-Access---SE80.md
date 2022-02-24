@@ -7,12 +7,11 @@ Enviar Imagem
 6. Clique em New
 7. Informe um nome e uma descrição simples e faça upload a imagem no formato JFIF
 
-Habilitar imagem
+Habilitar imagem na SE80
 1. Crie um report simples com uma instrução abaixo e execute. Ela vai remover a página HTML da SE80
 ```abap
-DELETE FROM SEWB_SETTINGS where attribute = 'WB_NEWS'.
+DELETE FROM SEWB_SETTINGS WHERE attribute = 'WB_NEWS'.
 ```
-
 2. Entre na transação SE16
 3. Liste o conteúdo da tabela SEWB_SETTINGS
 4. Crie um novo registro da seguinte forma:
@@ -20,3 +19,11 @@ DELETE FROM SEWB_SETTINGS where attribute = 'WB_NEWS'.
 - Campo VALUE "<NOME DA IMAGE CRIADA NA SMW0>"
 5. Salve
 6. Acesse a SE80 e dê um sorriso
+
+Habilitar imagem no SAP Easy Access
+1. Acesse a SM30
+2. Edite o conteúdo da tabela SSM_CUST
+3. Clique em novas entradas
+4. Informe o nome START_IMAGE, valor <NOME DA IMAGEM NA SMW0>
+5. Salve
+6. Deslogue e logue novamente para ver a nova imagem e dê um sorriso
