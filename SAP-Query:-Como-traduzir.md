@@ -13,9 +13,4 @@
 
 ## Teste
 
-Se você testar logo em seguida, verá que ainda não esta aparecendo os textos, a única forma que conseguir fazer aparecer foi:
-
-- Acessando a transação SQ02 e gerando novamente o infoset
-- Acessando o report e ativando novamente
-- Acessando a SQ00 e executando o infoset a partir de lá
-- Esse procedimento pode ser necessário em cada ambiente que a tradução for transportada
+Acesse a transação e o texto deve esta atualizado
