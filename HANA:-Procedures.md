@@ -1,5 +1,6 @@
 ## Criar uma procedure
-Procedures devem ser criadas no repositório dentro de um pacote Z
+Procedures devem ser criadas no repositório dentro de um pacote Z, se forem criadas diretamente no console SQL,
+não irão aparecer na árvore
 
 ![image](https://user-images.githubusercontent.com/1169971/179042338-1f5f4a87-6321-4a54-93b3-19f778b8aaeb.png)
 
@@ -42,6 +43,19 @@ BEGIN
 END;
 ```
 
+Parâmetros de entrada e saída
+
+```sql
+CREATE PROCEDURE "SYSTEM"."zmain::sp_get_zmara_enabled" ( IN id_enabled BOOLEAN, OUT ET_DATA ZMARA ) 
+	LANGUAGE SQLSCRIPT
+	SQL SECURITY INVOKER 
+	--DEFAULT SCHEMA <default_schema_name>
+	READS SQL DATA AS
+BEGIN
+	ET_DATA = SELECT * FROM ZMARA WHERE enabled = :id_enabled;
+END;
+```
+
 ## Chamar uma procedure
 Para chamar uma procedure, basta abrir o console SQL e executa-la.
 
@@ -53,4 +67,10 @@ automaticamente pela IDE para exibir seu conteúdo
 
 ```sql
 CALL "zmain::sp_get_zmara"( ? )
+```
+
+Parâmetros de entrada e saída
+
+```sql
+CALL "zmain::sp_get_zmara_enabled"( false, ? )
 ```
