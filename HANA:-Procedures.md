@@ -1,4 +1,9 @@
 ## Criar uma procedure
+Procedures devem ser criadas no repositório dentro de um pacote Z
+
+![image](https://user-images.githubusercontent.com/1169971/179042338-1f5f4a87-6321-4a54-93b3-19f778b8aaeb.png)
+
+
 ```sql
 PROCEDURE "SYSTEM"."zmain::sp_get_zmara" ( OUT ET_DATA TABLE ( MATNR VARCHAR(18), MAKTX VARCHAR(255) ) ) 
 	LANGUAGE SQLSCRIPT
@@ -11,8 +16,14 @@ END;
 ```
 
 ## Chamar uma procedure
-O caracter "?" indica pode ser informado para tabelas de saída por exemplo, que será interpretado
+Para chamar uma procedure, basta abrir o console SQL e executa-la.
+
+O caractere "?" indica pode ser informado para tabelas de saída por exemplo, que será interpretado
 automaticamente pela IDE para exibir seu conteúdo
+
+![image](https://user-images.githubusercontent.com/1169971/179042472-1d4a55c0-2353-4c16-8cc7-617db3b029ec.png)
+
+
 ```sql
 CALL "zmain::sp_get_zmara"( ? )
 ```
