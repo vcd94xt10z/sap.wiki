@@ -3,9 +3,36 @@ Procedures devem ser criadas no repositório dentro de um pacote Z
 
 ![image](https://user-images.githubusercontent.com/1169971/179042338-1f5f4a87-6321-4a54-93b3-19f778b8aaeb.png)
 
+Pode-se usar uma tabela de banco de dados já existente como tipo do parâmetro
+
+```sql
+PROCEDURE "SYSTEM"."zmain::sp_get_zmara" ( OUT ET_DATA ZMARA ) 
+	LANGUAGE SQLSCRIPT
+	SQL SECURITY INVOKER 
+	--DEFAULT SCHEMA <default_schema_name>
+	READS SQL DATA AS
+BEGIN
+	ET_DATA = SELECT * FROM ZMARA;
+END;
+```
+
+Ou criar um tipo inline
 
 ```sql
 PROCEDURE "SYSTEM"."zmain::sp_get_zmara" ( OUT ET_DATA TABLE ( MATNR VARCHAR(18), MAKTX VARCHAR(255) ) ) 
+	LANGUAGE SQLSCRIPT
+	SQL SECURITY INVOKER 
+	--DEFAULT SCHEMA <default_schema_name>
+	READS SQL DATA AS
+BEGIN
+	ET_DATA = SELECT MATNR, MAKTX FROM ZMARA;
+END;
+```
+
+Ou pode usar um tipo "ZT_ZMARA"
+
+```sql
+PROCEDURE "SYSTEM"."zmain::sp_get_zmara" ( OUT ET_DATA ZT_ZMARA ) 
 	LANGUAGE SQLSCRIPT
 	SQL SECURITY INVOKER 
 	--DEFAULT SCHEMA <default_schema_name>
