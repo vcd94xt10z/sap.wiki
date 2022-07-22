@@ -18,6 +18,10 @@ select  *
  WHERE CONTAINS( MAKTX, 'tECRADO', FUZZY(0.8) )
 ```
 
+O sistema retorna o teclado mesmo escrito de forma incorreta
+
+![image](https://user-images.githubusercontent.com/1169971/180328206-7eb2bfa0-86b5-4ff1-8731-46190f88abe8.png)
+
 Use várias colunas ao mesmo tempo
 
 ```sql
@@ -34,6 +38,11 @@ select  *
  WHERE CONTAINS( *, 'tECRADO', FUZZY(0.8) )
 ```
 
-O sistema retorna o teclado mesmo escrito de forma incorreta
+Use a função score para ordenar pela pontuação
 
-![image](https://user-images.githubusercontent.com/1169971/180328206-7eb2bfa0-86b5-4ff1-8731-46190f88abe8.png)
+```sql
+select  *
+ from "SYSTEM"."ZMARA"
+ WHERE CONTAINS( MAKTX, 'tECRADO', FUZZY(0.8) )
+ORDER BY score() DESC;
+```
