@@ -46,3 +46,13 @@ select  *
  WHERE CONTAINS( MAKTX, 'tECRADO', FUZZY(0.8) )
 ORDER BY score() DESC;
 ```
+
+Exemplo com as funções score, highlighted e snippets
+
+```sql
+select  matnr AS material, maktx AS titulo, score() AS pontuacao, highlighted(maktx) AS destaque1, snippets(maktx) AS destaque2
+ from "SYSTEM"."ZMARA"
+ where CONTAINS( MAKTX, 'tECRADO', FUZZY(0.8) )
+```
+
+![image](https://user-images.githubusercontent.com/1169971/180443252-786c1330-6797-438b-914f-41b7b07dc6cb.png)
