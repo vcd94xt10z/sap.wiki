@@ -1,17 +1,21 @@
 
 ## O que é uma Attribute View?
 
-Attribute Views são views onde você pode:
+Attribute Views ou Views de Atributos são views onde você pode:
 * Fazer joins em outras tabelas
 * Definir quais campos irão aparecer na saída
 * Definir a chave da view
 * Definir Hierarquias
+* São dimensões reusáveis
+* São executadas no motor join
 
-Esse tipo de view é utilizada para modelar dados mestres.
+Seu objetivo é exibir dados mestres de uma ou mais tabelas.
 
 Elas são artefatos reusáveis e podem ser usadas em outras view como Analytic View.
 
-Para criar, clique com o direito no pacote e selecione "New" > "Attribute View"
+Prefixo padrão AT_`<nome da view>`
+
+Para criar, clique com o direito no pacote e selecione **New** > **Attribute View**
 
 ![image](https://user-images.githubusercontent.com/1169971/180839476-f5ef6d59-b835-4245-b5aa-d48c7f49649e.png)
 
@@ -28,7 +32,7 @@ Na parte de Semantics, você pode definir quais colunas são chave
 
 ![image](https://user-images.githubusercontent.com/1169971/180842150-f73ae0e9-260d-4962-97a1-fa85efe02922.png)
 
-Ao salvar e ativar, consulte os dados da view, clicando com o direito do mouse e selecionando "Data Preview"
+Ao salvar e ativar, consulte os dados da view, clicando com o direito do mouse e selecionando **Data Preview**
 
 ![image](https://user-images.githubusercontent.com/1169971/180842562-48a90cd0-6bc3-43f5-8076-774e332d01a2.png)
 
