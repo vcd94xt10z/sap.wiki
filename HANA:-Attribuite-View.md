@@ -6,12 +6,14 @@ Attribute Views ou Views de Atributos são views onde você pode:
 * Definir quais campos irão aparecer na saída
 * Definir a chave da view
 * Definir Hierarquias
+
+Outras características
 * São dimensões reusáveis
 * São executadas no motor join
 
 Seu objetivo é exibir dados mestres de uma ou mais tabelas.
 
-Elas são artefatos reusáveis e podem ser usadas em outras view como Analytic View.
+Elas são artefatos reusáveis e podem ser usadas em outras views como Analytic View.
 
 Prefixo padrão AT_`<nome da view>`
 
