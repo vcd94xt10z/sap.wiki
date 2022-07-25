@@ -20,7 +20,7 @@ No nó **Data Foundation** você deve inserir as tabelas envolvidas e configurar
 
 ![image](https://user-images.githubusercontent.com/1169971/180873378-a456c4e8-0e88-4a9a-853d-7e4b8ec0af81.png)
 
-No nó **Star join** você visualiza os campos
+No nó **Star join** é exibido todos os campos que você habilitou nas tabelas, você também pode adicionar attribuite views e fazer joins
 
 ![image](https://user-images.githubusercontent.com/1169971/180874123-ec9f2461-2c2d-4524-bdb0-3e92439a7c46.png)
 
