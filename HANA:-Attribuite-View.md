@@ -7,6 +7,8 @@ Attribute Views são views onde você pode:
 * Definir a chave da view
 * Definir Hierarquias
 
+Esse tipo de view é utilizada para modelar dados mestres.
+
 Elas são artefatos reusáveis e podem ser usadas em outras view como Analytic View.
 
 Para criar, clique com o direito no pacote e selecione "New" > "Attribute View"
