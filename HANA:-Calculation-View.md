@@ -1,0 +1,1 @@
+View utilizada para modelar tanto dados mestres como dados transacionais.
