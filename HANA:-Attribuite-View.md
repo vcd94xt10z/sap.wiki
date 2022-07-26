@@ -12,6 +12,8 @@ Outras características
 * São dimensões reusáveis
 * São executadas no motor join
 * Só podem conter campos do tipo atributo, campos mensuráveis são proibidos
+* Você pode incluir campos numéricos ou decimais para funcionarem como atributos por exemplo mas agregações são proibidas, você não
+pode por exemplo, tentar usar a função SUM, MAX etc nesses campos
 
 Seu objetivo é exibir dados mestres de uma ou mais tabelas.
 
