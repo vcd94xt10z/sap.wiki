@@ -8,7 +8,7 @@ Se uma analytic view é usada em uma instrução SQL, é obrigatório o uso de u
 
 Características
 * É uma information view
-
+* Tem que ter ao menos 1 campo do tipo atributo e 1 campo do tipo mensurável
 
 Padrão de nomenclatura, prefixo AN_'<nome>'.
 
