@@ -8,8 +8,10 @@ Attribute Views ou Views de Atributos são views onde você pode:
 * Definir Hierarquias
 
 Outras características
+* É uma Information View
 * São dimensões reusáveis
 * São executadas no motor join
+* Só podem conter campos do tipo atributo, campos mensuráveis são proibidos
 
 Seu objetivo é exibir dados mestres de uma ou mais tabelas.
 
