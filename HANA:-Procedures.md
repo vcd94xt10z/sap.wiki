@@ -69,6 +69,12 @@ automaticamente pela IDE para exibir seu conteúdo
 CALL "zmain::sp_get_zmara"( ? )
 ```
 
+Se a procedure foi criada em um schema diferente do atual, execute dessa forma
+
+```sql
+call "TRAINING"."zmain::sp_show_sales"( ? )
+```
+
 Parâmetros de entrada e saída
 
 ```sql
