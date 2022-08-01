@@ -47,7 +47,7 @@ CREATE OBJECT lo_sql
     con_ref = lo_con.
 
 * create SQL statement
-lv_sql = |CALL _SYS_BIC."zmain.demo/SP_TESTE"( { pv_number } ) WITH OVERVIEW|.
+lv_sql = |CALL _SYS_BIC."zmain.demo/SP_TESTE"( { pv_number }, null, null ) WITH OVERVIEW|.
 
 * Execute Query
 lo_result = lo_sql->execute_query( lv_sql ).
