@@ -1,5 +1,9 @@
-CDS View é uma nova forma de criar uma view com mais flexibilidade do que uma view convencional.
+Code Data Services (CDS) View é uma nova forma de criar uma view com mais flexibilidade do que uma view convencional.
 
-Ela pode ser criada apenas no Eclipse e é independente de Banco de Dados.
+Características 
+* Pode ser criada apenas no Eclipse
+* É independente de Banco de Dados
+* Suporta anotações a nível de tabela, de campo etc.
+* Suporta joins, unions, agregações, associações etc.
+* Pode ser mapeada como se fosse uma view convencional, podendo ser usada no código ABAP
 
-Ao criar uma CDS View, você deve definir qual o nome da view que será criada no dicionário para ser usada nos programas ABAP.
