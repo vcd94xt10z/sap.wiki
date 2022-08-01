@@ -63,3 +63,18 @@ CATCH cx_sql_exception INTO lx_sql_exc. " Exception Class for SQL Error
   MESSAGE lv_text TYPE 'E'.
 ENDTRY.
 ```
+
+Exemplo com input parâmeter
+
+```abap
+
+...
+
+lv_sql = |SELECT ID, NAME | &&
+         |FROM _SYS_BIC."zmain.demo/CA_CUSTOMER" | &&
+         |('PLACEHOLDER'=('$$MY_PARAM$$','{ sy-datum }')) | &&
+         |WHERE MANDT = { sy-mandt } |.
+
+...
+
+```
