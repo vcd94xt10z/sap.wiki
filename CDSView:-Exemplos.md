@@ -1,6 +1,6 @@
 Core Data Services View ou CDS View, são Views criadas na camada ABAP para modelagem de dados.
 
-## Consulta simples
+## Consulta
 
 ```sql
 @AbapCatalog.sqlViewName: 'ZV_MEUS_VOOS'
@@ -18,7 +18,7 @@ define view ZCDS_MEUS_VOOS as select from sbook {
 }
 ```
 
-## Consulta com join
+## Joins
 
 ```sql
 @AbapCatalog.sqlViewName: 'ZV_MEUS_VOOS'
@@ -37,7 +37,7 @@ join sflight on sflight.carrid = sbook.carrid and sflight.connid = sbook.connid
 }
 ```
 
-## Consulta com associação
+## Associações
 
 Uma associação é nada mais do que um join por demanda. A tabela da associação não será realmente acessada até que algum campo seja necessário.
 
@@ -58,7 +58,7 @@ association [1] to scustom as Customer on $projection.customid = Customer.id
 }
 ```
 
-## Acessando dados de uma associação de outra CDS View
+## Acesso via associação
 
 ```sql
 @AbapCatalog.sqlViewName: 'ZV_PASS_VOO'
@@ -77,7 +77,7 @@ select from ZCDS_MEUS_VOOS
 }
 ```
 
-## Usando expressões
+## Expressões
 
 ```sql
 @AbapCatalog.sqlViewName: 'ZV_EXPRESSOES'
@@ -90,16 +90,28 @@ define view ZCDS_EXPRESSOES as select from sflight {
     key carrid as Carrid,
     key connid as Connid,
     key fldate as Fldate,
-    price as Price,
-    currency as Currency,
-    planetype as Planetype,
     seatsmax as Seatsmax,
     seatsocc as Seatsocc,
-    paymentsum as Paymentsum,
-    seatsmax_b as SeatsmaxB,
-    seatsocc_b as SeatsoccB,
-    seatsmax_f as SeatsmaxF,
-    seatsocc_f as SeatsoccF,
     (seatsmax - seatsocc) as Seatsavail
 }
+```
+
+## Variáveis de Sessão
+
+```sql
+@AbapCatalog.sqlViewName: 'ZV_SESSVAR'
+@AbapCatalog.compiler.compareFilter: true
+@AbapCatalog.preserveKey: true
+@AccessControl.authorizationCheck: #CHECK
+@EndUserText.label: 'Variáveis de Sessão'
+define view ZCDS_SESSIONVAR as select from sflight {
+    key mandt as Mandt,
+    key carrid as Carrid,
+    key connid as Connid,
+    key fldate as Fldate,
+    seatsmax as Seatsmax,
+    seatsocc as Seatsocc,
+    (seatsmax - seatsocc) as Seatsavail
+}
+where fldate < $session.system_date
 ```
