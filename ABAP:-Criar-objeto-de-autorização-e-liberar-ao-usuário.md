@@ -49,10 +49,31 @@ Marque as atividades e salve
 
 ## Liberar objeto ao usuário
 
-* Entre na transação SU01 do usuário que deseja liberar
-* Copie o nome de uma função que deseja vincular a autorização ou crie uma nova função
-* Entre na transação PFCG e modifique a função
-* Inclua o objeto de autorização criado e salve
+Entre na transação SU01 do usuário que deseja liberar
+
+![image](https://user-images.githubusercontent.com/1169971/182642808-47944a71-72ff-4321-9062-926e5f90fb8b.png)
+
+Na aba "Fnçs" ou "Funções", copie uma função que deseja atribuir o objeto
+
+![image](https://user-images.githubusercontent.com/1169971/182642916-a194e9fd-334e-45c1-a98f-74d22633b35a.png)
+
+Entre na transação PFCG e modifique a função
+
+![image](https://user-images.githubusercontent.com/1169971/182642662-bdd41439-ed20-4862-b24a-f012a2b6d07d.png)
+
+Na aba Autorizações, clique em Modificar dados de autorização
+
+![image](https://user-images.githubusercontent.com/1169971/182643433-278234ed-d50b-40a7-a28b-d459c65af1f9.png)
+
+![image](https://user-images.githubusercontent.com/1169971/182643540-f35d43a8-c0f1-42a6-839e-8f4f8a7e4b3c.png)
+
+Siga os passos
+
+![image](https://user-images.githubusercontent.com/1169971/182643707-1bcd4475-e45b-4a34-96b0-3d1a772c0277.png)
+
+Escolha as atividades permitidas, salve e gere
+
+![image](https://user-images.githubusercontent.com/1169971/182644185-11e85880-af3c-4a73-91e4-bf19c5275cc6.png)
 
 ## Como inserir o objeto no código ABAP para validar
 
