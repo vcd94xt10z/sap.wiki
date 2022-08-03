@@ -39,8 +39,7 @@ join sflight on sflight.carrid = sbook.carrid and sflight.connid = sbook.connid
 
 ## Consulta com associação
 
-Uma associação é nada mais do que uma forma de deixar "avisado" de que quem consumir a CDS View, pode navegar e acessar
-campos de outras tabelas.
+Uma associação é nada mais do que um join por demanda. A tabela da associação não será realmente acessada até que algum campo seja necessário.
 
 ```sql
 @AbapCatalog.sqlViewName: 'ZV_MEUS_VOOS'
@@ -49,16 +48,31 @@ campos de outras tabelas.
 @AccessControl.authorizationCheck: #CHECK
 @EndUserText.label: 'Exibe informações dos voos de um cliente'
 define view ZCDS_MEUS_VOOS as select from sbook 
-join sflight on sflight.carrid = sbook.carrid and sflight.connid = sbook.connid
-join scustom on scustom.id = sbook.customid
-association [1..1] to scustom as Customer on $projection.customid = Customer.id
+association [1] to scustom as Customer on $projection.customid = Customer.id
 {
     sbook.carrid as Companhia_ID,
     sbook.connid as Conexao_ID,
     sbook.fldate as Data_Voo,
     sbook.customid as Cliente_ID,
-    scustom.name as Cliente_Nome,
-    sflight.price as Preco_Voo,
-    Customer
+    Customer 
+}
+```
+
+## Acessando dados de uma associação de outra CDS View
+
+```sql
+@AbapCatalog.sqlViewName: 'ZV_PASS_VOO'
+@AbapCatalog.compiler.compareFilter: true
+@AbapCatalog.preserveKey: true
+@AccessControl.authorizationCheck: #CHECK
+@EndUserText.label: 'Exibe os passageiros de um voo'
+define view ZCDS_PASSAGEIROS_VOO as 
+select from ZCDS_MEUS_VOOS
+{
+    Companhia_ID,
+    Conexao_ID,
+    Data_Voo,
+    Cliente_ID,
+    Customer.name
 }
 ```
