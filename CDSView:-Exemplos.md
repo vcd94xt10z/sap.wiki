@@ -115,3 +115,71 @@ define view ZCDS_SESSIONVAR as select from sflight {
 }
 where fldate < $session.system_date
 ```
+
+## Extensões
+
+```sql
+@AbapCatalog.sqlViewAppendName: 'ZV_EXTENSOES'
+@EndUserText.label: 'Extensões'
+extend view ZCDS_EXPRESSOES with ZCDS_EXTENSOES {
+    (sflight.seatsmax_b - sflight.seatsocc_b ) as Seatsocc_B
+}
+```
+
+## Parâmetros
+
+```sql
+@AbapCatalog.sqlViewName: 'ZV_PARAMS'
+@AbapCatalog.compiler.compareFilter: true
+@AbapCatalog.preserveKey: true
+@AccessControl.authorizationCheck: #CHECK
+@EndUserText.label: 'Parâmetros'
+define view ZCDS_PARAMS
+    with parameters in_price : abap.dec(18, 2)
+as select from sflight {
+    key mandt as Mandt,
+    key carrid as Carrid,
+    key connid as Connid,
+    key fldate as Fldate,
+    price,
+    seatsmax as Seatsmax,
+    seatsocc as Seatsocc,
+    (seatsmax - seatsocc) as Seatsavail
+}
+where price <= :in_price
+```
+
+## OData
+
+```sql
+@AbapCatalog.sqlViewName: 'ZV_SESSVAR'
+@AbapCatalog.compiler.compareFilter: true
+@AbapCatalog.preserveKey: true
+@AccessControl.authorizationCheck: #CHECK
+@EndUserText.label: 'Variáveis de Sessão'
+@OData.publish: true
+define view ZCDS_SESSIONVAR as select from sflight {
+    key mandt as Mandt,
+    key carrid as Carrid,
+    key connid as Connid,
+    key fldate as Fldate,
+    seatsmax as Seatsmax,
+    seatsocc as Seatsocc,
+    (seatsmax - seatsocc) as Seatsavail
+}
+where fldate < $session.system_date
+```
+
+Siga os passos:
+* Transaction /n/IWFND/MAINT_SERVICE
+* Add Service
+* System Alias: Local
+* External Service Name: Cole aqui o nome da sua CDS View + _CDS, exemplo ZCDS_SESSIONVAR_CDS
+* Hit Enter
+* Add Selected Services
+* Salve
+
+Após esses passos, o serviço estará disponível para consumo, exemplo
+```
+/sap/opu/odata/sap/ZCDS_SESSIONVAR_CDS/ZCDS_SESSIONVAR
+```
