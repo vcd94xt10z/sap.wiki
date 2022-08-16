@@ -5,15 +5,48 @@ Você vai precisar das classes abaixo (o código se encontra no final do texto):
 
 ## Como usar
 
-* Crie as variáveis no include top
-* Crie uma tela e insira o container 
-* Instanciar o objeto do ALV no evento LOAD-OF-PROGRAM
-* Implementar o eventos da tela PAI E PBO
+* Include TOP: Crie as variáveis
+* Include LOP (Load-OF-PROGRAM): Instancia o ALV
+* Include E01: Implementar o eventos da tela PAI e PBO
+* Screen: Crie uma tela e insira o container 
+* Include SCR: Chame a tela que criou
+* Status GUI: Crie um status GUI para definir os botões
+
+## Include Top
 
 ```abap
 CLASS zcl_alv DEFINITION DEFERRED.
 
 DATA: go_alv TYPE REF TO zcl_alv.
+```
+
+## Load of Program
+
+```abap
+LOAD-OF-PROGRAM.
+  go_alv = new zcl_alv(
+    id_container_name = 'ALV_9000'
+    id_tablename      = 'gt_alv'
+  ).
+```
+
+## Eventos de Tela
+
+```abap
+MODULE pbo_9000 OUTPUT.
+  SET PF-STATUS 'DEFAULT'.
+  SET TITLEBAR 'DEFAULT'.
+  go_alv->callme_in_pbo( ).
+ENDMODULE.
+
+MODULE pai_9000 INPUT.
+  CASE sy-ucomm.
+    WHEN 'BACK' OR 'UP' OR 'CANCEL'.
+      LEAVE TO SCREEN 0.
+    WHEN 'BDC'.
+      MESSAGE 'HLLO' TYPE 'I'.
+  ENDCASE.
+ENDMODULE.
 ```
 
 ## Classe de exceção
@@ -1045,6 +1078,23 @@ CLASS zcl_alv DEFINITION
 ENDCLASS.
 CLASS zcl_alv IMPLEMENTATION.
   METHOD fill_fieldcat.
+    DATA: ls_fieldcat LIKE LINE OF mt_fieldcat.
+
+    CLEAR mt_fieldcat.
+
+    CLEAR ls_fieldcat.
+    ls_fieldcat-fieldname = 'KUNNR'.
+    ls_fieldcat-scrtext_s = 'Codigo'.
+    ls_fieldcat-key       = 'X'.
+    ls_fieldcat-just      = 'C'.
+    APPEND ls_fieldcat TO mt_fieldcat.
+
+    CLEAR ls_fieldcat.
+    ls_fieldcat-fieldname = 'NAME1'.
+    ls_fieldcat-scrtext_s = 'Nome'.
+    ls_fieldcat-outputlen = 35.
+    ls_fieldcat-just      = 'L'.
+    APPEND ls_fieldcat TO mt_fieldcat.
   ENDMETHOD.
   METHOD fill_layout.
   ENDMETHOD.
