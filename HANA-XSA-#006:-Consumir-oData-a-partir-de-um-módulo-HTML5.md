@@ -16,5 +16,7 @@ Modifique o arquivo mta.yaml
 
 ![image](https://user-images.githubusercontent.com/1169971/186570354-5a6d64dd-3bc8-4a88-b66f-de746ff74682.png)
 
+Rode novamente o módulo e veja o resultado
 
+![image](https://user-images.githubusercontent.com/1169971/186570634-085c35b0-a057-4dc6-86aa-2d9326cb4ead.png)
 
