@@ -1,5 +1,7 @@
 ## Criando o projeto
 
+**ATENÇÃO** Utilize o usuário XSA_ADMIN ou um usuário com as permissões para desenvolver as aplicações! Caso o usuário não tenha as permissões adequadas, algumas opções podem não aparecer ou não funcionar.
+
 Abra a Web IDE do SAP HANA XSA
 
 ![image](https://user-images.githubusercontent.com/1169971/186558217-85740645-3eb2-48e4-b457-ceaf2f6fa1c7.png)
