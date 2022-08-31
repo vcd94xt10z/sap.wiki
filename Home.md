@@ -6,6 +6,7 @@ Aqui você encontra documentação de vários procedimentos sobre SAP, ABAP, Fio
 
 ### Pendências
 
+* Configurar o Fiori Launchpad
 
 * Fazer projeto SAPUI5 com serviço odata como default model no manifest e testar as operações de crud, inclusive filtros
 
