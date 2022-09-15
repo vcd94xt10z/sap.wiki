@@ -1,4 +1,14 @@
-Se você criou uma attribute view e não consegue ver os dados por falta de permissão, siga os passos:
+Se você criou uma view e não consegue ver os dados por falta de permissão, siga os passos.
+
+# Procedimento via comando SQL
+
+O comando abaixo libera SELECT em todos os objetos para o usuário _SYS_REPO
+
+```sql
+GRANT SELECT ON SCHEMA "MEU_SCHEMA" TO _SYS_REPO WITH GRANT OPTION;
+```
+
+# Procedimento via editor visual
 
 - Com o usuário administrador, edite as permissões do usuário _SYS_REPO
 - Na ABA "Object Privileges", adicione as tabelas que a view utiliza
