@@ -1,5 +1,5 @@
 ```sql
- 
+  
  /********* Begin Procedure Script ************/ 
  BEGIN 
  	  DECLARE ld_year  INTEGER DEFAULT 0;
@@ -29,7 +29,7 @@
  	  ld_index = 0;
   	  
   	  WHILE :ld_index BETWEEN 0 AND ld_times DO
-    	  ld_date = CONCAT(CONCAT(ld_year,+'-'),ld_month);
+    	  ld_date = CONCAT(CONCAT(ld_year,+'-'),LPAD(ld_month,2,'0'));
   	  	lt_data = (SELECT ano_mes FROM :lt_data) UNION (SELECT :ld_date AS ano_mes FROM DUMMY);
   	  
   	  	ld_month = ld_month + 1;
@@ -44,5 +44,4 @@
  	 var_out = SELECT ano_mes FROM :lt_data;
 
 END /********* End Procedure Script ************/
-
 ```
