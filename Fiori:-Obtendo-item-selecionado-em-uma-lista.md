@@ -1,11 +1,11 @@
 Na sua XML view, indique um evento no tag
 
 ```html
-press="onDetalhes"
+<minhalista press="onDetalhes">
 ```
 Na sua classe controller, trate o evento conforme exemplo
 
-```html
+```javascript
 onDetalhes: function (oEvent) {
   var oSource = oEvent.getSource();
   var oContext = oSource.getBindingContext("meuModel");
