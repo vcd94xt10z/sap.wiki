@@ -1,0 +1,1 @@
+Caso não consiga encontrar o infoset e o grupo de usuário, use a função "RSAQ_DECODE_REPORT_NAME" para extrair esses dados
