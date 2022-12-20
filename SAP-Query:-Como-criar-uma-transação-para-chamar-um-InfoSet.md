@@ -22,3 +22,5 @@ D_SREPOVARI-EXTDREPORT	ZMM_MEU_INFOSET
 Ao salvar a transação, atribua uma request. Lembrando que o InfoSet também deve ir para a request.
 
 Esse procedimento garante que a sua transação vai funcionar em qualquer ambiente que for transportada, pois o programa será gerado no ambiente.
+
+Alguns clientes colocam na transação o report gerado "AQZZZMM=========ZMM_MEU_INFOSET" mas isso é errado pois cada ambiente pode gerar o report com nome diferente. 
