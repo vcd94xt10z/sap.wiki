@@ -1,5 +1,9 @@
 A transação ATC aponta os objetos que precisam ser analisados e caso necessário, ajustados para funcionarem no S4/HANA. Em muitos casos, não é necessário nenhum ajuste, você pode apenas inserir um pseudo comentário no código fonte, na linha onde a instrução com problema esta para que o ATC não liste novamente o objeto na próxima verificação.
 
+## Transações
+- OMSL: Exibe quantas casas o material vai trabalhar, mesmo com 40 caracteres
+- FLETS: Exibe se no sistema esta ativado a extensão dos materiais e outros campos
+
 ## Correções Semi Automáticas
 Se você rodar o ATC no SAP GUI, não terá nenhuma assistência para fazer os ajustes, tudo deverá ser manual. Agora se você usar o Eclipse e rodar o ATC no objeto desejado, ele tem uma opção de "Quick Fix" que te diz como substituir o código. Nem todo o objeto tem esse recurso.
 
