@@ -11,6 +11,31 @@ Se você rodar o ATC no SAP GUI, não terá nenhuma assistência para fazer os a
 - O campo matnr aumentou de 18 para 40: Nesse caso, se atende a função de conversão CONVERSION_EXIT_MATN1_INPUT ainda funciona com 18 casas, parece que isso pode ser configurado no sistema.
 - Substituição de várias tabelas standard: Algumas tabelas não serão utilizadas, por exemplo, VBUK, VBUP. Sempre olhe a nota indicada para saber se existe uma view substituta ou uma função que retorna os dados da tabela.
 
+## Como ignorar falso positivos
+Na maior parte dos casos, você não vai precisar alterar nada no código fonte. Para que a transação ATC não pegue o mesmo objeto novamente, você pode usar esses exemplos:
+
+```abap
+* Esse é o exemplo mais clássico, basta adicionar um comentário no final de acordo com o padrão
+* o código 123 seria o número da nota
+SELECT * FROM TAB1 INTO TABLE lt_tab1. "#EC CI_USAGE_OK[123]
+```
+
+```abap
+* Aqui já existe uma nota 123 e você precisa adicionar outra nota 456, basta quebrar o comando em mais de uma linha
+
+* antes
+READ TABLE lt_abc INDEX 1. "#EC CI_USAGE_OK[123]
+
+* depois
+READ TABLE lt_abc "#EC CI_USAGE_OK[123]
+INDEX 1.          "#EC CI_USAGE_OK[456]
+```
+
+```abap
+* Caso tenha muitas notas, você pode usar nesse padrão
+READ TABLE lt_abc INDEX 1. "#EC CI_USAGE_OK[]
+```
+
 ### Algumas notas que podem te ajudar no ATC
 - https://launchpad.support.sap.com/#/notes/2436688
 - https://launchpad.support.sap.com/#/notes/2866977
