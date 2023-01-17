@@ -41,5 +41,7 @@ READ TABLE lt_abc INDEX 1. "#EC CI_USAGE_OK[]
 - https://launchpad.support.sap.com/#/notes/2866977
 
 ### Blogs
+- https://blogs.sap.com/2022/03/31/handling-of-select-statements-on-simplified-tables-during-s-4-hana-conversion/
 - https://blogs.sap.com/2017/02/15/sap-s4hana-system-conversion-custom-code-adaptation-process/
 - https://blogs.sap.com/2018/10/02/semi-automatic-custom-code-adaptation-after-sap-s4hana-system-conversion/
+- https://blogs.sap.com/2020/07/15/how-to-find-which-transaction-code-that-is-replaced-by-a-new-transaction-code-in-sap-s-4-hana/
