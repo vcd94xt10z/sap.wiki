@@ -11,6 +11,10 @@ Se você rodar o ATC no SAP GUI, não terá nenhuma assistência para fazer os a
 - O campo matnr aumentou de 18 para 40: Nesse caso, se atende a função de conversão CONVERSION_EXIT_MATN1_INPUT ainda funciona com 18 casas, parece que isso pode ser configurado no sistema.
 - Substituição de várias tabelas standard: Algumas tabelas não serão utilizadas, por exemplo, VBUK, VBUP. Sempre olhe a nota indicada para saber se existe uma view substituta ou uma função que retorna os dados da tabela.
 
+# Obter partnerid pelo cliente/fornecedor
+- View CVI_CUST_LINK-PARTNER_GUID -> BUT000-PARTNER_GUID
+- View CVI_VEND_LINK-PARTNER_GUID -> BUT000-PARTNER_GUID
+
 ## Como ignorar falso positivos
 Na maior parte dos casos, você não vai precisar alterar nada no código fonte. Para que a transação ATC não pegue o mesmo objeto novamente, você pode usar esses exemplos:
 
