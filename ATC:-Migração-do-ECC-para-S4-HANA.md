@@ -1,5 +1,11 @@
 A transação ATC aponta os objetos que precisam ser analisados e caso necessário, ajustados para funcionarem no S4/HANA. Em muitos casos, não é necessário nenhum ajuste, você pode apenas inserir um pseudo comentário no código fonte, na linha onde a instrução com problema esta para que o ATC não liste novamente o objeto na próxima verificação.
 
+## Principais problemas
+- Tabelas Substituídas: Muitas tabelas foram substituídas por outras
+- Batch Input: Muitas transações não existem mais ou foram modificadas, quebrando os batch inputs
+- Mudança de tamanho de campos: Campos foram aumentados
+- BAPIs Substituídas
+
 ## Transações
 - OMSL: Exibe quantas casas o material vai trabalhar, mesmo com 40 caracteres
 - FLETS: Exibe se no sistema esta ativado a extensão dos materiais e outros campos
