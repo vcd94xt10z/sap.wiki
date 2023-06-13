@@ -15,5 +15,11 @@ Crie uma role collection "CPI" e adicione:
 - MessagingSend
 - Salve
 
-Vincule a Role collection "CPI" a seu usuário e todas que comecem com "PI_"
+Vincule a Role Collection "CPI" a seu usuário e todas que comecem com "PI_"
 Salve
+
+Instances and Subscriptions
+Crie uma instância "Process Integration Runtime"
+Depois entre e cadastre uma Service Key, para gerar clientid e clientsecret
+
+Quando for fazer deploy, na primeira vez, pode ser que dê erros, aguarde pelo menos umas 3 horas e tente novamente.
