@@ -23,3 +23,7 @@ Crie uma instância "Process Integration Runtime"
 Depois entre e cadastre uma Service Key, para gerar clientid e clientsecret
 
 Quando for fazer deploy, na primeira vez, pode ser que dê erros, aguarde pelo menos umas 3 horas e tente novamente.
+
+Transações uteis no SOAMANAGER: 
+- SRT_ELOG: Log de erros
+- srt_util: Monitor
