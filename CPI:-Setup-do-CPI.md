@@ -15,4 +15,5 @@ Crie uma role collection "CPI" e adicione:
 - MessagingSend
 - Salve
 
-Vincule a Role collection a seu usuário
+Vincule a Role collection "CPI" a seu usuário e todas que comecem com "PI_"
+Salve
