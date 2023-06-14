@@ -32,5 +32,9 @@ Acesse a transação SOAMANAGER
 * Message ID Protocol: SAP Message ID
 * Data Transfer Score: Basic Data Transfer
 * Finish
+* Você pode testar a conexão com a URL do serviço clicando no botão de teste ou ping. 
+Caso você receba o erro ICM_HTTP_HOST_UNKNOW, informe o BASIS sobre o problema.
 
 
+Pronto, agora você pode testar na SE80, encontrando o service consumer e executando. 
+Ele vai pedir a porta lógica e o XML que você pode modificar antes de executar.
