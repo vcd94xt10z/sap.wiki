@@ -1,3 +1,5 @@
+# Parte SAP
+
 Crie uma função de acordo com a sua necessidade e habilite as chamadas remotas
 
 Na SE80, clique com o direito na função -> Criar -> Enterprise Service
@@ -36,6 +38,25 @@ Após salvar, marque a linha e clique em "Exibir detalhes" para ver a URL do ser
 
 ![image](https://github.com/vcd94xt10z/sap/assets/1169971/f0f61dd7-d52d-4bb5-9cfd-c260c1ccd39d)
 
+# Parte CPI
+
+Entre no BTP, na sub conta, confirme que ela esta conectada no cloud conector
+
+![image](https://github.com/vcd94xt10z/sap/assets/1169971/d7e5a494-72e4-4b62-9315-ebb9ddd99523)
+
+Informe os dados:
+* URL do serviço trocando o hostname/ip pelo hostname/ip virtual do cloud connector
+* ProxyType: On Premise
+* Location ID: Campo informado no cloud connector
+
+![image](https://github.com/vcd94xt10z/sap/assets/1169971/f8091b08-44e2-4036-8bab-a0a4d067af73)
+
+Informe aqui o tipo de autenticação e usuário (que deve ser cadastrado no "Manage Security Material")
+
+Pronto! Basta salvar e publicar que quando o CPI precisar se conectar no ambiente SAP, vai fazer isso usando o cloud connector.
+
+
+![image](https://github.com/vcd94xt10z/sap/assets/1169971/ad7090f2-0e59-48cf-a565-036fe346c809)
 
 
  
