@@ -19,4 +19,18 @@ Clique com o direito no pacote Create -> Enterprise Service
 * Selecione uma request ou objeto local, informe um prefixo, exemplo ZCL_
 * Completar
 
+O SAP vai criar o serviço e uma classe com métodos para usar o serviço no ABAP, ative tudo.
+
+Acesse a transação SOAMANAGER
+* Aba Service Administration > Web Service Configuration
+* No filtro, informe o nome da classe gerada, exemplo ZCL_CO_CALCULATOR_SOAP e aperte ENTER
+* Clique no nome da classe retornada no resultado
+* Clique em Criar > Manual Configuration
+* Nome da porta lógica: exemplo "CPI_DEV"
+* Informe o usuário e senha se houver
+* Informe a URL completa do serviço a ser consumido, exemplo https://5cc0d326trial.it-cpitrial06-rt.cfapps.us10-001.hana.ondemand.com/cxf/test02
+* Message ID Protocol: SAP Message ID
+* Data Transfer Score: Basic Data Transfer
+* Finish
+
 
