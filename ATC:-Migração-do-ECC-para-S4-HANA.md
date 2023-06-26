@@ -6,6 +6,11 @@ A transação ATC aponta os objetos que precisam ser analisados e caso necessár
 - Mudança de tamanho de campos: Campos foram aumentados
 - BAPIs Substituídas
 
+# Troca de tabelas
+- KONV => PRCD_ELEMENTS
+- VBUK/VBUP excluídas, campos incorporados nas tabelas de SD VBAK, VBAP, LIKP etc
+- VBRK/VBRP tem campo DRAFT para rascunho de um App Fiori, basta passar space nos SELECTs (CDS Views equivalentes V_VBUK_CDS e V_VBUP_CDS)
+
 ## Transações
 - ATC: Workbench do ATC, permite rodar verificações, monitorar execuções, administrar resultados etc
 - OMSL: Exibe quantas casas o material vai trabalhar, mesmo com 40 caracteres
