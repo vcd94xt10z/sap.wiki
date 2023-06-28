@@ -12,7 +12,7 @@ Segundo a nota "A select on the database table KONV is also no longer possible s
 
 # Campos append Z
 
-Segunda a nota, se você tinha colocado campos Z na KONV, você deve colocar também na estrutura PRCS_ELEMENTS_DATA, não coloque apends diretamente na PRCD_ELEMENTS.
+Segunda a nota, se você tinha colocado campos Z na KONV, você deve colocar também na estrutura PRCS_ELEMENTS_DATA e MMQTNPRICING_D, não coloque apends diretamente na PRCD_ELEMENTS.
 
 # SELECT (sem API)
 Use a tabela PRCD_ELEMENTS ou CDS View V_KONV
