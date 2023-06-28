@@ -4,6 +4,8 @@ A tabela KONV foi substituída pela PRCD_ELEMENTS no S4/HANA. Atualizações dir
 
 A KONV não tem mais dados!
 
+Nos programas Z que executam select na KONV, substitua pela V_KONV para garantir a compatibilidade, pois a PRCD_ELEMENTS pode ter diferenças.
+
 Mais informações, consulte a nota https://me.sap.com/notes/0002220005
 
 # KONV não tem mais dados!
