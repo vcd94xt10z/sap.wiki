@@ -16,7 +16,7 @@ Algumas tabelas foram substituídas mas não foram excluídas do sistema. Não q
 # CDS para acessar dados igual a tabela antiga
 - VBUK -> V_VBUK_CDS
 - VBUP -> V_VBUP_CDS
-- KONV -> V_KONV
+- KONV -> V_KONV ou V_KONV_CDS
 
 ## Transações
 - ATC: Workbench do ATC, permite rodar verificações, monitorar execuções, administrar resultados etc
