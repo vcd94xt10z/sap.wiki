@@ -1,5 +1,7 @@
 A transação ATC aponta os objetos que precisam ser analisados e caso necessário, ajustados para funcionarem no S4/HANA. Em muitos casos, não é necessário nenhum ajuste, você pode apenas inserir um pseudo comentário no código fonte, na linha onde a instrução com problema esta para que o ATC não liste novamente o objeto na próxima verificação.
 
+Algumas tabelas foram substituídas mas não foram excluídas do sistema. Não quer dizer que você pode continuar usando a tabela antiga só porque ela existe. Em muitos casos, a SAP manteve apenas para que os programas e outros objetos usem o tipo mas não podem ser usadas para operações como SELECT, INSERT, UPDATE e DELETE.
+
 ## Principais problemas
 - Tabelas Substituídas: Muitas tabelas foram substituídas por outras
 - Batch Input: Muitas transações não existem mais ou foram modificadas, quebrando os batch inputs
