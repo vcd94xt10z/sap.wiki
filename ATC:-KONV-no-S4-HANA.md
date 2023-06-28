@@ -6,6 +6,10 @@ A KONV não tem mais dados!
 
 Mais informações, consulte a nota https://me.sap.com/notes/0002220005
 
+# KONV não tem mais dados!
+
+Segundo a nota "A select on the database table KONV is also no longer possible since it would not contain any data."
+
 # SELECT (sem API)
 Use a tabela PRCD_ELEMENTS ou CDS View V_KONV
 
@@ -35,6 +39,9 @@ Nenhum manual ou nota foi encontrado, provavelmente não é possível criar manu
 # UPDATE
 
 ```abap
+
+* Atenção! Segundo a nota, você deve chamar o método de deletar antes de atualizar os dados!
+
 DATA: lt_konv TYPE STANDARD TABLE OF konv.
 DATA: ls_konv TYPE konv.
 
