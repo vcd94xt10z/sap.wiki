@@ -20,6 +20,10 @@ Algumas tabelas foram substituídas mas não foram excluídas do sistema. Não q
 - MARD -> NSDM_V_MARD 
 
 # Sobre BSEG e ACDOCA
+
+Em resumo, a tabela BSEG foi substituída pela ACDOCA na maior parte dos casos, mas ela ainda existe no S4/HANA como tabela transparente. A ação padrão
+é colocar pseudo-comentário e ajustar casos for necessário nos testes.
+
 https://blogs.sap.com/2020/09/23/get-to-know-me-fully-bseg-s-4-hana/
 
 ## Transações
