@@ -17,6 +17,7 @@ Algumas tabelas foram substituídas mas não foram excluídas do sistema. Não q
 - VBUK -> V_VBUK_CDS
 - VBUP -> V_VBUP_CDS
 - KONV -> V_KONV ou V_KONV_CDS
+- MARD -> NSDM_V_MARD 
 
 ## Transações
 - ATC: Workbench do ATC, permite rodar verificações, monitorar execuções, administrar resultados etc
