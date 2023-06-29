@@ -19,6 +19,9 @@ Algumas tabelas foram substituídas mas não foram excluídas do sistema. Não q
 - KONV -> V_KONV ou V_KONV_CDS
 - MARD -> NSDM_V_MARD 
 
+# Sobre BSEG e ACDOCA
+https://blogs.sap.com/2020/09/23/get-to-know-me-fully-bseg-s-4-hana/
+
 ## Transações
 - ATC: Workbench do ATC, permite rodar verificações, monitorar execuções, administrar resultados etc
 - OMSL: Exibe quantas casas o material vai trabalhar, mesmo com 40 caracteres
