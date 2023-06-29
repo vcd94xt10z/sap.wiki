@@ -51,7 +51,7 @@ DATA: lt_bseg_result TYPE TABLE OF bseg.
 
   CALL FUNCTION 'FAGL_GET_BSEG_FOR_ALL_ENTRIES'
     EXPORTING
-      i_where_clause     = | BUKRS EQ t_ekko-bukrs AND belnr eq p_belnr AND gjahr eq v_data_ajuste(04)|
+      i_where_clause     = | BUKRS EQ '{ t_ekko-bukrs }'  AND belnr eq '{ p_belnr }' AND gjahr eq '{ v_data_ajuste(04) }'|
       it_fieldlist       = lt_fagl_fields
     IMPORTING
       et_bseg            = lt_bseg_result
