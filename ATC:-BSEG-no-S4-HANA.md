@@ -52,9 +52,9 @@ APPEND 'wrbtr' TO lt_fagl_fields.
 
 CALL FUNCTION 'FAGL_GET_BSEG_FOR_ALL_ENTRIES'
   EXPORTING
-    i_where_clause     = | BUKRS EQ lt_join_itab-bukrs'  AND belnr eq lt_join_itab-belnr AND gjahr eq lt_join_itab-gjahr|
+    i_where_clause     = | bukrs EQ lt_join_itab-bukrs AND belnr EQ lt_join_itab-belnr AND gjahr EQ lt_join_itab-gjahr|
     it_fieldlist       = lt_fagl_fields
-    IT_FOR_ALL_ENTRIES = lt_join_itab
+    it_for_all_entries = lt_join_itab
   IMPORTING
     et_bseg            = lt_bseg_result
   EXCEPTIONS
