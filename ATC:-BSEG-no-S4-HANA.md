@@ -1,3 +1,9 @@
+A tabela BSEG foi substituida no S4/HANA em alguns casos pela tabela ACDOCA, porém, como é complicado saber qual utilizar em cada caso, vamos usar algumas funções que fazem isso
+
+Exemplos encontrados na internet
+
+Fonte https://blogs.sap.com/2022/03/31/handling-of-select-statements-on-simplified-tables-during-s-4-hana-conversion/
+
 # Exemplo substituir SELECT simples na BSEG
 
 ```abap
