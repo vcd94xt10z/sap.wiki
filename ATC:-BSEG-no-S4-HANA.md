@@ -15,6 +15,7 @@ CLEAR lt_fagl_fields.
 APPEND 'dmbtr' TO lt_fagl_fields.
 APPEND 'wrbtr' TO lt_fagl_fields.
 
+CLEAR lt_bseg_result.
 CALL FUNCTION 'FAGL_GET_BSEG'
   EXPORTING
     I_BUKRS                 = t_ekko-bukrs
@@ -50,6 +51,7 @@ CLEAR lt_fagl_fields.
 APPEND 'dmbtr' TO lt_fagl_fields.
 APPEND 'wrbtr' TO lt_fagl_fields.
 
+CLEAR lt_bseg_result.
 CALL FUNCTION 'FAGL_GET_BSEG_FOR_ALL_ENTRIES'
   EXPORTING
     i_where_clause     = | bukrs EQ lt_join_itab-bukrs AND belnr EQ lt_join_itab-belnr AND gjahr EQ lt_join_itab-gjahr|
