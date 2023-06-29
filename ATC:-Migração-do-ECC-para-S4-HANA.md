@@ -21,13 +21,53 @@ Algumas tabelas foram substituídas mas não foram excluídas do sistema. Não q
 
 # Sobre BSEG e ACDOCA
 
-Em resumo, a tabela BSEG foi substituída pela ACDOCA na maior parte dos casos, mas ela ainda existe no S4/HANA como tabela transparente. 
+Em resumo, foi criada uma nova tabela e alguns registros vão para ACDOCA e outros para a BSEG.
 
-A ação padrão é colocar pseudo-comentário e ajustar casos for necessário nos testes, pois não da para trocar simplesmente pela ACDOCA pois ela não tem as mesmas colunas e não tem uma CDS View para ler a ACDOCA e retornar dados no formato da BSEG.
+Substitua os SELECTs na BSEG por esse código
 
-A BSEG ainda terá alguns dados.
+```abap
+SELECT bukrs
+         belnr
+         gjahr
+         buzei
+    INTO TABLE it_bseg
+    FROM bseg
+  FOR ALL ENTRIES IN it_bkpf
+  WHERE bukrs = it_bkpf-bukrs
+  AND belnr = it_bkpf-belnr
+ AND gjahr = it_bkpf-gjahr .
+```
 
-https://blogs.sap.com/2020/09/23/get-to-know-me-fully-bseg-s-4-hana/
+Por esse
+
+```abap
+DATA: lt_bseg_result TYPE TABLE OF bseg.
+  DATA: ls_bseg_result TYPE bseg.
+  DATA: lt_fagl_fields TYPE fagl_t_field.
+
+  CLEAR lt_fagl_fields.
+  APPEND 'dmbtr' TO lt_fagl_fields.
+  APPEND 'wrbtr' TO lt_fagl_fields.
+
+  CALL FUNCTION 'FAGL_GET_BSEG_FOR_ALL_ENTRIES'
+    EXPORTING
+      i_where_clause     = | BUKRS EQ t_ekko-bukrs AND belnr eq p_belnr AND gjahr eq v_data_ajuste(04)|
+      it_fieldlist       = lt_fagl_fields
+    IMPORTING
+      et_bseg            = lt_bseg_result
+    EXCEPTIONS
+      not found          = 1
+      others             = 2.
+
+  IF sy-subrc = 0 AND lines( lt_bseg_result ) > 0.
+    READ TABLE lt_bseg_result INTO ls_bseg_result INDEX 1.
+    IF sy-subrc = 0.
+      MOVE-CORRESPONDING ls_bseg_result TO e_bseg.
+    ENDIF.
+  ENDIF.
+```
+
+Fonte https://blogs.sap.com/2022/03/31/handling-of-select-statements-on-simplified-tables-during-s-4-hana-conversion/
 
 ## Transações
 - ATC: Workbench do ATC, permite rodar verificações, monitorar execuções, administrar resultados etc
