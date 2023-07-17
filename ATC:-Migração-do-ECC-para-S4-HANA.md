@@ -14,7 +14,7 @@ Algumas tabelas foram substituídas mas não foram excluídas do sistema. Não q
 - VBRK/VBRP tem campo DRAFT para rascunho de um App Fiori, basta passar space nos SELECTs (CDS Views equivalentes V_VBUK_CDS e V_VBUP_CDS)
 
 # Troca de BAPIs
-* BAPI_PO_CREATE    => BAPI_PO_CREATE1
+* BAPI_PO_CREATE    => BAPI_PO_CREATE1 (é possível usar a função EHSWA_112_PO_BAPI_CONVERT para converter o formato antigo para o novo)
 * BAPI_PO_GETDETAIL => BAPI_PO_GETDETAIL1
 
 # CDS para acessar dados igual a tabela antiga
