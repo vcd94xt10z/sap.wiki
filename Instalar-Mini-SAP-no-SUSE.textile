@@ -46,3 +46,38 @@ cd /media/sf_Share/
 chmod +x install.sh
 
 forward port 3200 3300 8000 44300
+
++--------------------------------------------------------------------------------+
+| Ajustar arquivo install.sh                                                     |
++--------------------------------------------------------------------------------+
+
+Deletar linhas 882 até 886 e inserir as linhas abaixo no lugar
+
+```sh
+#Replace this line with one which tries to continue (this) main script using ‘&’:
+    #./saphostexec -install || do_exit $ERR_install_saphost
+    ./saphostexec -install &
+
+#Wait for a while so that hopefully the asynchronous call ends:
+    log_echo "Waiting 30 seconds for asynchronous call to /tmp/hostctrl/saphostexec -install to complete..."
+    sleep 30
+    log_echo "30 seconds are up, continuing the main script."
+
+    # TODO: is it ok to remove /tmp/hostctrl?
+    cd /
+#Let's not remove the temporary directory, in case saphostexec command
+#is still executing. So commenting out:
+    # rm -rf /tmp/hostctrl || log_echo "Failed to clean up temporary directory"
+
+# Now we modify the RUN_NPL executable (executable permissions are for sybnpl user):
+FILENPL=/sybase/NPL/ASE-16_0/install/RUN_NPL
+if test -f "$FILENPL"; then
+    echo "$FILENPL exists. Adding the -T11889 option to config in that file:"
+    sed -i 's/NPL.cfg \\/NPL.cfg -T11889 \\/g' /sybase/NPL/ASE-16_0/install/RUN_NPL
+    cat $FILENPL
+    echo "-T11889 config option added"
+    sleep 15
+else
+    echo "$FILENPL does not exist. Not modifying what doesn’t exist, ontologically seems ok."
+fi
+```
