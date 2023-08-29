@@ -1,3 +1,15 @@
+SAP NetWeaver AS ABAP Developer Edition 7.52 SP04 (MiniSAP)
+https://developers.sap.com/trials-downloads.html
+
+VirtualBox
+https://www.virtualbox.org/wiki/Downloads
+
+SUSE
+https://get.opensuse.org/leap/15.4/
+
+Ajuste do script de instalação
+https://blogs.sap.com/2021/06/07/adjusting-installer-script-for-sap-netweaver-dev-edition-for-distros-with-kernel-version-5.4-or-higher/
+
 Linux
 user = abap
 pass = Abap2023
