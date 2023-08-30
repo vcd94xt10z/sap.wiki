@@ -1,0 +1,1 @@
+https://blogs.sap.com/2022/11/14/activation-of-standard-fiori-apps/
