@@ -1,0 +1,56 @@
+SAP Developer Edition 1909
+
+- Requisitos Mínimos
+32 GB de RAM
+185 GB de espaço em disco
+
+4 CPUs for Docker Desktop
+16GB for Docker Desktop
+170GB disk for Docker Desktop
+
+Passos:
+
+1) Atualizar o WSL (Subsistema do Windows para Linux)
+wsl --update
+
+2) Instalar o Docker
+
+2.1) Mudar diretório das imagens (Opcional)
+Parar o docker
+Entre no prompt de comando como Administrador
+wsl --shutdown
+wsl --export docker-desktop-data e:\Docker\dockerdesktopdata.tar
+wsl --unregister docker-desktop-data
+wsl -l
+wsl --import docker-desktop-data e:\Docker\docker-desktop-data e:\Docker\dockerdesktopdata.tar
+wsl -l -v
+Iniciar o docker
+
+3) Baixar a imagem do SAP
+docker pull sapse/abap-platform-trial:1909
+
+4) Executar o SAP pela primeira vez
+docker run --stop-timeout 3600 -i --name a4h -h vhcala4hci -p 3200:3200 -p 3300:3300 -p 8443:8443 -p 30213:30213 -p 50000:50000 -p 50001:50001 sapse/abap-platform-trial:1909 -skip-limits-check
+
+5) Iniciar o container
+docker start -ai a4h
+
+[SAP GUI]
+Descrição: SAP Developer Edition 1909
+Servidor: 127.0.0.1
+Instância: 00
+Id Sistema: A4H
+Usuário=developer
+Senha=Htods70334
+
+[Portas]
+3200: SAPGUI Instance 00
+3300: RFC Instance 00
+8443: SAP Cloud Connector
+30213: SAP HANA MDC Database
+50000: AS ABAP HTTP
+50001: AS ABAP HTTPS
+
+6) Configurar Hosts
+C:\Windows\System32\drivers\etc\hosts
+127.0.0.1 vhcala4hci
