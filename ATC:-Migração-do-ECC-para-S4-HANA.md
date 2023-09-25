@@ -23,6 +23,7 @@ Algumas tabelas foram substituídas mas não foram excluídas do sistema. Não q
 - VBUP -> V_VBUP_CDS
 - KONV -> V_KONV ou V_KONV_CDS
 - MARD -> NSDM_V_MARD 
+- MSEG -> NSDM_V_MSEG (MATDOC) 
 
 # Sobre BSEG e ACDOCA
 
