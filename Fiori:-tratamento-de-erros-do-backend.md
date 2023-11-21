@@ -1,0 +1,1 @@
+https://blogs.sap.com/2021/07/27/error-handling-in-odata/
