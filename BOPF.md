@@ -2,7 +2,9 @@
 
 ## Transações
 /n/BOBF/CONF_UI - Desenvolver  
+BOB - Criar
 BOBT - Testar
+BOBX - Navegar
 
 ## Tutoriais
 https://gocoding.org/pt/estrutura-de-processamento-de-objetos-de-neg%C3%B3cios-sap-bopf/  
