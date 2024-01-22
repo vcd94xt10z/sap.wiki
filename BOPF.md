@@ -7,10 +7,11 @@ Limitado a ambientes on-premisse
 ![image](https://github.com/vcd94xt10z/sap/assets/1169971/d4a4d224-8134-45dc-bb2f-16f1150a5612)
 
 ## Transações
-/n/BOBF/CONF_UI - Desenvolver  
-BOB - Criar
-BOBT - Testar
-BOBX - Navegar
+/n/BOBF/CONF_UI - Cockpit  
+BOBF - Cockpit  
+BOB - Criar  
+BOBT - Testar  
+BOBX - Navegar  
 
 ## Tutoriais
 https://gocoding.org/pt/estrutura-de-processamento-de-objetos-de-neg%C3%B3cios-sap-bopf/  
