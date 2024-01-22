@@ -30,6 +30,8 @@ BOBX - Design BO
 * Vá no menu "Extras" > "Generate Constant Interface"
 * Vá no menu "Business Object" > "Check" > "Check & Correct"
 * Vá no menu "Business Object" > "Check & Generate"
+* Teste na transação BOBT
+* Coloque o nome seu seu BO, insira os dados e salve
 
 ## Tutoriais
 https://gocoding.org/pt/estrutura-de-processamento-de-objetos-de-neg%C3%B3cios-sap-bopf/  
