@@ -27,6 +27,9 @@ BOBX - Design BO
 * No campo "Database Table" informe o nome da tabela no banco (será gerada automaticamente depois)
 * Salve
 * Vá no menu "Extras" > "Generate Dictionary Elements"
+* Vá no menu "Extras" > "Generate Constant Interface"
+* Vá no menu "Business Object" > "Check" > "Check & Correct"
+* Vá no menu "Business Object" > "Check & Generate"
 
 ## Tutoriais
 https://gocoding.org/pt/estrutura-de-processamento-de-objetos-de-neg%C3%B3cios-sap-bopf/  
