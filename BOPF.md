@@ -13,6 +13,13 @@ BOB - Criar
 BOBT - Testar BO
 BOBX - Design BO
 
+## Passo a passo
+* Entre na transação BOBX
+* Clique em Criar Business Object (Papel em branco ou F5)
+* Informe o nome, descrição e salve, exemplo ZBO_CLIENTE
+* Informe no campo Interface Constant o nome de uma interface ZIF_BO_CLIENTE
+* Salve
+
 ## Tutoriais
 https://gocoding.org/pt/estrutura-de-processamento-de-objetos-de-neg%C3%B3cios-sap-bopf/  
 https://www.youtube.com/watch?v=qrJqqsYBXWg&ab_channel=RAKIYAN  
