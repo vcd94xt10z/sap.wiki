@@ -19,6 +19,14 @@ BOBX - Design BO
 * Informe o nome, descrição e salve, exemplo ZBO_CLIENTE
 * Informe no campo Interface Constant o nome de uma interface ZIF_BO_CLIENTE
 * Salve
+* Na árvore, selecione "Node Structure" e "ROOT"
+* Informe a descrição
+* No campo "Data Structure" informe o nome da estrutura do DDIC que contém os campos do objeto
+* No campo "Combined Structure" informe o nome da estrutura (será gerada automaticamente depois)
+* No campo "Combined Table Type" informe o nome do tipo de tabela (será gerada automaticamente depois)
+* No campo "Database Table" informe o nome da tabela no banco (será gerada automaticamente depois)
+* Salve
+* Vá no menu "Extras" > "Generate Dictionary Elements"
 
 ## Tutoriais
 https://gocoding.org/pt/estrutura-de-processamento-de-objetos-de-neg%C3%B3cios-sap-bopf/  
