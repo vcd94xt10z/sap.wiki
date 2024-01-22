@@ -32,8 +32,9 @@ BOBX - Design BO
 * Vá no menu "Business Object" > "Check & Generate"
 * Teste na transação BOBT
 * Coloque o nome seu seu BO, insira os dados e salve
+* Confira se os dados foram cadastrados na tabela de banco
 
-## Criar NODE
+## Criar sub Node
 * Entre na transação BOBX
 * Procure na árvore seu objeto
 * Abra Node Structure > ROOT, clique com o direito do mouse > Create SubNode > Standard Node
@@ -48,6 +49,11 @@ BOBX - Design BO
 * Vá no menu "Extras" > "Generate Constant Interface"
 * Vá no menu "Business Object" > "Check" > "Check & Correct"
 * Vá no menu "Business Object" > "Check & Generate"
+* Teste na transação BOBT
+* Coloque o nome seu seu BO, insira os dados da ordem e na barra do ALV, tem um botão para acessar o subnode
+* Cadastre os campos no subnó ITEM, cadastre duas linhas
+* Salve
+* Confira se os dados foram cadastrados na tabela de banco
 
 ## Tutoriais
 https://gocoding.org/pt/estrutura-de-processamento-de-objetos-de-neg%C3%B3cios-sap-bopf/  
