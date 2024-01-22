@@ -13,7 +13,7 @@ BOB - Criar
 BOBT - Testar BO
 BOBX - Design BO
 
-## Passo a passo
+## Criar BO
 * Entre na transação BOBX
 * Clique em Criar Business Object (Papel em branco ou F5)
 * Informe o nome, descrição e salve, exemplo ZBO_CLIENTE
@@ -32,6 +32,10 @@ BOBX - Design BO
 * Vá no menu "Business Object" > "Check & Generate"
 * Teste na transação BOBT
 * Coloque o nome seu seu BO, insira os dados e salve
+
+## Criar NODE
+* Entre na transação BOBX
+* 
 
 ## Tutoriais
 https://gocoding.org/pt/estrutura-de-processamento-de-objetos-de-neg%C3%B3cios-sap-bopf/  
