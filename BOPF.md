@@ -10,8 +10,8 @@ Limitado a ambientes on-premisse
 /n/BOBF/CONF_UI - Cockpit  
 BOBF - Cockpit  
 BOB - Criar  
-BOBT - Testar  
-BOBX - Navegar  
+BOBT - Testar BO
+BOBX - Design BO
 
 ## Tutoriais
 https://gocoding.org/pt/estrutura-de-processamento-de-objetos-de-neg%C3%B3cios-sap-bopf/  
