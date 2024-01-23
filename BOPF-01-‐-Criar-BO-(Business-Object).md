@@ -1,4 +1,3 @@
-## Criar BO
 * Entre na transação BOBX
 * Clique em Criar Business Object (Papel em branco ou F5)
 * Informe o nome, descrição e salve, exemplo ZBO_ORDEM
