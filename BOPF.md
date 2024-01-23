@@ -96,6 +96,25 @@ BOBX - Design BO
 * Clique em OK no popup
 * Os dados serão carregados, cada nó tem seus dados e os dados dos sub nodes
 
+# Chaves alternativas
+* Entre na transação BOBX
+* Expanda Node elements > SEU_NO
+* Pasta Alternative Keys > Create
+* Alternative key name: OVID
+* Alternative key unique: unique
+* Data type: Informe o nome do elemento de dados desse campo
+* Data table type: Informe o nome de um tipo de tabela que tem esse campo
+* Salve
+* Menu Business Object > Check > Check & Correct
+* Menu Business Object > Check > Check
+* Clique no botão para gerar os objetos
+* Para melhora a performance das consultas, crie um indice na tabela de banco
+* Entre na transação BOBT
+* Selecione o nó
+* Clique na pasta > By Alternative Key > Selecione a chave
+* Informe o valor do campo e OK
+* Os dados serão apresentados
+
 ## Tutoriais
 https://www.youtube.com/watch?v=nLEMAGLYtCw&list=PLkAGR2L-Uc1bm9LnJp3x_im4qiqDKnNa0&index=4
 https://gocoding.org/pt/estrutura-de-processamento-de-objetos-de-neg%C3%B3cios-sap-bopf/  
