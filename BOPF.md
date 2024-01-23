@@ -162,6 +162,62 @@ CLEAR eo_message.
 * Menu Business Object > Check > Check
 * Clique no botão para gerar os objetos
 
+* Modifique a classe na SE24
+
+```abap
+METHOD execute.
+CLEAR et_failed_key.
+CLEAR eo_message.
+
+DATA: lt_soheader TYPE ZBO_SOHEADER_T.
+DATA: lv_nextid_n  TYPE n LENGHT 6.
+DATA: lv_nextid    TYPE char6.
+
+io_read->retrive(
+EXPORTING
+iv_node = is_ctx-node_key
+it_key = it_key
+IMPORTING
+et_data = lt_soheader
+).
+
+SELECT MAX(soid)
+FROM zbo_soheader
+INTO @DATA(lv_orderid).
+
+IF sy-subrc = 0.
+lv_nextid_n = lv_nextid_n + 1.
+ELSE.
+lv_nextid = lv_orderid_n + 4.
+lv_nextid = lv_nextid + 1.
+CONDENSE lv_nextid.
+
+CALL FUNCTION 'CONVERSION_EXIT_ALPHA_INPUT'
+EXPORTING
+input = lv_nextid
+IMPORTING
+output = lv_nextid_n.
+ENDIF.
+
+LOOP AT lt_soheader REFERENCE INTO DATA(lr_soheader) WHERE soid IS INITIAL.
+lr_soheader->soid = lv_nextid_n.
+
+TRY.
+CALL METHOD io_modify->update
+EXPORTING
+iv_node = is_ctx-node_key
+iv_key = lr_soheader->key
+is_data = lr_soheader
+it_changed_fields = VALUE #( ( zif_soheader_c=>sc_node_attribute-root-soid ) )
+ENDLOOP.
+CATCH /bobf/CX_FRW_CONTRCT_VIOLATION.
+ENTRY.
+
+lv_nextid_n = lv_nextid_n + 1.
+ENDLOOP.
+ENDMETHOD.
+```
+
 ## Tutoriais
 https://www.youtube.com/watch?v=nLEMAGLYtCw&list=PLkAGR2L-Uc1bm9LnJp3x_im4qiqDKnNa0&index=4
 https://gocoding.org/pt/estrutura-de-processamento-de-objetos-de-neg%C3%B3cios-sap-bopf/  
