@@ -1,5 +1,3 @@
-# BOPF
-
 Sigla para Business Object Processing Framework, algo como “estrutura para processamento de objeto de negócio” ­- é um framework ABAP orientado a objetos que permite abstrair e manipular entidades que representam regras de negócio, por exemplo, um BOPF pode ser modelado para representar Ordens de Frete, Ordens de Venda, Pedidos de Compra etc.  
 
 Uma instância no BOPF seria equivalente a um registro em uma tabela de banco.
