@@ -280,7 +280,32 @@ eo_message->add_message(
 ).
 ```
 
-## Tutoriais
+# Modelagem de ação
+* Acesse a BOBX e carregue seu nó
+* Crie uma nova ação no nó ROOT
+* Action name: set_status_liberado
+* Action cardinaliry: Multiple Node Instances
+* Implementing Class: ZCL_A_LC_STATUS_SET_LIBERADO
+* Exporting parameter: No exporting parameter
+* Salve
+* Dê duplo clique na classe para criar
+* Modifique o método Execute
+
+```abap
+CLEAR et_failed_key.
+CLEAR eo_message.
+CLEAR et_data.
+CLEAR et_data_link.
+CLEAR ev_static_action_failed.
+```
+
+* Salve e ative tudo
+* Volte na BOBX, selecione seu nó
+* Menu Business Object > Check > Check & Correct
+* Menu Business Object > Check > Check
+* Clique no botão para gerar os objetos
+
+# Tutoriais
 https://www.youtube.com/watch?v=nLEMAGLYtCw&list=PLkAGR2L-Uc1bm9LnJp3x_im4qiqDKnNa0&index=4
 https://gocoding.org/pt/estrutura-de-processamento-de-objetos-de-neg%C3%B3cios-sap-bopf/  
 https://community.sap.com/topics/abap/bopf  
