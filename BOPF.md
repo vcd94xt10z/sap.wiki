@@ -80,6 +80,22 @@ BOBX - Design BO
 * Clique em OK no popup
 * Os dados serão carregados, cada nó tem seus dados e os dados dos sub nodes
 
+# Como criar uma Query por elemento
+* Entre na transação BOBX
+* Expanda Node elements > SEU_NO > Queries, clique com o direito "Create Query"
+* Query name: select_by_element
+* No campo Filter Strucutre, informe a mesma estrutura de dados do seu nó "Data Structure"
+* Salve
+* Selecione o nó, menu Business Object > Check > Check & Correct
+* Depois Business Object > Check > Check
+* Clique no botão para gerar os objetos
+* Entre na transação BOBT
+* Selecione o nó
+* Clique na pasta > By Query > SELECT_BY_ELEMENT
+* Preencha os campos desejados para filtrar
+* Clique em OK no popup
+* Os dados serão carregados, cada nó tem seus dados e os dados dos sub nodes
+
 ## Tutoriais
 https://www.youtube.com/watch?v=nLEMAGLYtCw&list=PLkAGR2L-Uc1bm9LnJp3x_im4qiqDKnNa0&index=4
 https://gocoding.org/pt/estrutura-de-processamento-de-objetos-de-neg%C3%B3cios-sap-bopf/  
