@@ -1,6 +1,8 @@
-# BOPF Framework
+# BOPF
 
 BOPF - sigla para Business Object Processing Framework, algo como “estrutura para processamento de objeto de negócio” ­- é um framework ABAP orientado a objetos que permite abstrair e manipular entidades que representam regras de negócio, por exemplo, um BOPF pode ser modelado para representar Ordens de Frete, Ordens de Venda, Pedidos de Compra etc.  
+
+Uma instância no BOPF seria equivalente a um registro em uma tabela de banco.
 
 Limitado a ambientes on-premisse
 
@@ -10,7 +12,7 @@ Limitado a ambientes on-premisse
 /n/BOBF/CONF_UI - Cockpit  
 BOBF - Cockpit  
 BOB - Criar  
-BOBT - Testar BO
+BOBT - Testar BO  
 BOBX - Design BO
 
 ## Criar BO
@@ -54,6 +56,29 @@ BOBX - Design BO
 * Cadastre os campos no subnó ITEM, cadastre duas linhas
 * Salve
 * Confira se os dados foram cadastrados na tabela de banco
+
+# Como consultar um nó específico
+* Entre na transação BOBT
+* Informe seu BO
+* Copie a chave primária do objeto na tabela de banco
+* Clique na pastinha > "By key", escolha no nó desejado
+* Clique em Novo, cole a chave do nó e dê OK
+* Dessa forma, o sistema vai carregar os dados do nó e sub-nós
+
+# Como criar uma Query
+* Entre na transação BOBX
+* Localize seu nó
+* Ao expandir o nó, selecione a pasta Queries e clique com o direito "Create Query"
+* Query name: select_all
+* Salve
+* Selecione o nó, menu Business Object > Check > Check & Correct
+* Depois Business Object > Check > Check
+* Clique no botão para gerar os objetos
+* Entre na transação BOBT
+* Selecione o nó
+* Clique na pasta > By Query > SELECT_ALL
+* Clique em OK no popup
+* Os dados serão carregados, cada nó tem seus dados e os dados dos sub nodes
 
 ## Tutoriais
 https://www.youtube.com/watch?v=nLEMAGLYtCw&list=PLkAGR2L-Uc1bm9LnJp3x_im4qiqDKnNa0&index=4
