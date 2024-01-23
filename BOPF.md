@@ -220,6 +220,21 @@ ENDMETHOD.
 
 * Salve, ative e teste o cadastro, deixando o campo ovid vazio, pois ele será gerado
 
+# Static Property
+* Acesse BOBX
+* Selecione o objeto > Node Elements > ROOT > Static Properties > ROOT
+* Na aba Attribute Properties
+* Enable: Não exibe o campo nas telas, você pode desabilitar os campos de chaves do BO como KEY, PARENT_KEY, ROOT_KEY
+* Read-Only: Não permite modificações, você pode marcas os campos gerados ou calculados pela classe
+* Final: O campo não pode ser modificado após receber um valor
+* Mandatory: Indica se o campo é obrigatório
+* Salve
+* Menu Business Object > Check > Check & Correct
+* Menu Business Object > Check > Check
+* Clique no botão para gerar os objetos
+* Teste e verifique como fica no cadastro da BOBT
+
+
 ## Tutoriais
 https://www.youtube.com/watch?v=nLEMAGLYtCw&list=PLkAGR2L-Uc1bm9LnJp3x_im4qiqDKnNa0&index=4
 https://gocoding.org/pt/estrutura-de-processamento-de-objetos-de-neg%C3%B3cios-sap-bopf/  
