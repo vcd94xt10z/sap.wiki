@@ -61,3 +61,5 @@ ENDLOOP.
 * Para não deixar o campo status em aberto para digitação, você pode deixa-lo como somente leitura e desabilitado nas propriedades estáticas.
 * Após modificar, salve
 * Faça as verificações e gere os objetos 
+
+Você pode usar a mesma classe da ação para ações diferentes, dentro do método EXECUTE, você consegue saber de qual ação esta vindo.
