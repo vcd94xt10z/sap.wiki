@@ -218,6 +218,8 @@ ENDLOOP.
 ENDMETHOD.
 ```
 
+* Salve, ative e teste o cadastro, deixando o campo ovid vazio, pois ele será gerado
+
 ## Tutoriais
 https://www.youtube.com/watch?v=nLEMAGLYtCw&list=PLkAGR2L-Uc1bm9LnJp3x_im4qiqDKnNa0&index=4
 https://gocoding.org/pt/estrutura-de-processamento-de-objetos-de-neg%C3%B3cios-sap-bopf/  
