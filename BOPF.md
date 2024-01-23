@@ -280,60 +280,6 @@ eo_message->add_message(
 ).
 ```
 
-# Modelagem de ação
-* Acesse a BOBX e carregue seu nó
-* Crie uma nova ação no nó ROOT
-* Action name: set_status_liberado
-* Action cardinaliry: Multiple Node Instances
-* Implementing Class: ZCL_A_LC_STATUS_SET_LIBERADO
-* Exporting parameter: No exporting parameter
-* Salve
-* Dê duplo clique na classe para criar
-* Modifique o método Execute
-
-```abap
-DATA: lt_req_attribute TYPE /bobf/t_frw_name.
-DATA: lt_soheader_root TYPE zsoheader_t_root.
-
-CLEAR et_failed_key.
-CLEAR eo_message.
-CLEAR et_data.
-CLEAR et_data_link.
-CLEAR ev_static_action_failed.
-
-INSERT VALUE #( zif_soheader_c-sc_node_attribute-root-status ) 
-  INTO TABLE lt_req_attribute.
-
-io_read->retrive(
-  EXPORTING
-    iv_node = ZIF_SOHEADER_C=>sc_node-root 
-    it_key = it_key
-    iv_fill_data = abap_true
-    it_requested_attributes = lt_req_attribute
-  IMPORTING
-    et_data = lt_soheader_root
-).
-
-
-LOOP AT lt_soheader_root REFERENCE INTO DATA(lr_soheader_roo) WHERE status IS NOT INITIAL.
-  lr_order_root->status = 'A'.
-
-  lo_modify->update(
-    iv_node = is_ctx-node_key
-    iv_key  = lr_soheader_root->key
-    is_data = lr_soheader_root
-    it_changed_fields = lt_req_attribute
-).
-ENDLOOP.
-```
-* Salve e ative
-
-* Salve e ative tudo
-* Volte na BOBX, selecione seu nó
-* Menu Business Object > Check > Check & Correct
-* Menu Business Object > Check > Check
-* Clique no botão para gerar os objetos
-
 # Tutoriais
 https://www.youtube.com/watch?v=nLEMAGLYtCw&list=PLkAGR2L-Uc1bm9LnJp3x_im4qiqDKnNa0&index=4
 https://gocoding.org/pt/estrutura-de-processamento-de-objetos-de-neg%C3%B3cios-sap-bopf/  
