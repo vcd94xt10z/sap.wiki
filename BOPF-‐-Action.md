@@ -1,5 +1,3 @@
-# Modelagem de ação
-
 * Acesse a BOBX e carregue seu nó
 * Crie uma nova ação no nó ROOT
 * Action name: set_status_liberado
