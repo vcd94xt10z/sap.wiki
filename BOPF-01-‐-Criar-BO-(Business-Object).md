@@ -1,7 +1,7 @@
-* Entre na transação BOBX
+* Entre na transação **BOBX**
 * Clique em Criar Business Object (Papel em branco ou F5)
-* Informe o nome, descrição e salve, exemplo ZBO_SOHEADER
-* Informe no campo Interface Constant o nome de uma interface ZIF_ZBO_SOHEADER_C
+* Informe o nome, descrição e salve, exemplo **ZBO_SO**
+* Informe no campo Interface Constant o nome de uma interface **ZIF_ZBO_SO_C**
 * Salve
 * Na árvore, selecione "Node Structure" e "ROOT"
 * Informe a descrição
@@ -11,7 +11,10 @@
 * No campo "Database Table" informe o nome da tabela no banco (será gerada automaticamente depois), exemplo: ZBO_SOHEADER
 * Salve
 
-Estrutura ZBO_SOHEADER_S  
+Business Object  
+![image](https://github.com/vcd94xt10z/sap/assets/1169971/d10a42e6-233a-4e59-bd8b-6fa7bd84efae)  
+
+Estrutura ZBO_SOHEADER_S   
 ![image](https://github.com/vcd94xt10z/sap/assets/1169971/d068e6cf-c252-4c1e-a40a-0a822e1d8f3e)  
 
 * Vá no menu "Extras" > "Generate Dictionary Elements"
