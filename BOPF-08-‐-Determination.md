@@ -1,10 +1,10 @@
 * Vamos criar a determinação para setar o OVID!
 * Entre na transação BOBX
-* Expanda Node elements > SEU_NO
+* Expanda Node elements > ROOT
 * Pasta Determinations > Create
 * Determination Name: Exemplo SET_OVID
 * Determination Cat.: Persistent
-* Class/interface: ZCL_BO_OVID_ROOT
+* Class/interface: ZCL_SO_SET_OVID
 * De duplo clique no nome da classe para criar
 * Salve o que esta sendo feito
 * Você será encaminhado para a SE24, onde a classe será criada já herdando de outra classe
@@ -15,7 +15,7 @@ method /BOBF/IF_FRW_DETERMINATION~EXECUTE.
   CLEAR et_failed_key.
   CLEAR eo_message.
 
-  DATA: lt_soheader    TYPE STANDARD TABLE OF ZBO_SOHEADER.
+  DATA: lt_soheader    TYPE zbo_soheader_ctt.
   DATA: ld_soid        TYPE ZBO_SOHEADER-soid.
 
   io_read->retrieve(
@@ -43,7 +43,7 @@ method /BOBF/IF_FRW_DETERMINATION~EXECUTE.
       CALL METHOD io_modify->update
         EXPORTING
           iv_node = is_ctx-node_key
-          iv_key =  lr_soheader->db_key
+          iv_key =  lr_soheader->key
           is_data = lr_soheader
           it_changed_fields = VALUE #( ( zif_zbo_so_c=>sc_node_attribute-root-soid ) ).
     CATCH /bobf/cx_frw.
