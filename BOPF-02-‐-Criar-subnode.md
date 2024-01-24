@@ -3,10 +3,10 @@
 * Abra Node Structure > ROOT, clique com o direito do mouse > Create SubNode > Standard Node
 * Node Name ITEM, description Item
 * Node Type: Standard Node
-* No campo "Data Structure" informe o nome da estrutura do DDIC que contém os campos do objeto
-* No campo "Combined Structure" informe o nome da estrutura (será gerada automaticamente depois)
-* No campo "Combined Table Type" informe o nome do tipo de tabela (será gerada automaticamente depois)
-* No campo "Database Table" informe o nome da tabela no banco (será gerada automaticamente depois)
+* No campo "Data Structure" informe o nome da estrutura do DDIC que contém os campos do objeto, exemplo ZBO_SOITEM_S
+* No campo "Combined Structure" informe o nome da estrutura (será gerada automaticamente depois), exemplo ZBO_SOITEM_CS
+* No campo "Combined Table Type" informe o nome do tipo de tabela (será gerada automaticamente depois), exemplo ZBO_SOITEM_CTT
+* No campo "Database Table" informe o nome da tabela no banco (será gerada automaticamente depois), exemplo ZBO_SOITEM
 * Salve
 
 Item  
