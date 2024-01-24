@@ -8,6 +8,13 @@
 * No campo "Combined Table Type" informe o nome do tipo de tabela (será gerada automaticamente depois)
 * No campo "Database Table" informe o nome da tabela no banco (será gerada automaticamente depois)
 * Salve
+
+Item  
+![image](https://github.com/vcd94xt10z/sap/assets/1169971/2f0afd43-b61d-4ceb-8349-58cc51d1dd63)
+
+Estrutura  
+![image](https://github.com/vcd94xt10z/sap/assets/1169971/b7ae1b07-70bb-483d-9b5c-8901f0050050)
+
 * Vá no menu "Extras" > "Generate Dictionary Elements"
 * Vá no menu "Extras" > "Generate Constant Interface"
 * Vá no menu "Business Object" > "Check" > "Check & Correct"
