@@ -2,7 +2,7 @@
 * Entre na transação BOBX
 * Expanda Node elements > SEU_NO
 * Pasta Alternative Keys > Create
-* Alternative key name: OVID
+* Alternative key name: SOID
 * Alternative key unique: unique
 * Data type: Informe o nome do elemento de dados desse campo
 * Data table type: Informe o nome de um tipo de tabela que tem esse campo
