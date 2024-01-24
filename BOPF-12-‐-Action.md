@@ -42,7 +42,6 @@ LOOP AT lt_soheader_root REFERENCE INTO DATA(lr_soheader_roo) WHERE status IS NO
 ).
 ENDLOOP.
 ```
-* Salve e ative
 
 * Salve e ative tudo
 * Volte na BOBX, selecione seu nó
