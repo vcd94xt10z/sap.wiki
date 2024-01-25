@@ -1,8 +1,8 @@
 * Acesse a BOBX e carregue seu nó
 * Crie uma nova ação no nó ROOT
-* Action name: set_status_liberado
+* Action name: SET_STATUS_CONFIRMADO
 * Action cardinaliry: Multiple Node Instances
-* Implementing Class: ZCL_A_LC_STATUS_SET_LIBERADO
+* Implementing Class: ZCL_SO_STATUS_SET
 * Exporting parameter: No exporting parameter
 * Salve
 * Dê duplo clique na classe para criar
@@ -54,7 +54,7 @@ endmethod.
 * Selecione o nó
 * Abra a pasta > By Query > SELECT_ALL
 * Duplo clique em uma das linhas
-* Procure o ícone de ações e escolha "SET_STATUS_LIBERADO"
+* Procure o ícone de ações e escolha "SET_STATUS_CONFIRMADO"
 * Dessa forma, o código da classe será chamado e o status será modificado
 
 * Acesse a transação BOBX
