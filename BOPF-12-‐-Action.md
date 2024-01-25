@@ -8,6 +8,9 @@
 * Dê duplo clique na classe para criar
 * Modifique o método Execute
 
+![image](https://github.com/vcd94xt10z/sap/assets/1169971/55874a92-4985-4027-93c5-4118142158c3)
+
+
 ```abap
 method /BOBF/IF_FRW_ACTION~EXECUTE.
   DATA: lt_req_attribute TYPE /bobf/t_frw_name.
