@@ -1,3 +1,6 @@
+Obs.: estrutura /BOBF/S_ADMIN não existe no MiniSAP
+
+
 * Acesse BOBX
 * Escolha seu nó
 * Na sua estrutura, inclua a estrutura /BOBF/S_ADMIN para receber mais campos
