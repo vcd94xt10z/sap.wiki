@@ -6,12 +6,9 @@ Limitado a ambientes on-premisse
 
 ![image](https://github.com/vcd94xt10z/sap/assets/1169971/d4a4d224-8134-45dc-bb2f-16f1150a5612)
 
-# Transações
-/n/BOBF/CONF_UI - Cockpit  
-BOBF - Cockpit  
-BOB - Criar  
-BOBT - Testar BO  
+# Transações principais
 BOBX - Design BO
+BOBT - Testar BO  
 
 # Tutoriais
 https://www.youtube.com/watch?v=nLEMAGLYtCw&list=PLkAGR2L-Uc1bm9LnJp3x_im4qiqDKnNa0&index=4
