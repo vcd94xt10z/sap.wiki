@@ -8,7 +8,7 @@
 * Dê duplo clique na classe para criar
 * Modifique o método Execute
 
-![image](https://github.com/vcd94xt10z/sap/assets/1169971/55874a92-4985-4027-93c5-4118142158c3)
+![image](https://github.com/vcd94xt10z/sap/assets/1169971/2730b271-8c26-40b0-af29-d9de11f8bef7)
 
 
 ```abap
@@ -35,7 +35,12 @@ method /BOBF/IF_FRW_ACTION~EXECUTE.
   ).
 
   LOOP AT lt_soheader_root REFERENCE INTO DATA(lr_soheader_root).
-    lr_soheader_root->status = 'C'.
+    CASE is_ctx-act_key.
+      WHEN ZIF_ZBO_SO_C=>sc_action-root-set_status_finalizado.
+        lr_soheader_root->status = 'F'.
+      WHEN ZIF_ZBO_SO_C=>sc_action-root-set_status_confirmado.
+        lr_soheader_root->status = 'C'.
+    ENDCASE.
 
     io_modify->update(
       iv_node = is_ctx-node_key
