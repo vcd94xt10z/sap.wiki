@@ -31,7 +31,7 @@ method /BOBF/IF_FRW_ACTION~EXECUTE.
       et_data = lt_soheader_root
   ).
 
-  LOOP AT lt_soheader_root REFERENCE INTO DATA(lr_soheader_root) WHERE status IS NOT INITIAL.
+  LOOP AT lt_soheader_root REFERENCE INTO DATA(lr_soheader_root).
     lr_soheader_root->status = 'C'.
 
     io_modify->update(
