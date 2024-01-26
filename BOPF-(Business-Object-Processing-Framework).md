@@ -10,12 +10,12 @@ BOBT - Testar BO
 
 # Tipos de entidades
 * Static Properties: Propriedades que podem deixar um campo visível na tela, obrigatório, somente leitura etc.
-* Associations: Cria uma relação entre dois nós, seja do mesmo BO ou de outro, permitindo também navegação entre objetos
-* Determinations: Parecido com uma ação, porém é executadas por meio de eventos e não diretamente
+* Associations: Cria uma relação entre dois nós, seja do mesmo BO ou de outro, permitindo também navegação entre eles
+* Determinations: Parecido com uma ação, porém é executada por meio de eventos e não diretamente
 * Validations: Utilizada para fazer checagens, podendo cancelar a execução de alguma alteração
-* Actions: Definem uma ação ou comportamento que o BO pode fazer, pode ser chamada de maneira direta
+* Actions: Definem uma ação que o BO pode fazer, pode ser chamada de maneira direta por meio de uma interface
 * Queries: Criação de consultas nas instâncias, permitindo fazer filtros
-* Alternative Keys: Chave alternativa geralmente usada como chave primária de uma tabela, porém, fica alternativa porque o próprio framework tem sua chave primária
+* Alternative Keys: Como o próprio framework cria a chave primária, a chave normal da tabela acaba ficando como alternativa
 
 # Tutoriais
 https://gocoding.org/pt/estrutura-de-processamento-de-objetos-de-neg%C3%B3cios-sap-bopf/  
