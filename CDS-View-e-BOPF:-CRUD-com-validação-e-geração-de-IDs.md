@@ -29,9 +29,9 @@ define table zcliente2 {
 @ObjectModel.deleteEnabled: true
 @ObjectModel.updateEnabled: true
 @ObjectModel.writeActivePersistence: 'ZCLIENTE2'
-@OData.publish: true
 @ObjectModel.semanticKey: [ 'clienteid' ]
 @ObjectModel.alternativeKey: [ 'clienteid' ]
+@OData.publish: true
 define view ZDD_CLIENTE2 as 
 select from zcliente2
 {
