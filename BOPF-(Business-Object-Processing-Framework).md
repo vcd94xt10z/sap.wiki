@@ -9,14 +9,15 @@ BOBX - Design BO
 BOBT - Testar BO  
 
 # Tipos de entidades
-* Action: Definem uma ação ou comportamento que o BO pode fazer, pode ser chamada de maneira direta
-* Determination: Parecido com uma ação, porém é executadas por meio de eventos e não diretamente
-* Validation: Utilizada para fazer checagens, podendo cancelar a execução de alguma alteração
-* Query: Criação de consultas nas instâncias, permitindo fazer filtros
-* Association: Cria uma relação entre dois nós, seja do mesmo BO ou de outro, permitindo também navegação entre objetos
+* Static Properties: Propriedades que podem deixar um campo visível na tela, obrigatório, somente leitura etc.
+* Associations: Cria uma relação entre dois nós, seja do mesmo BO ou de outro, permitindo também navegação entre objetos
+* Determinations: Parecido com uma ação, porém é executadas por meio de eventos e não diretamente
+* Validations: Utilizada para fazer checagens, podendo cancelar a execução de alguma alteração
+* Actions: Definem uma ação ou comportamento que o BO pode fazer, pode ser chamada de maneira direta
+* Queries: Criação de consultas nas instâncias, permitindo fazer filtros
+* Alternative Keys: Chave alternativa geralmente usada como chave primária de uma tabela, porém, fica alternativa porque o próprio framework tem sua chave primária
 
 # Tutoriais
-https://www.youtube.com/watch?v=nLEMAGLYtCw&list=PLkAGR2L-Uc1bm9LnJp3x_im4qiqDKnNa0&index=4
 https://gocoding.org/pt/estrutura-de-processamento-de-objetos-de-neg%C3%B3cios-sap-bopf/  
 https://community.sap.com/topics/abap/bopf  
 https://www.youtube.com/watch?v=Ji3iooGW7ZQ&ab_channel=PankajKumar-SAPTechTrainer  
