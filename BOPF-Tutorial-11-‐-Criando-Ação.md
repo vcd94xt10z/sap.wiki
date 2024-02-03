@@ -85,3 +85,5 @@ endmethod.
 * Volte na BOBX, salve e gere os objetos
 
 * Na transação BOBT, teste as ações FORNECER e FATURAR
+* Volte na BOBX, modifique as propriedades estaticas, deixe o campo status como somente leitura
+* Teste novamente na BOBT as ações
