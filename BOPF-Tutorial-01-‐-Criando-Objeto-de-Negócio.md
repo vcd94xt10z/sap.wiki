@@ -8,7 +8,7 @@
 
 ![image](https://github.com/vcd94xt10z/sap/assets/1169971/62c7994f-8d2c-41a8-9c0d-232db90b1223)
 
-Crie a estrutura de dados ZBO_SOHEADER_DS dando duplo clique
+Crie a estrutura de dados ZBO_SOHEADER_DS dando duplo clique, não esqueça de criar o elemento de dados ZBO_SOHEADER_SOID_E
 
 ![image](https://github.com/vcd94xt10z/sap/assets/1169971/4803d8ab-145f-44f0-9436-119ecf98ca81)
 
