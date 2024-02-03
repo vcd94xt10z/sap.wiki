@@ -18,3 +18,7 @@ Crie a estrutura de dados ZBO_SOHEADER_DS dando duplo clique
 * Menu Business Object > Check > Check & Correct
 * Menu Business Object > Check > Check
 * Menu Business Object > Check & Generate
+
+* Na estrutura combinada de cada nó criado, o framework usa a estrutura de dados que você definiu e inclui os campos KEY, PARENT_KEY e ROOT_KEY que fazem parte do framework do BOPF
+
+![image](https://github.com/vcd94xt10z/sap/assets/1169971/880658ad-36d8-4573-9366-dec91dfa2ae3)
