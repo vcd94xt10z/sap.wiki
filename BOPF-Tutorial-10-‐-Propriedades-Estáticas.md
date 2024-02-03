@@ -7,3 +7,6 @@
 
 * Acesse a BOBT
 * Tente cadastrar uma instância, perceba que os campos foram desabilitados e alguns ficaram somente leitura
+
+* Agora coloque o campo SOID do item como somente leitura
+* Salve, gere os objetos e teste um cadastro na BOBT
