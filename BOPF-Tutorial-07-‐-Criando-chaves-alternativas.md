@@ -18,6 +18,3 @@
 * Salve e ative
 * Volte na BOBX, Salve
 * Gere os objetos novamente
-
-* Entre na BOBT
-* Tente cadastrar uma instância com o mesmo SOID
