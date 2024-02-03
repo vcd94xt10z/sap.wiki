@@ -12,6 +12,8 @@ Crie a estrutura de dados ZBO_SOHEADER_DS dando duplo clique
 
 ![image](https://github.com/vcd94xt10z/sap/assets/1169971/4803d8ab-145f-44f0-9436-119ecf98ca81)
 
+* Menu Extras > Generate Constant Interface
+* Menu Extras > Generate Dictionary Elements
 * Salve
 * Menu Business Object > Check > Check & Correct
 * Menu Business Object > Check > Check
