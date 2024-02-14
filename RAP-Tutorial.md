@@ -22,3 +22,8 @@ Exemplo: ZC_CLIENTE
 
 5) Criar um Behavior Definition para a view de interface e de consumo
 Objetivo: Permite habilitar operações de CRUD
+Tipo:
+- Managed: Deixa o framework cuidar do CRUD
+- Unmanaged: Você cuida do CRUD
+
+O sistema já cria uma classe que cuida de cada operação
