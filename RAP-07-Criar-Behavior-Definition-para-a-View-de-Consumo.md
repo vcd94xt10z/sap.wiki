@@ -12,3 +12,4 @@ define behavior for Z003_ZC_CLIENTE alias Cliente
   use delete;
 }
 ```
+- salve e ative
