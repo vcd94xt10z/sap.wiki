@@ -3,7 +3,7 @@
 
 ```abap
 projection;
-strict ( 2 );
+//strict ( 2 );
 
 define behavior for Z003_ZC_CLIENTE alias Cliente
 {
