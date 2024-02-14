@@ -22,3 +22,6 @@ authorization master ( instance )
   }
 }
 ```
+
+- Salve e ative
+- Crie a classe zbp_003_zi_cliente, salve e ative
