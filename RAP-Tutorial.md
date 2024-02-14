@@ -21,9 +21,26 @@ Nomenclatura: ZC_<nome>
 Exemplo: ZC_CLIENTE
 
 5) Criar um Behavior Definition para a view de interface e de consumo
-Objetivo: Permite habilitar operações de CRUD
+Objetivo: Permite habilitar operações de CRUD, deixar campos somente leitura, 
 Tipo:
 - Managed: Deixa o framework cuidar do CRUD
 - Unmanaged: Você cuida do CRUD
 
-O sistema já cria uma classe que cuida de cada operação
+O eclipse permite que você crie uma classe que cuida de cada operação, basta clicar no aviso e escolhar
+a opção de criar a classe
+
+- Informe um alias simples, exemplo "Cliente"
+
+Exemplos
+```abap
+// Deixa o framework cuidar da numeração e deixa somente leitura
+field (numbering: managed, readonly ) Id
+
+// mapear campos
+mapping for ZCLIENTE
+{
+  Id = id,
+  Nome = Nome,
+  ...
+}
+```
