@@ -3,7 +3,7 @@
 
 ```abap
 managed implementation in class zbp_003_zi_cliente unique;
-strict ( 2 );
+//strict ( 2 );
 
 define behavior for Z003_ZI_CLIENTE alias Cliente
 persistent table z003_zcliente
@@ -18,7 +18,15 @@ authorization master ( instance )
   field ( numbering: managed, readonly ) Clienteid;
 
   mapping for z003_zcliente {
+
+    Clienteid = clienteid;
+    Nome      = nome;
     BirthDate = birth_date;
+    Zipcode   = zipcode;
+    Street    = street;
+    HouseNum  = house_num;
+    Latitude  = latitude;
+    Longitude = longitude;
   }
 }
 ```
