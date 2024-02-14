@@ -1,5 +1,7 @@
 # Rascunho
 
+0) Crie um pacote, exemplo ZRAP
+
 1) Criar tabela, exemplo ZCLIENTE
 Objetivo: Armazena as informações
 Nomenclatura: Z<nome>
