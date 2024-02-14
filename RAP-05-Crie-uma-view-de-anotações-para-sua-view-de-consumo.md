@@ -2,18 +2,40 @@
 
 ```abap
 @Metadata.layer: #PARTNER
+
+@UI: {
+  headerInfo: { 
+    typeName: 'Cliente',
+    typeNamePlural: 'Students',
+    title: { 
+        type: #STANDARD,
+        label: 'Cliente',
+        value: 'Clienteid'
+    }
+  }   
+}
 annotate view Z003_ZC_CLIENTE
     with 
 {
+    @UI.facet: [{ 
+        id: 'Cliente',
+        purpose: #STANDARD,
+        type: #IDENTIFICATION_REFERENCE,
+        label: 'Cliente',
+        position: 10
+    }]
+
     @UI: {
         lineItem: [ {  position: 10, label: 'ID do cliente' } ],
-        identification: [ {  position: 10, label: 'Id do cliente' } ]
+        identification: [ {  position: 10, label: 'Id do cliente' } ],
+        selectionField: [ {position: 10 }]
     }
     Clienteid;
     
     @UI: {
         lineItem: [ {  position: 20, label: 'Nome' } ],
-        identification: [ {  position: 20, label: 'Nome' } ]
+        identification: [ {  position: 20, label: 'Nome' } ],
+        selectionField: [ {position: 20 }]
     }
     Nome;
     
