@@ -5,6 +5,7 @@
 @AccessControl.authorizationCheck: #NOT_REQUIRED
 @EndUserText.label: 'View de consumo do aluno'
 @Metadata.ignorePropagatedAnnotations: true
+@Metadata.allowExtensions: true
 @ObjectModel.usageType:{
     serviceQuality: #X,
     sizeCategory: #S,
@@ -40,6 +41,5 @@ as projection on ZI_ALUNO_VCD as Aluno
     @EndUserText.label: 'Data de Nascimento'
     DataNasc
 }
-
 ```
 - Salve e ative
