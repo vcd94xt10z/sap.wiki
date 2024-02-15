@@ -1,34 +1,44 @@
 - Crie uma entity root view
 
 ```abap
+@AbapCatalog.viewEnhancementCategory: [#NONE]
 @AccessControl.authorizationCheck: #NOT_REQUIRED
-@EndUserText.label: 'Dados do cliente'
-define root view entity Z003_ZC_CLIENTE
-as projection on Z003_ZI_CLIENTE as Cliente
+@EndUserText.label: 'View de consumo do aluno'
+@Metadata.ignorePropagatedAnnotations: true
+@ObjectModel.usageType:{
+    serviceQuality: #X,
+    sizeCategory: #S,
+    dataClass: #MIXED
+}
+define root view entity ZC_ALUNO_VCD 
+as projection on ZI_ALUNO_VCD as Aluno
 {
-    @EndUserText.label: 'ID do cliente'
-    key Clienteid,
+    @EndUserText.label: 'ID do Aluno'
+    key Alunoid,
     
-    @EndUserText.label: 'Nome'
-    Nome,
+    @EndUserText.label: 'Primeiro Nome'
+    Nome1,
     
-    @EndUserText.label: 'Data do aniversário'
-    BirthDate,
+    @EndUserText.label: 'Último Nome'
+    Nome2,
     
-    @EndUserText.label: 'CEP'
-    Zipcode,
+    @EndUserText.label: 'Idade'
+    Idade,
     
-    @EndUserText.label: 'Rua'
-    Street,
+    @EndUserText.label: 'Curso'
+    Curso,
     
-    @EndUserText.label: 'Número'
-    HouseNum,
+    @EndUserText.label: 'Duração Curso'
+    DuracaoCurso,
     
-    @EndUserText.label: 'Latitude'
-    Latitude,
+    @EndUserText.label: 'Status'
+    Status,
     
-    @EndUserText.label: 'Longitude'
-    Longitude
+    @EndUserText.label: 'Gênero'
+    Genero,
+    
+    @EndUserText.label: 'Data de Nascimento'
+    DataNasc
 }
 
 ```
