@@ -27,19 +27,22 @@ annotate view ZC_ALUNO_VCD
 
     @UI: { 
         lineItem: [{ position: 10, label: 'ID do Aluno' }],
-        identification: [{ position: 10, label: 'ID do Aluno' }]
+        identification: [{ position: 10, label: 'ID do Aluno' }],
+        selectionField: [{ position: 10 }]
     }
     Alunoid;
     
     @UI: { 
         lineItem: [{ position: 20, label: 'Primeiro Nome' }],
-        identification: [{ position: 20, label: 'Primeiro Nome' }]
+        identification: [{ position: 20, label: 'Primeiro Nome' }],
+        selectionField: [{ position: 20 }]
     }
     Nome1;
     
     @UI: { 
         lineItem: [{ position: 30, label: 'Último Nome' }],
-        identification: [{ position: 30, label: 'Último Nome' }]
+        identification: [{ position: 30, label: 'Último Nome' }],
+        selectionField: [{ position: 30 }]
     }
     Nome2;
     
