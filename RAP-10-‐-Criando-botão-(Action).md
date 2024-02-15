@@ -9,7 +9,25 @@ Behavior Definition
 ![image](https://github.com/vcd94xt10z/sap/assets/1169971/3d9e98a0-66d9-4c05-b237-4a0eedd37e90)  
 
 Crie um novo método na classe (clique no aviso)  
-![image](https://github.com/vcd94xt10z/sap/assets/1169971/dd80c9dd-eb00-433f-8c4c-1dacd32c3fc1)  
+
+```abap
+METHOD admitir.
+  MODIFY ENTITIES OF zi_aluno_vcd IN LOCAL MODE
+  ENTITY Aluno
+  UPDATE
+  FIELDS ( Status )
+  WITH VALUE #( FOR key in keys ( %tky = key-%tky Status = 'X' ) )
+  FAILED failed
+  REPORTED reported.
+  
+  READ ENTITIES OF zi_aluno_vcd IN LOCAL MODE
+  ENTITY Aluno
+  ALL FIELDS WITH CORRESPONDING #( keys )
+  RESULT DATA(alunos).
+  
+  result = VALUE #( FOR aluno in alunos ( %tky = aluno-%tky %param = aluno ) ).
+ENDMETHOD.
+```
 
 - teste
 
