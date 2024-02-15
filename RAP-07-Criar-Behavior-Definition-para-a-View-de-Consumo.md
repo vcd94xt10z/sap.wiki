@@ -4,8 +4,7 @@
 ```abap
 projection;
 //strict ( 2 );
-
-define behavior for Z003_ZC_CLIENTE alias Cliente
+define behavior for ZC_ALUNO_VCD alias Aluno
 {
   use create;
   use update;
