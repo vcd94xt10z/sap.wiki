@@ -1,22 +1,23 @@
 - Crie uma tabela no seu pacote
 
 ```abap
-@EndUserText.label : 'Dados do cliente'
-@AbapCatalog.enhancement.category : #EXTENSIBLE_ANY
+@EndUserText.label : 'Aluno'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
 @AbapCatalog.tableCategory : #TRANSPARENT
 @AbapCatalog.deliveryClass : #A
-@AbapCatalog.dataMaintenance : #ALLOWED
-define table z003_zcliente {
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zaluno_vcd {
 
   key client    : abap.clnt not null;
-  key clienteid : sysuuid_x16 not null;
-  nome          : abap.char(100);
-  birth_date    : abap.dats;
-  zipcode       : abap.int4;
-  street        : abap.char(160);
-  house_num     : abap.char(20);
-  latitude      : abap.dec(18,2);
-  longitude     : abap.dec(18,2);
+  key alunoid   : sysuuid_x16 not null;
+  nome1         : abap.char(100);
+  nome2         : abap.char(100);
+  idade         : abap.numc(4);
+  curso         : abap.char(50);
+  duracao_curso : abap.numc(4);
+  status        : abap_boolean;
+  genero        : abap.char(1);
+  data_nasc     : abap.dats;
 
 }
 ```
