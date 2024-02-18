@@ -36,21 +36,25 @@ Adicione o campo na view de consumo também
 Modifique a view de anotação
 ```abap
 @UI: { 
-        lineItem: [{ position: 80, label: 'Gênero' }],
-        identification: [{ position: 80, label: 'Gênero' }]
-    }
-    @Consumption.valueHelpDefinition: [
-        { 
-            entity: { name: 'ZI_GENDER_VCD', element: '' },
-            distinctValues: true,
-            additionalBinding: [{ 
-                localElement: 'GenderText',
-                usage: #FILTER_AND_RESULT 
-            }] 
-        }
-    ]
-    Genero;
-    
-    @UI.identification: [{ position: 85, label: '' }]
-    GenderText;
+	lineItem: [{ position: 80, label: 'Gênero' }],
+	identification: [{ position: 80, label: 'Gênero' }]
+}
+@Consumption.valueHelpDefinition: [
+	{ 
+		entity: { name: 'ZI_GENDER_VCD', element: 'Value' },
+		distinctValues: true,
+		additionalBinding: [{ 
+			localElement: 'GenderText',
+			element: 'Description',
+			usage: #FILTER_AND_RESULT 
+		}] 
+	}
+]
+Genero;
+
+@UI.identification: [{ position: 85, label: '' }]
+GenderText;
 ```
+
+![image](https://github.com/vcd94xt10z/sap/assets/1169971/0c6b9bfe-d1bc-4c0a-ad06-86a73d112808)
+
