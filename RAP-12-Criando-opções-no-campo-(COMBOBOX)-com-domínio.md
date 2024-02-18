@@ -26,3 +26,31 @@ as select from DDCDS_CUSTOMER_DOMAIN_VALUE_T( p_domain_name: 'ZRAP_VCD_GENDER_D'
     text as Description
 }
 ```
+
+Adicione uma associação e torne ela pública, coloque a descrição do gênero junto
+
+![image](https://github.com/vcd94xt10z/sap/assets/1169971/ba5ba007-3eb6-4a4a-b070-3b95cfff1dce)
+
+Adicione o campo na view de consumo também
+
+Modifique a view de anotação
+```abap
+@UI: { 
+        lineItem: [{ position: 80, label: 'Gênero' }],
+        identification: [{ position: 80, label: 'Gênero' }]
+    }
+    @Consumption.valueHelpDefinition: [
+        { 
+            entity: { name: 'ZI_GENDER_VCD', element: '' },
+            distinctValues: true,
+            additionalBinding: [{ 
+                localElement: 'GenderText',
+                usage: #FILTER_AND_RESULT 
+            }] 
+        }
+    ]
+    Genero;
+    
+    @UI.identification: [{ position: 85, label: '' }]
+    GenderText;
+```
