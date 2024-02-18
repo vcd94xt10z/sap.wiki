@@ -86,6 +86,10 @@ association to ZI_RESULTSEM_VCD as _resultsem on $projection.SemResult = _result
     key semestre as Semestre,
     sem_result as SemResult,
     
+    _curso.Description as curso_desc,
+    _semestre.Description as semestre_desc,
+    _resultsem.Description as resultsem_desc,
+    
     _aluno,
     _curso,
     _semestre,
