@@ -14,9 +14,9 @@ define table zaluno_ra_vcd {
     with foreign key zaluno_vcd
       where client = zaluno_ra_vcd.client
         and alunoid = zaluno_ra_vcd.alunoid;
-  key curso    : abap.char(10) not null;
-  key semestre : abap.char(10) not null;
-  sem_result   : abap.char(10);
+  key curso    : zcurso_vcd_e not null;
+  key semestre : zsemestre_vcd_e not null;
+  sem_result   : zsemresult_vcd_e;
 
 }
 ```
