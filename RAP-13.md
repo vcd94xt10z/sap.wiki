@@ -33,3 +33,63 @@ define table zaluno_ra_vcd {
 
 }
 ```
+
+Crie uma entity view para o curso, semestre e resultado do semestre, para os valores do domínio, exemplo
+
+```abap
+@AbapCatalog.viewEnhancementCategory: [#NONE]
+@AccessControl.authorizationCheck: #NOT_REQUIRED
+@EndUserText.label: 'Curso'
+@Metadata.ignorePropagatedAnnotations: true
+@Metadata.allowExtensions: true
+@ObjectModel.usageType:{
+    serviceQuality: #X,
+    sizeCategory: #S,
+    dataClass: #MIXED
+}
+define view entity ZI_CURSO_VCD 
+as select from DDCDS_CUSTOMER_DOMAIN_VALUE_T( p_domain_name: 'ZCURSO_VCD_D' )
+{
+    key domain_name,
+    key value_position,
+    @Semantics.language: true
+    key language,
+    value_low as Value,
+    
+    @Semantics.text: true
+    text as Description
+}
+
+```
+
+Crie uma entity view
+
+```abap
+@AbapCatalog.viewEnhancementCategory: [#NONE]
+@AccessControl.authorizationCheck: #NOT_REQUIRED
+@EndUserText.label: 'Interface para resultado acadêmico'
+@Metadata.ignorePropagatedAnnotations: true
+@ObjectModel.usageType:{
+    serviceQuality: #X,
+    sizeCategory: #S,
+    dataClass: #MIXED
+}
+define view entity ZI_RA_VCD as 
+select from zaluno_ra_vcd
+association to parent ZI_ALUNO_VCD as _aluno on $projection.Alunoid = _aluno.Alunoid
+association to ZI_CURSO_VCD as _curso on $projection.Curso = _curso.Value
+association to ZI_SEMESTRE_VCD as _semestre on $projection.Semestre = _semestre.Value
+association to ZI_RESULTSEM_VCD as _resultsem on $projection.SemResult = _resultsem.Value
+{
+    key alunoid as Alunoid,
+    key curso as Curso,
+    key semestre as Semestre,
+    sem_result as SemResult,
+    
+    _aluno,
+    _curso,
+    _semestre,
+    _resultsem
+}
+```
+
