@@ -2,6 +2,7 @@
 * Cenário de Ordem de Venda
 * Criando as tabelas de banco de dados
 * Criando uma CDS View de Interface para Cabeçalho
+* Mapeando campos da interface com a tabela
 * Criando uma CDS View de Consumo para Cabeçalho
 * Criando um serviço e testado
 * Criando id único
