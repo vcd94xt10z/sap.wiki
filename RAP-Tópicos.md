@@ -5,3 +5,8 @@
 * Criando uma CDS View de Consumo para Cabeçalho
 * Criando um serviço e testado
 * Criando anotações para campos da tela
+* Criando ações / botões
+* draft
+* virtual elements
+* campos obrigatórios
+* tabela de item dentro da tela de cabeçalho
