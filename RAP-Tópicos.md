@@ -15,6 +15,7 @@
 * draft
 * virtual elements
 * campos obrigatórios
+* campos somente leitura
 * tabela de item dentro da tela de cabeçalho
 * Validação
 * Determinação
