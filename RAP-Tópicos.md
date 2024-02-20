@@ -4,6 +4,8 @@
 * Criando uma CDS View de Interface para Cabeçalho
 * Criando uma CDS View de Consumo para Cabeçalho
 * Criando um serviço e testado
+* Criando id único
+* Criando auto incremento
 * Criando anotações para campos da tela
 * Colocando campos no filtro
 * Colocando campos na tabela
