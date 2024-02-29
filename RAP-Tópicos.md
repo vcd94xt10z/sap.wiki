@@ -19,4 +19,4 @@
 * Tabela de item dentro da tela de cabeçalho
 * Validação (valida uma entidade)
 * Determinação (permite preenchimento de algum campo da entidade)
-* Prechecks (Um tipo de validação)
+* Prechecks (Uma validação que você pode fazer ao modificar um campo, tipo onBlur do JavaScript)
