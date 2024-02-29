@@ -12,10 +12,11 @@
 * Colocando campos na tabela
 * Criando match code em campo
 * Criando ações / botões
-* draft
-* virtual elements
-* campos obrigatórios
-* campos somente leitura
-* tabela de item dentro da tela de cabeçalho
-* Validação
-* Determinação
+* Draft (Rascunho)
+* Virtual elements
+* Campos obrigatórios
+* Campos somente leitura
+* Tabela de item dentro da tela de cabeçalho
+* Validação (valida uma entidade)
+* Determinação (permite preenchimento de algum campo da entidade)
+* Prechecks (Um tipo de validação)
