@@ -20,4 +20,5 @@
 * Validação (valida uma entidade)
 * Determinação (permite preenchimento de algum campo da entidade)
 * Prechecks (Uma validação que você pode fazer ao modificar um campo, tipo onBlur do JavaScript)
-* Autorização
+* Autorização global
+* Custom entity
