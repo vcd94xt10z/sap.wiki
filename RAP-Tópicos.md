@@ -24,4 +24,5 @@
 * Autorização de instância
 * Changeset Processing
 * Validar multiplos registros
+* Trabalhando com objetos grandes (LOB) Upload de Arquivo
 * Custom entity
