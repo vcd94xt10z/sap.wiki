@@ -22,4 +22,5 @@
 * Prechecks (Uma validação que você pode fazer ao modificar um campo, tipo onBlur do JavaScript)
 * Autorização global
 * Autorização de instância
+* Changeset Processing
 * Custom entity
