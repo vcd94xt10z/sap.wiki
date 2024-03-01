@@ -1,20 +1,20 @@
 ChangeSet é a modificação que você pode fazer em mais de um registro no RAP
 
 Exemplo:
-* crie um botão "action" para atualizar algum campo no seu Behavior Definition de Interface
+* Crie um botão "action" para atualizar algum campo no seu Behavior Definition de Interface
 
 ```abap
 action atualizarStatus;
 ```
 
-* use o botão modificando sua Behavior Definition de Consumo
+* Use o botão modificando sua Behavior Definition de Consumo
 
 ```abap
 use action atualizarStatus;
 ```
 
-* crie o método
-* Coloque a seguinte anotação
+* Crie o método clicando no aviso e coloque o código para atualizar os registros
+* Coloque a seguinte anotação na sua Metadata Extensions
 
 ```abap
 @UI: {
