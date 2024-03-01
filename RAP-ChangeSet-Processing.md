@@ -34,7 +34,7 @@ use action atualizarStatus;
 
 ```json
 {
-  "settings": { ... },
+  "settings": {},
   "tableSettings": {
     "multiSelect": true
   }
