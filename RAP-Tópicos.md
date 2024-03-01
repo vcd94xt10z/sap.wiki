@@ -23,4 +23,5 @@
 * Autorização global
 * Autorização de instância
 * Changeset Processing
+* Validar multiplos registros
 * Custom entity
