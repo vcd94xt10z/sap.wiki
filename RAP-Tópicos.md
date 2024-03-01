@@ -25,4 +25,5 @@
 * Changeset Processing
 * Validar multiplos registros
 * Trabalhando com objetos grandes (LOB) Upload de Arquivo
+* Ação de copiar registros
 * Custom entity
