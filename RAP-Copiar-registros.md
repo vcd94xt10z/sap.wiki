@@ -19,9 +19,11 @@ METHOD copiarCliente.
   LOOP AT lt_cliente ASSINING FIELD-SYMBOL(<ls_cliente>).
     APPEND VALUE #( %cid = keys[ KEY entity %key = <ls_students>-%key ]-%cid
                    %is_draft = keys[ KEY entity %key = <ls_students>-%key ]-%param-%is_draft 
-                   %data = CORRESPONDING #( <ls_cliente> EXCEPT id ))
+                   %data = CORRESPONDING #( <ls_cliente> EXCEPT ClienteID ))
                  TO lt_cliente ASSIGNING FIELD-SYMBOL(<ls_newStudent>).
   ENDLOOP.
+
+  " comente a linha %is_draft se não quiser trabalhar com rascunho
 
   " Criar cópia
   MODIFY ENTITIES OF zi_cliente IN LOCAL MODE
@@ -33,3 +35,23 @@ METHOD copiarCliente.
   mapped-cliente = mapped_create-cliente.
 ENDMETHOD.
 ```
+
+Na sua Behavior Definition de Consumo
+
+```abap
+use action copiarCliente;
+```
+
+No metadata annotation
+
+```abap
+@UI: {
+  lineItem: [
+  {position: 10},
+  {type: #FOR_ACTION, dataAction: 'copiarCliente',label:'Copiar Cliente'}
+  ]
+}
+```
+
+
+
