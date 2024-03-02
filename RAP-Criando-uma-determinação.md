@@ -5,6 +5,7 @@ Behavior Definition da Interface
 ```abap
 determination setHora on save { field Data; }
 ```
+Clique no aviso para criar o método setHora
 
 Método
 ```abap
