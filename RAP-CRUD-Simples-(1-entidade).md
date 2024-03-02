@@ -52,6 +52,65 @@ projection on ZI_CLIENTE_P001
 }
 ```
 
+View de Anotação
+```abap
+@Metadata.layer: #CUSTOMER
+
+@UI: {
+  headerInfo: { 
+    typeName: 'Cliente',
+    typeNamePlural: 'Clientes',
+    title: { 
+        type: #STANDARD,
+        label: 'Cliente',
+        value: 'Clienteid'
+    },
+    description: {
+        value: 'Nome'
+    }
+  }   
+}
+annotate view ZC_CLIENTE_P001
+    with 
+{
+    @UI.facet: [{ 
+        id: 'Cliente',
+        purpose: #STANDARD,
+        type: #IDENTIFICATION_REFERENCE,
+        label: 'Cliente',
+        position: 10
+    }]
+
+    @UI: { 
+        lineItem: [{ position: 10, label: 'ID Cliente1' }],
+        identification: [{ position: 10, label: 'ID Cliente2' }],
+        selectionField: [{ position: 10 }]
+    }
+    Clienteid;
+    
+    @UI: { 
+        lineItem: [{ position: 20, label: 'Nome1' }],
+        identification: [{ position: 20, label: 'Nome2' }],
+        selectionField: [{ position: 20 }]
+    }
+    Nome;
+    
+    @UI: { 
+        lineItem: [{ position: 30, label: 'Email1' }],
+        identification: [{ position: 30, label: 'Email2' }],
+        selectionField: [{ position: 30 }]
+    }
+    Email;
+    
+    @UI: { 
+        lineItem: [{ position: 40, label: 'Data Nasc1' }],
+        identification: [{ position: 40, label: 'Data Nasc2' }],
+        selectionField: [{ position: 40, exclude: true }]
+    }
+    BornDate;
+}
+```
+
 Behavior Definition - Interface
 ```abap
 managed implementation in class zbp_i_cliente_p001 unique;
