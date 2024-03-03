@@ -240,3 +240,5 @@ define service ZSD_P002 {
 
 Crie o Service Binding  
 Pode ser tanto o V2 como V4. Quando for criar aponte sua Service Definition criada anteriormente
+
+Pronto! Publique o serviço e teste no navegador
