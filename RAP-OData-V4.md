@@ -1,0 +1,1 @@
+Quanto estiver fazendo um CRUD usando ODataV4, é necessário usar rascunho (Draft) para que a opção de criação apareça!
