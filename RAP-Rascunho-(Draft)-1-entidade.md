@@ -172,6 +172,44 @@ late numbering
 }
 ```
 
+Crie a tabela de rascunho (clique no aviso para o assistente criar)
+```abap
+@EndUserText.label : 'Draft Cliente'
+@AbapCatalog.enhancement.category : #EXTENSIBLE_ANY
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zcliented_p002 {
+
+  key mandt          : mandt not null;
+  key clienteid      : abap.int4 not null;
+  key draftuuid      : sdraft_uuid not null;
+  nome               : abap.char(120);
+  email              : abap.char(255);
+  borndate           : abap.dats;
+  lastchangedat      : timestampl;
+  locallastchangedat : timestampl;
+  "%admin"           : include sych_bdl_draft_admin_inc;
+
+}
+```
+
+Crie a classe do comportamento (clique no aviso para o assistente criar)
+```abap
+METHOD adjust_numbers.
+    DATA: ld_maxid TYPE int4.
+
+    SELECT SINGLE MAX( clienteid )
+      FROM zcliente_p002
+      INTO @ld_maxid.
+
+    LOOP AT mapped-cliente REFERENCE INTO DATA(entity).
+        ld_maxid = ld_maxid + 1.
+        entity->Clienteid = ld_maxid.
+    ENDLOOP.
+  ENDMETHOD.
+```
+
 Crie o comportamento do consumo
 ```abap
 projection;
@@ -200,5 +238,5 @@ define service ZSD_P002 {
 }
 ```
 
-Crie o Service Binding
+Crie o Service Binding  
 Pode ser tanto o V2 como V4. Quando for criar aponte sua Service Definition criada anteriormente
