@@ -10,3 +10,7 @@ Uma aplicação RAP consistente basicamente dos seguintes elementos:
 - Classes: Algumas funcionalidades, devem ser completadas escrevendo código ABAP e usando a linguagem EML (Entity Manipulation Language)
 - Service Definition: Define quais entidades de consumo (View de Consumo) estaram disponíveis no serviço
 - Service Binding: Define qual protocolo o serviço estará disponível como ODataV2, ODataV4 etc.
+
+Caso você tenha algum requisito que o RAP Padrão não te atende, você pode criar uma aplicação usando Fiori Elements e customizar a aplicação.
+
+Caso pode publicar uma aplicação RAP e gerar uma aplicação Fiori Elements em cima dela.
