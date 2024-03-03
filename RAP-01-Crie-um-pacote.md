@@ -1,3 +1,0 @@
-- Acesse o ambiente ABAP Cloud Trial
-- Crie um pacote
-- Adicione o pacote aos favoritos
