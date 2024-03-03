@@ -1,4 +1,4 @@
-O recurso de rascunho permite que o sistema salve o que foi digitado antes de salvar o registro de fato
+O recurso de rascunho permite que o sistema salve o que foi digitado em uma tabela auxiliar antes de salvar o registro de fato na tabela principal
 
 Observações
 * Draft funciona com ODataV2 e V4 mas funciona melhor com V4.
