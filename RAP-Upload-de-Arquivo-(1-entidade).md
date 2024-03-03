@@ -1,3 +1,7 @@
+Para usar upload, é obrigatório:
+* usar draft
+* usar ODataV4 (V2 também funciona mas em algumas situações, da DUMP)
+
 Crie uma tabela conforme modelo
 ```abap
 @EndUserText.label : 'Anexo'
