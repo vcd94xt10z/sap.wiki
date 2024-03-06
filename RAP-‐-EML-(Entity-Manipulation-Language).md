@@ -8,12 +8,15 @@ READ ENTITIES OF ZI_log_p001 IN LOCAL MODE
 
 Operação de Criação
 ```abap
+" Cria uma tabela interna com os campos de dados e os campos do framework
+" que iniciam com %
 DATA: lt_header TYPE TABLE FOR CREATE zi_zso_header_001.
+
 DATA: ls_header LIKE LINE OF lt_header.
 
 CLEAR ls_header.
 
-" passar o CID é obrigatório para funcionar
+" passar o CID (obrigatório para funcionar)
 ls_header-%cid = '3'.
 
 " preencha os dados
@@ -21,27 +24,32 @@ ls_header-Erdat        = sy-datum.
 ls_header-Customerid   = 1.
 ls_header-Customername = 'TESTE'.
 
-" é obrigatório habilitar os campos para funcionar
+" habilitar os campos para funcionar (obrigatório para funcionar)
 ls_header-%control-Erdat        = if_abap_behv=>mk-on.
 ls_header-%control-Customerid   = if_abap_behv=>mk-on.
 ls_header-%control-Customername = if_abap_behv=>mk-on.
 
 APPEND ls_header TO lt_header.
 
-MODIFY ENTITIES OF zi_zso_header_001
-ENTITY Header
-CREATE FROM lt_header
-MAPPED DATA(ls_mapped)
-FAILED DATA(ls_failed)
-REPORTED DATA(ls_reported).
+MODIFY ENTITIES OF zi_zso_header_001 " CDS Root Entity de Interface
+ENTITY Header               " Apelido
+CREATE FROM lt_header       " Dados + campos %
+MAPPED DATA(ls_mapped)      " Mapeamento de chaves (table key value)
+FAILED DATA(ls_failed)      " Detalhes da operação que não deu certo
+REPORTED DATA(ls_reported). " Mensagens de erro
 
 IF ls_failed IS NOT INITIAL.
-  CALL METHOD out->write
+  CALL METHOD lo_out->write
 	EXPORTING
 	  data = ls_failed
 	  name = 'Failed'.
 ELSE.
   COMMIT ENTITIES.
+
+  CALL METHOD lo_out->write
+	EXPORTING
+	  data = lt_header
+	  name = 'Dados'.
 ENDIF.
 ```
 
