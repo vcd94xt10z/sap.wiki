@@ -35,7 +35,14 @@ MAPPED DATA(ls_mapped)
 FAILED DATA(ls_failed)
 REPORTED DATA(ls_reported).
 
-COMMIT ENTITIES.
+IF ls_failed IS NOT INITIAL.
+  CALL METHOD out->write
+	EXPORTING
+	  data = ls_failed
+	  name = 'Failed'.
+ELSE.
+  COMMIT ENTITIES.
+ENDIF.
 ```
 
 Operação de modificação
