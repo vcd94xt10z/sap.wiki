@@ -239,3 +239,8 @@ ELSE.
 	  name = 'Dados'.
 ENDIF.
 ```
+
+Temos também a instrução que faz modificações em mais de uma entidade ao mesmo tempo (Cria, atualiza e deleta)
+```abap
+MODIFY ENTITIES OPERATIONS
+```
