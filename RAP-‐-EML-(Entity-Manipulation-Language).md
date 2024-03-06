@@ -102,6 +102,7 @@ APPEND ls_target TO lt_target.
 
 ls_item-%cid_ref = 'CAB'.
 ls_item-%target  = lt_target.
+APPEND ls_item TO lt_item.
 
 MODIFY ENTITIES OF zi_zso_header_001
 ENTITY Header
