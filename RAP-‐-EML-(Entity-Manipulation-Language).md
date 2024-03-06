@@ -1,3 +1,9 @@
+Campos o Framework
+```abap
+%CID = Content ID é a chave primária temporária da sua instância, é usada quando a chave primária ainda não foi gerada
+%CID_REF = Content ID de referência, é usado nas composições, quando é necessário referenciar o %CID do parent
+```
+
 Operação de leitura
 ```abap
 READ ENTITIES OF ZI_log_p001 IN LOCAL MODE
