@@ -36,6 +36,33 @@ CALL METHOD lo_out->write
 	  name = 'Dados'.
 ```
 
+Operação de leitura (entidade root e composição)
+```abap
+READ ENTITIES OF zi_zso_header_001
+
+ENTITY Header
+ALL FIELDS WITH VALUE #( ( %tky-Soid = 1 ) )
+RESULT DATA(lt_dados1)
+
+ENTITY Header
+BY \_item
+ALL FIELDS WITH VALUE #( ( %tky-Soid = 1 ) )
+RESULT DATA(lt_dados2)
+
+FAILED DATA(ls_failed)
+REPORTED DATA(ls_reported).
+
+CALL METHOD lo_out->write
+  EXPORTING
+	data = lt_dados1
+	name = 'Dados1'.
+
+CALL METHOD lo_out->write
+  EXPORTING
+	data = lt_dados2
+	name = 'Dados2'.
+```
+
 Operação de Criação
 ```abap
 " Cria uma tabela interna com os campos de dados e os campos do framework
