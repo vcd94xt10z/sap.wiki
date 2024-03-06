@@ -4,12 +4,32 @@ Campos o Framework
 %CID_REF = Content ID de referência, é usado nas composições, quando é necessário referenciar o %CID do parent
 ```
 
-Operação de leitura
+Operação de leitura (1 entidade)
 ```abap
-READ ENTITIES OF ZI_log_p001 IN LOCAL MODE
-     ENTITY Log
-     FIELDS ( Hora ) WITH CORRESPONDING #( keys )
-     RESULT DATA(lt_log).
+DATA: lt_tab TYPE TABLE FOR READ IMPORT zi_zso_header_001.
+DATA: ls_tab LIKE LINE OF lt_tab.
+
+CLEAR ls_tab.
+
+" chave primária
+ls_tab-%tky-Soid = 1.
+
+" campos que você quer retornar
+ls_tab-%control-Customerid   = if_abap_behv=>mk-on.
+ls_tab-%control-Customername = if_abap_behv=>mk-on.
+
+APPEND ls_tab TO lt_tab.
+
+READ ENTITY zi_zso_header_001
+FROM lt_tab
+RESULT DATA(lt_dados)
+FAILED DATA(ls_failed)
+REPORTED DATA(ls_reported).
+
+CALL METHOD lo_out->write
+	EXPORTING
+	  data = lt_dados
+	  name = 'Dados'.
 ```
 
 Operação de Criação
