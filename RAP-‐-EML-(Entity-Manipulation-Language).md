@@ -62,50 +62,50 @@ ENDIF.
 Operação de criação por associação
 ```abap
 DATA: lt_header TYPE TABLE FOR CREATE zi_zso_header_001.
-    DATA: ls_header LIKE LINE OF lt_header.
-    DATA: lt_item TYPE TABLE FOR CREATE zi_zso_header_001\_item.
-    DATA: ls_item LIKE LINE OF lt_item.
+DATA: ls_header LIKE LINE OF lt_header.
+DATA: lt_item TYPE TABLE FOR CREATE zi_zso_header_001\_item.
+DATA: ls_item LIKE LINE OF lt_item.
 
-    DATA: lt_target LIKE ls_item-%target.
-    DATA: ls_target LIKE LINE OF lt_target.
+DATA: lt_target LIKE ls_item-%target.
+DATA: ls_target LIKE LINE OF lt_target.
 
-    " cabeçalho
-    CLEAR ls_header.
-    ls_header-%cid         = 'CAB'.
-    ls_header-Erdat        = sy-datum.
-    ls_header-Customerid   = 1.
-    ls_header-Customername = 'JOSÉ'.
+" cabeçalho
+CLEAR ls_header.
+ls_header-%cid         = 'CAB'.
+ls_header-Erdat        = sy-datum.
+ls_header-Customerid   = 1.
+ls_header-Customername = 'JOSÉ'.
 
-    ls_header-%control-Erdat        = if_abap_behv=>mk-on.
-    ls_header-%control-Customerid   = if_abap_behv=>mk-on.
-    ls_header-%control-Customername = if_abap_behv=>mk-on.
+ls_header-%control-Erdat        = if_abap_behv=>mk-on.
+ls_header-%control-Customerid   = if_abap_behv=>mk-on.
+ls_header-%control-Customername = if_abap_behv=>mk-on.
 
-    APPEND ls_header TO lt_header.
+APPEND ls_header TO lt_header.
 
-    " item 1
-    ls_target-%cid  = 'ITEM1'.
-    ls_target-Matnr = '101'.
-    ls_target-Maktx = 'PILHA'.
+" item 1
+ls_target-%cid  = 'ITEM1'.
+ls_target-Matnr = '101'.
+ls_target-Maktx = 'PILHA'.
 
-    ls_target-%control-Matnr = if_abap_behv=>mk-on.
-    ls_target-%control-Maktx = if_abap_behv=>mk-on.
-    APPEND ls_target TO lt_target.
+ls_target-%control-Matnr = if_abap_behv=>mk-on.
+ls_target-%control-Maktx = if_abap_behv=>mk-on.
+APPEND ls_target TO lt_target.
 
-    ls_item-%cid_ref = 'CAB'.
-    ls_item-%target  = lt_target.
-    APPEND ls_item TO lt_item.
+ls_item-%cid_ref = 'CAB'.
+ls_item-%target  = lt_target.
+APPEND ls_item TO lt_item.
 
-    MODIFY ENTITIES OF zi_zso_header_001
-    ENTITY Header
-    CREATE FROM lt_header
-    CREATE BY \_item FROM lt_item
-    MAPPED DATA(ls_mapped)
-    FAILED DATA(ls_failed)
-    REPORTED DATA(ls_reported).
+MODIFY ENTITIES OF zi_zso_header_001
+ENTITY Header
+CREATE FROM lt_header
+CREATE BY \_item FROM lt_item
+MAPPED DATA(ls_mapped)
+FAILED DATA(ls_failed)
+REPORTED DATA(ls_reported).
 
-    IF ls_failed IS INITIAL.
-      COMMIT ENTITIES.
-    ENDIF.
+IF ls_failed IS INITIAL.
+  COMMIT ENTITIES.
+ENDIF.
 ```
 
 Operação de modificação
