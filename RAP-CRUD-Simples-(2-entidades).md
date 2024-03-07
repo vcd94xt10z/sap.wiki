@@ -379,3 +379,36 @@ define service ZVCD1_SD_001 {
 
 Crie o Service Binding V2 ou V4  
 * Salve, ative, publique e teste
+
+
+***
+
+Caso for utilizado early numbering, o que muda são os métodos
+```abap
+METHOD earlynumbering_create.
+    DATA: ld_maxid TYPE int4.
+
+    SELECT SINGLE MAX( soid )
+      FROM zso_header_001
+      INTO @ld_maxid.
+
+    LOOP AT entities INTO DATA(entity).
+        ld_maxid = ld_maxid + 1.
+        mapped-header = VALUE #( ( %cid = entity-%cid Soid = ld_maxid ) ).
+    ENDLOOP.
+  ENDMETHOD.
+
+  METHOD earlynumbering_cba_Item.
+  DATA: ld_maxid TYPE int4.
+
+    LOOP AT entities ASSIGNING FIELD-SYMBOL(<ls_entity>).
+      LOOP AT <ls_entity>-%target ASSIGNING FIELD-SYMBOL(<ls_item_create>).
+      ld_maxid = ld_maxid + 1.
+        INSERT VALUE #( %cid            = <ls_item_create>-%cid
+                        Soid  = <ls_entity>-Soid
+                        Posnr      = ld_maxid )
+                        INTO TABLE mapped-item.
+      ENDLOOP.
+    ENDLOOP.
+  ENDMETHOD.
+```
