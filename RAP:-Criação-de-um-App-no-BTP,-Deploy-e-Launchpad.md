@@ -19,3 +19,5 @@ SAP Build Work Zone, standard edition
 
 ![image](https://github.com/vcd94xt10z/sap/assets/1169971/8d6b3a4a-f44e-427a-8c40-5919f4af60ec)
 
+* Ao acessar seu App pelo Launchpad, o erro pode ocorrer "403 Forbidden - The request has been blocked by UCON."
+* Algumas páginas de internet dizem que isso é um bug da conta trial e que algumas horas depois, o app ficou acessível sem nenhuma ação, portanto, aguarde e tente acessar mais tarde.
