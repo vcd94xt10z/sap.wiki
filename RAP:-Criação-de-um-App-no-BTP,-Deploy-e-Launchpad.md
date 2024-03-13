@@ -1,3 +1,5 @@
+Atualizado 13/03/2024!!
+
 * Entre no BAS
 * Logue no Cloud Foundry (A senha do SAP Universal ID e do CloudFoundry podem ser diferentes, caso esteja dando erro ao logar, redefina a senha. Os passo a passo pode ser visto nos links abaixo
 
@@ -7,17 +9,15 @@ https://accounts.sap.com/ui/createForgottenPasswordMail?spId=55365985e4b07dc3abd
 * Crie um App na opção "Project from template"
 * List Report Page
 * Data Source: Connect to a System
-* System: ABAP
-* Escolha sua entidade e configurações e finalize
-* Faça Deploy
+* System: Cloud Foundry (tem que ser Cloud Foundry senão o App não é enviado ao repositório HTML5 Apps)
+* Escolha sua entidade, etc
+* Marque para configurar o launchpad e o deploy 
+* Finalize
+* Faça sua aplicação
+* Para enviar ao cloudfoundry, clique com o direito no arquivo mta.yaml e clique em "Build MTA Project"
+* Faça Deploy, ao finalizar seu app estará disponível como HTML5 Apps, ficando visível no SAP Build Work Zone, standard edition
 
 SAP Build Work Zone, standard edition
 * Ao entrar, crie um objeto de cada (Grupo, Role etc)
-* No App
-
-![image](https://github.com/vcd94xt10z/sap/assets/1169971/f6b3ee78-d4e9-44ad-a5ae-94baa18f9198)
-
-![image](https://github.com/vcd94xt10z/sap/assets/1169971/8d6b3a4a-f44e-427a-8c40-5919f4af60ec)
-
-* Ao acessar seu App pelo Launchpad, o erro pode ocorrer "403 Forbidden - The request has been blocked by UCON."
-* Algumas páginas de internet dizem que isso é um bug da conta trial e que algumas horas depois, o app ficou acessível sem nenhuma ação, portanto, aguarde e tente acessar mais tarde.
+* Atualize o HTML5 Apps e seu app estará disponível no Content Explorer
+* Ao configurar tudo, acesse o Launchpad e seu app vai funcionar com as requisições OData e tudo mais
