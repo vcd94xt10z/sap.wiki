@@ -48,27 +48,33 @@ liveChangePrice: function(oEvent){
                 }else{
                     val = "";
                 }
-                
+
                 // GAMBIARRA para atualizar o model usando formatação e liveUpdate ao mesmo tempo
                 // caso encontre uma solução melhor, faço o ajuste no futuro
+                
                 //_oInput.setValue(val);
-                var oView = this.getView();
-                var oModel  = oView.getModel();
-                var oData   = oModel.getData();
-                var oContext = _oInput.getBindingContext();
 
-                if(oContext == undefined){
+                var oView      = this.getView();
+                var oModel     = oView.getModel();
+                var oData      = oModel.getData();
+                var oContext   = _oInput.getBindingContext();
+                var sInputPath = _oInput.mBindingInfos.value.binding.sPath;
+                //debugger;
+                
+                if(sInputPath == "/TotalFrete"){
                     // TotalFrete
                     oData.TotalFrete = parseFloat(val);
                 }else{
                     //var oObject = oContext.getObject();
-                    var sPath   = oContext.getPath();
-                    var aPath   = sPath.split("/");
-                    var iIndex  = [];
+                    var sPath  = oContext.getPath();
+                    var aPath  = sPath.split("/");
+                    var iIndex = [];
 
                     // PrecoUni
-                    iIndex = parseInt(aPath[2]);
-                    oData.toOVItem[iIndex].PrecoUni = parseFloat(val);
+                    if(sInputPath == "PrecoUni"){
+                        iIndex = parseInt(aPath[2]);
+                        oData.toOVItem[iIndex].PrecoUni = parseFloat(val);
+                    }
                 }
 
                 this.recalcOrder();
