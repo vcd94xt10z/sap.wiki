@@ -39,6 +39,7 @@ method IF_RAP_QUERY_PROVIDER~SELECT.
 
   io_response->set_data( it_data = lt_data ).
   io_response->set_total_number_of_records( iv_total_number_of_records = lines( lt_data ) ).
+ENDMETHOD.
 ```
 
 ### Crie o Service Definition
