@@ -3,6 +3,7 @@ Criando uma CDS View com base na lógica de um método ABAP
 https://community.sap.com/t5/technology-blogs-by-members/how-to-use-a-rfc-function-module-using-restful-abap-programming/ba-p/13520657
 
 ### Criar custom entity pelo Eclipse
+```abap
 @EndUserText.label: 'Dados do cliente'
 @ObjectModel.query.implementedBy: 'ABAP:ZCL_CLIENTE_CE'
 define custom entity ZI_CLIENTE_CE
@@ -10,6 +11,7 @@ define custom entity ZI_CLIENTE_CE
   key kunnr               : kunnr;
       nome                : char100;
 }
+```
 
 ### Criar classe ZCL_CLIENTE_CE
 - Crie a classe
@@ -43,10 +45,12 @@ ENDMETHOD.
 ```
 
 ### Crie o Service Definition
+```abap
 @EndUserText.label: 'Service Definition para ZI_CLIENTE_CE'
 define service ZI_CLIENTE_CE_SD {
   expose ZI_CLIENTE_CE as ZI_CLIENTE_CE;
 }
+```
 
 ## Crie o Service Binding
 - Crie e publique
