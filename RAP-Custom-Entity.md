@@ -1,3 +1,52 @@
 Criando uma CDS View com base na lógica de um método ABAP
 
 https://community.sap.com/t5/technology-blogs-by-members/how-to-use-a-rfc-function-module-using-restful-abap-programming/ba-p/13520657
+
+### Criar custom entity pelo Eclipse
+@EndUserText.label: 'Dados do cliente'
+@ObjectModel.query.implementedBy: 'ABAP:ZCL_CLIENTE_CE'
+define custom entity ZI_CLIENTE_CE
+{
+  key kunnr               : kunnr;
+      nome                : char100;
+}
+
+### Criar classe ZCL_CLIENTE_CE
+- Crie a classe
+- Coloque a interface IF_RAP_QUERY_PROVIDER
+- Implemente o método IF_RAP_QUERY_PROVIDER~SELECT
+
+```abap
+method IF_RAP_QUERY_PROVIDER~SELECT.
+  DATA: ls_data        TYPE zi_cliente_ce.
+  DATA: lt_data        TYPE STANDARD TABLE OF zi_cliente_ce.
+
+  DATA(lo_paging)    = io_request->get_paging( ).
+  DATA(ld_page_size) = lo_paging->get_page_size( ).
+  DATA(ld_offset)    = lo_paging->get_offset( ).
+
+  DATA(lt_parameters) = io_request->get_parameters( ).
+  DATA(lo_elements)   = io_request->get_requested_elements( ).
+  DATA(ld_search)     = io_request->get_search_expression( ).
+  DATA(lo_filter)     = io_request->get_filter( ).
+
+  DATA(ld_filter)        = lo_filter->get_as_sql_string( ).
+  DATA(lt_filter_ranges) = lo_filter->get_as_ranges( ).
+
+  SELECT *
+  INTO TABLE lt_data
+  FROM zcliente.
+
+  io_response->set_data( it_data = lt_data ).
+  io_response->set_total_number_of_records( iv_total_number_of_records = lines( lt_data ) ).
+```
+
+### Crie o Service Definition
+@EndUserText.label: 'Service Definition para ZI_CLIENTE_CE'
+define service ZI_CLIENTE_CE_SD {
+  expose ZI_CLIENTE_CE as ZI_CLIENTE_CE;
+}
+
+## Crie o Service Binding
+- Crie e publique
+- Teste o serviço oData pelo SAP Gateway Client
