@@ -4,7 +4,6 @@ set fromIP=localhost
 set fromPort=3200
 set toIP=sap.pequenalondres.com
 set toPort=80
-
 @echo on 
 
 :: lista regras
