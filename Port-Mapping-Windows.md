@@ -1,3 +1,4 @@
+```sh
 @echo off 
 set fromIP=localhost
 set fromPort=3200
@@ -14,3 +15,4 @@ netsh interface portproxy reset
 
 :: faz mapeamento
 netsh interface portproxy add v4tov4 listenaddress=%toIP% listenport=%toPort% connectaddress=%fromIP% connectport=%fromPort%
+```
