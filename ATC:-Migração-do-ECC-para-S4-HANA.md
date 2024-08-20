@@ -13,7 +13,7 @@ Algumas tabelas foram substituídas mas não foram excluídas do sistema. Não q
 - VBUK/VBUP excluídas, campos incorporados nas tabelas de SD VBAK, VBAP, LIKP etc
 - VBRK/VBRP tem campo DRAFT para rascunho de um App Fiori, basta passar space nos SELECTs (CDS Views equivalentes V_VBUK_CDS e V_VBUP_CDS)
 - SKA1, SKB1 podem permanecer, segundo a nota 2431747, os dados das tabelas podem ter mudado mas não oferece uma opção clara de alternativa.
-- MLCD: A nota não diz claramente um dê para de tabelas, ou fornece uma CDS View compatível. Os funcionais também não sabem claramente o que fazer, portanto, simplemente é utilizado o pseudo comentário
+- MLCD/ckmlpp: A nota 2354768 não diz claramente um dê para de tabelas, ou fornece uma CDS View compatível. Os funcionais também não sabem claramente o que fazer, portanto, simplemente é utilizado o pseudo comentário
 
 # Troca de BAPIs
 * BAPI_PO_CREATE    => BAPI_PO_CREATE1 (é possível usar a função EHSWA_112_PO_BAPI_CONVERT para converter o formato antigo para o novo)
