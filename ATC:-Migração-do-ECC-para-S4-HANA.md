@@ -38,6 +38,9 @@ Verifique o Wiki sobre BSEG
 - OMSL: Exibe quantas casas o material vai trabalhar, mesmo com 40 caracteres
 - FLETS: Exibe se no sistema esta ativado a extensão dos materiais e outros campos
 
+## Missing include ...
+Para resolver, basta entrar no objeto e modificar alguma coisa como colocar um comentário e ativar novamente.
+
 ## Correções Semi Automáticas
 Se você rodar o ATC no SAP GUI, não terá nenhuma assistência para fazer os ajustes, tudo deverá ser manual. Agora se você usar o Eclipse e rodar o ATC no objeto desejado, ele tem uma opção de "Quick Fix" que te diz como substituir o código. Nem todo o objeto tem esse recurso.
 
