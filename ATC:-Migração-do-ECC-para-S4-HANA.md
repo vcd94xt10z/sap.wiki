@@ -30,15 +30,15 @@ Algumas tabelas foram substituídas mas não foram excluídas do sistema. Não q
 # Nota 0002268063
 As tabelas abaixo não tem nenhuma CDS view de acordo com a lista de utilizações e nomenclatura, colocar apenas pseudo comentário
 
-S021: dados do item da ordem para material
-S022: dados de operação para centro de trabalho
-S023: totais para material
-S024: totais para centro de trabalho
-S025: plano de execução
-S026: utilização de material
-S028: estatística de ponto de contagem
-S225: Entradas de mercadorias: produção repetitiva
-S227: Custos do produto: produção repetitiva
+S021: dados do item da ordem para material  
+S022: dados de operação para centro de trabalho  
+S023: totais para material  
+S024: totais para centro de trabalho  
+S025: plano de execução  
+S026: utilização de material  
+S028: estatística de ponto de contagem  
+S225: Entradas de mercadorias: produção repetitiva  
+S227: Custos do produto: produção repetitiva  
 
 # Sobre BSEG e ACDOCA
 
