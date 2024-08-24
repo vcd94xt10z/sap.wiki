@@ -1,0 +1,19 @@
+O SAP Web IDE pode ser usado para criar e modificar Apps Fiori na versão antiga, que não é suportada no VSCode ou no BAS.
+
+Guia oficial  
+https://help.sap.com/docs/web-ide/sap-web-ide-full-stack/install-sap-web-ide-personal-edition
+
+1) Baixe e instale o Java 7 (tem que ser essa versão senão não funciona!)
+
+2) Baixe o zip do SAP Web IDE  
+https://tools.hana.ondemand.com/#sapui5
+
+3) Extraia no C:\SAPWebIDE
+
+4) Execute o arquivo C:\SAPWebIDE\eclipse\orion.exe  
+Uma janela da linha de comando vai ficar aberta, apenas minimize
+
+5) Acesse pelo navegador, de preferencia um moderno como Google Chrome  
+http://localhost:8080/webide/index.html
+
+6) Crie uma conta local e faça login
