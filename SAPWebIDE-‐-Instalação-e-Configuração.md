@@ -18,7 +18,7 @@ http://localhost:8080/webide/index.html
 
 6) Crie uma conta local e faça login
 
-7) Crie o arquivo de destination do seu ambiente conforme modelo
+7) Crie o arquivo de destination do seu ambiente conforme modelo  
 https://help.sap.com/docs/web-ide/sap-web-ide-full-stack/connect-remote-systems-in-sap-web-ide-personal-edition  
 
 Local  
