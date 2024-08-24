@@ -20,6 +20,4 @@ http://localhost:8080/webide/index.html
 
 7) Crie o arquivo de destination do seu ambiente conforme modelo  
 https://help.sap.com/docs/web-ide/sap-web-ide-full-stack/connect-remote-systems-in-sap-web-ide-personal-edition  
-
-Local  
-C:\SAPWebIDE\eclipse\config_master\service.destinations\destinations
+Local: C:\SAPWebIDE\eclipse\config_master\service.destinations\destinations
