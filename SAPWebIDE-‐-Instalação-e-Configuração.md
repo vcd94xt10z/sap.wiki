@@ -22,4 +22,20 @@ http://localhost:8080/webide/index.html
 https://help.sap.com/docs/web-ide/sap-web-ide-full-stack/connect-remote-systems-in-sap-web-ide-personal-edition  
 Local: C:\SAPWebIDE\eclipse\config_master\service.destinations\destinations
 
-Ao tentar estender um App standard no MiniSAP ECC, criando um projeto de extensão e colocando um botão simples ou um alert no controller, o deploy deu certo mas o App Z com estensão não funciona, gerando vários erros no console.
+Exemplo
+
+```abap
+Description=NPL description
+Type=HTTP
+TrustAll=true
+Authentication=NoAuthentication
+Name=NPL
+ProxyType=Internet
+URL=https://vhcalnplci:44300
+WebIDEUsage=odata_abap,odata_gen,ui5_execute_abap,dev_abap,bsp_execute_abap,odata_xs
+WebIDESystem=NPL
+WebIDEEnabled=true
+sap-client=001
+```
+
+Ao tentar estender um App standard no MiniSAP ECC, criando um projeto de extensão e colocando um botão simples ou um alert no controller, o deploy deu certo mas o App Z com estensão não funciona, gerando vários erros no console. 
