@@ -21,3 +21,5 @@ http://localhost:8080/webide/index.html
 7) Crie o arquivo de destination do seu ambiente conforme modelo  
 https://help.sap.com/docs/web-ide/sap-web-ide-full-stack/connect-remote-systems-in-sap-web-ide-personal-edition  
 Local: C:\SAPWebIDE\eclipse\config_master\service.destinations\destinations
+
+Ao tentar estender um App standard no MiniSAP ECC, criando um projeto de extensão e colocando um botão simples ou um alert no controller, o deploy deu certo mas o App Z com estensão não funciona, gerando vários erros no console.
