@@ -52,6 +52,17 @@
 
 ![image](https://github.com/user-attachments/assets/72bc5e9d-8c0c-497c-ba99-19a3ec5891e4)
 
+14) Copie e modifique o arquivo de tradução original
 
+![image](https://github.com/user-attachments/assets/3ff907fd-d1ff-4854-9114-a003ec9aa4c6)
 
+15) Modifique o método onInit do Controller estendido e adicione as linhas conforme imagem
+
+![image](https://github.com/user-attachments/assets/5f4ef4cb-089f-48ee-9573-7a965ea13dec)
+
+16) Teste
+
+![image](https://github.com/user-attachments/assets/47a22ed2-5ab6-42a6-9357-b1fbd7759706)
+
+![image](https://github.com/user-attachments/assets/e81bb8e4-292a-40f6-884b-baa7a3aff169)
 
