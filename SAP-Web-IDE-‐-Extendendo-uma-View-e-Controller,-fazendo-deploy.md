@@ -29,5 +29,23 @@ Clique com o direito do mouse para ver se é possível estender o item. Se estiv
 
 ![image](https://github.com/user-attachments/assets/14a47038-3234-4647-bea5-24aea72987ea)
 
+No arquivo Component.js é possível ver as modificações feitas
+
+![image](https://github.com/user-attachments/assets/44c1d9d3-4989-4660-a668-fb497be312fe)
+
+Após fazer as extensões, faça o deploy
+
+![image](https://github.com/user-attachments/assets/14fe59ba-24d9-4370-94c3-0efbdc2dba1e)
+
+Se for um novo App, deixe a opção "Deploy a new application", senão mude para "Update an existing application"
+
+![image](https://github.com/user-attachments/assets/5289845f-74b8-49c6-854d-da495f5da13a)
+
+Escolha o nome do App, descrição, pacote, request etc, e finalize o deploy
+
+![image](https://github.com/user-attachments/assets/b4552df1-ce54-4d11-be71-2ce5f5af603a)
+
+
+
 
 
