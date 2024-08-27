@@ -7,12 +7,12 @@ Notas principais
 CDS para substituir KNKK
 
 ```abap
-@AbapCatalog.sqlViewName: 'ZV_KNVV'
+@AbapCatalog.sqlViewName: 'ZV_KNKK'
 @AbapCatalog.compiler.compareFilter: true
 @AbapCatalog.preserveKey: true
 @AccessControl.authorizationCheck: #NOT_REQUIRED
 @EndUserText.label: 'Campos da KNKK no S4/HANA'
-define view ZV_KNVV_CDS 
+define view ZV_KNKK_CDS 
 as select from ukmbp_cms as t1
 left outer join ukmbp_cms_sgm as t2 on t1.partner = t2.partner
 left outer join knb1 as t3 on t1.partner = t3.kunnr
