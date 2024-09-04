@@ -1,4 +1,4 @@
-## Pré-requisito
+## Pré-requisitos
 - SAP GUI
 - Adobe LiveCycle Designer(ALD)
 - Java AS (Application Server)
