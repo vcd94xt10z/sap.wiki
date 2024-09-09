@@ -21,7 +21,7 @@ OrderListCustom.view.xml
 
 - No controller, descomente o método onInit, crie a rota, target e o método adicional
 
-- Para pegar o ID do app, inspecione a página e navegue até encontrar o ID do App, conforme imagem abaixo
+- Para pegar o ID do app, inspecione a página e navegue até encontrar o ID do App
 
 OrderListCustom.controller.js
 ```javascript
