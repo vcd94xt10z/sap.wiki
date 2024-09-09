@@ -28,16 +28,22 @@ OrderListCustom.controller.js
 onInit: function () {
 	// ... código original ...
 	// criando rota e target
-	s.addRoute({name:"RouteOrdemDetail",pattern:"ordem/{OrdemId}/detalhes",target:"TargetOrdemDetail"});
-	s.getTargets().addTarget("TargetOrdemDetail",{
+        var oRouter = sap.ui.core.UIComponent.getRouterFor(this);
+	oRouter.addRoute({
+		name:"RouteOrdemDetail",
+		pattern:"ordem/{OrdemId}/detalhes",
+		target:"TargetOrdemDetail"
+	});
+
+	oRouter.getTargets().addTarget("TargetOrdemDetail",{
 		viewName: "OrdemDetail",
 		viewPath:"zov.ZOVExtension.view",
 		viewLevel: 1,
 		controlId: "__xmlview0--container-component---App--app",
 		parent: "base"
 	});
-	
-	s.initialize();
+
+	oRouter.initialize();
 },
 
 onDetail: function(oEvent){
