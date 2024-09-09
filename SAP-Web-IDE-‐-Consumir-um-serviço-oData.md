@@ -50,7 +50,7 @@ onDetail: function(oEvent){
 ```
 
 ## Crie a view/controller adicional
-- Clique com o direito no diretório webapp e crie uma nova SAPUI5 View com o nome "OrdemDetail"
+Clique com o direito no diretório webapp e crie uma nova SAPUI5 View com o nome "OrdemDetail"
 
 OrdemDetail.view.xml
 ```xml
