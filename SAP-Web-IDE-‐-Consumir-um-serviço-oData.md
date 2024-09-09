@@ -21,6 +21,8 @@ OrderListCustom.view.xml
 
 - No controller, descomente o método onInit, crie a rota, target e o método adicional
 
+- Para pegar o ID do app, inspecione a página e navegue até encontrar o ID do App, conforme imagem abaixo
+
 OrderListCustom.controller.js
 ```javascript
 onInit: function () {
@@ -43,4 +45,11 @@ onDetail: function(){
 	oRouter.navTo("RouteOrdemDetail");
 }
 ```
+
+## Crie a view adicional
+- Clique com o direito no diretório webapp e crie uma nova SAPUI5 View com o nome "OrdemDetail"
+
+
+
+
 
