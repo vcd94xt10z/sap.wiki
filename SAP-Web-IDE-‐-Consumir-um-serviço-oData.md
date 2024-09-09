@@ -49,10 +49,76 @@ onDetail: function(oEvent){
 }
 ```
 
-## Crie a view adicional
+## Crie a view/controller adicional
 - Clique com o direito no diretório webapp e crie uma nova SAPUI5 View com o nome "OrdemDetail"
 
+OrdemDetail.view.xml
+```xml
+<mvc:View xmlns:core="sap.ui.core" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" controllerName="zov.ZOVExtension.controller.OrdemDetail"
+	xmlns:html="http://www.w3.org/1999/xhtml">
+	<Page title="Title" width="100%" class="sapUiContentPadding">
+		<HBox width="100%">
+			<Text text="Ordem: "/>
+			<Text text="" id="ordemid"/>
+		</HBox>
+		
+		<VBox width="100%" class="sapUiContentPadding sapUiSmallMarginTop">
+			<Text text="/OVCabSet"/>
+			<TextArea value="" id="text1" rows="20" width="98%"/>
+			<Text text=""/>
+			<Text text="/sap/opu/odata/sap/SEPMRA_PO_APV"/>
+			<TextArea value="" id="text2" rows="20" width="98%"/>
+		</VBox>
+	</Page>
+</mvc:View>
+```
 
+OrdemDetail.controller.js
+```javascript
+sap.ui.define([
+	"sap/ui/core/mvc/Controller"
+], function(Controller) {
+	"use strict";
+
+	return Controller.extend("zov.ZOVExtension.controller.OrdemDetail", {
+		onInit: function () {
+			var oRouter = sap.ui.core.UIComponent.getRouterFor(this);
+            oRouter.getRoute("RouteOrdemDetail").attachMatched(this._onRouteMatchedDetail,this);
+        },
+        
+        _onRouteMatchedDetail: function(oEvent){
+            var oView    = this.getView();
+            var oArgs    = oEvent.getParameter("arguments");
+            var sOrdemId = oArgs.OrdemId;
+            var oModel   = this.getOwnerComponent().getModel();
+            
+			oView.byId("ordemid").setText(sOrdemId);
+            
+            oModel.read("/OVCabSet("+sOrdemId+")",{
+                success: function(oOrdem, oResponse){
+                    oView.byId("text1").setValue(JSON.stringify(oOrdem,null,2));
+                },
+                error: function(oResponse){
+                    var oError = JSON.parse(oResponse.responseText);
+                    sap.m.MessageToast.show(oError.error.message.value);
+                }
+            });
+            
+            var sURL = "/sap/opu/odata/sap/SEPMRA_PO_APV";
+			var oModel2 = new sap.ui.model.odata.v2.ODataModel(sURL);
+			oModel2.read("/PurchaseOrders",{
+				success: function(a,b,c){
+					oView.byId("text2").setValue(JSON.stringify(a,null,2));
+				}, 
+				error: function(oResponse){
+					var oError = JSON.parse(oResponse.responseText);
+                    sap.m.MessageToast.show(oError.error.message.value);
+				}
+			  });
+        }
+	});
+});
+```
 
 
 
