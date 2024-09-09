@@ -33,11 +33,11 @@ onInit: function () {
 		viewName: "OrdemDetail",
 		viewPath:"zov.ZOVExtension.view",
 		viewLevel: 1,
-		controlId: "__xmlview0--container-component---App--app",
+		controlId: "__xmlview0--container-component---App",
 		parent: "base"
 	});
-
-	s.initilize();
+	
+	s.initialize();
 },
 
 onDetail: function(){
