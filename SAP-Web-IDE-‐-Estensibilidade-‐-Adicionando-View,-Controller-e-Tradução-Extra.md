@@ -58,6 +58,12 @@
 
 15) Modifique o método onInit do Controller estendido e adicione as linhas conforme imagem
 
+```javascript
+// textos
+var i18nModel = new sap.ui.model.resource.ResourceModel({bundleUrl: "i18n/i18n.properties"});
+this.getOwnerComponent().setModel(i18nModel,"i18n");
+```
+
 ![image](https://github.com/user-attachments/assets/5f4ef4cb-089f-48ee-9573-7a965ea13dec)
 
 16) Teste
