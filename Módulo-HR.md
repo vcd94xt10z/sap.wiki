@@ -47,11 +47,13 @@ DATA: ls_return    TYPE bapireturn1.
 
 CLEAR: ls_p0105.
 
-SELECT SINGLE *
-  FROM ls_p0105
+SELECT *
+  FROM ls_p0105 UP TO 1 ROWS
  WHERE pernr = ld_pernr
    AND subty = '0010'
-   AND endda = '99991231'.
+   AND endda = '99991231'
+ORDER BY begda DESCENDING seqnr DESCENDING.
+ENDSELECT.
 
 IF sy-subrc = 0.
   ld_operation = 'MOD'.
