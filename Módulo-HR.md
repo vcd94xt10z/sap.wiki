@@ -35,6 +35,7 @@ Exemplos de criação / modificação
 DATA: ls_p0105     TYPE p0105.
 DATA: ls_pa0105    TYPE pa0105.
 DATA: ld_operation TYPE actio.
+DATA: ls_return    TYPE bapireturn1.
 
 CLEAR: ls_p0105.
 
