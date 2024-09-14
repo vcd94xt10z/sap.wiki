@@ -17,6 +17,7 @@ As tabelas seguem o padrão "PA<4 digitos>"
 ## Transações
 PA30: Cria, atualiza, deleta, copia etc qualquer infoset
 
+![image](https://github.com/user-attachments/assets/14b4c1fe-1a95-4bac-8ae6-7042cfda6fa0)
 
 Legenda:
 1) Selecione o infoset
