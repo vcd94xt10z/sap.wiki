@@ -15,7 +15,15 @@ As tabelas seguem o padrão "PA<4 digitos>"
 - InfoSet: 4 digitos
 
 ## Transações
-- PA30: Cria, atualiza qualquer infoset
+- PA30: Cria, atualiza, deleta, copia etc qualquer infoset
+
+![image](https://github.com/user-attachments/assets/5e4371ee-4c3b-41a9-a4e2-33a1ea701f55)
+
+Legenda:
+1) Selecione o infoset
+2) Selecione o sub tipo
+3) Selecione o que você quer fazer: crie, modifique, delete etc
+Após preencher os campos na próxima tela, salve
 
 ## BAPI
 Não existe uma "BAPI" disponibilizada pela SAP. Porém, nos fóruns, a comunidade esta usando a função HR_INFOTYPE_OPERATION.
