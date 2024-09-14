@@ -38,7 +38,7 @@ A função HR_INFOTYPE_OPERATION serve para as seguintes operações:
 - MOD: Modificar
 - INSS: Criar para ações não é convertido para mudar
 
-Exemplos de criação / modificação
+Exemplos de criação / modificação. Serve para qualquer infoset, basta trocar as variáveis e os campos específicos de cada um.
 ```abap
 DATA: ls_p0105     TYPE p0105.
 DATA: ls_pa0105    TYPE pa0105.
