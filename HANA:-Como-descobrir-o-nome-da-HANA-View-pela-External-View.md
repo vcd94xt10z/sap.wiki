@@ -1,0 +1,1 @@
+Para saber, basta abrir a External View usando o Eclipse (ADT). No SAP GUI não mostra essa informação mas no Eclipse sim.
