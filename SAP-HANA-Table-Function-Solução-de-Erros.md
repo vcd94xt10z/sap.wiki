@@ -42,3 +42,12 @@ FROM "_SYS_BIC"."PACOTE.CV_DADOS"(
  PLACEHOLDER."$VAR_REGIO$" => 'PR'
 )
 ```
+
+Se você precisar, pode criar uma variável para armazenar o valor ou pegar o valor a partir de um SELECT, e depois passar como parâmetro
+![image](https://github.com/user-attachments/assets/530427b4-1c6d-46e0-ab05-1286b7efe99e)
+
+```sql
+FROM "_SYS_BIC"."PACOTE/CV_DADOS"
+--('PLACEHOLDER' = ('$$IP_PERIODO$$', ANOMES ))
+  (PLACEHOLDER."$$IP_PERIODO$$" => :ANOMES)
+```
