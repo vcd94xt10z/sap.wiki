@@ -27,3 +27,12 @@ AND ( cdata LIKE '%konv%' OR cdata LIKE '%KONV%' OR
       )
 --ORDER BY package_id ASC, object_name ASC
 ```
+
+### Tipos de objetos do cliente
+```sql
+select OBJECT_SUFFIX, COUNT(*) AS total
+from "_SYS_REPO"."ACTIVE_OBJECT" 
+WHERE package_id NOT LIKE 'sap%' and package_id NOT LIKE 'system%'
+GROUP BY object_suffix
+ORDER BY total DESC
+```
