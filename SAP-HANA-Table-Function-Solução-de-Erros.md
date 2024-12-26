@@ -38,7 +38,7 @@ Exemplos
 ```sql
 FROM "_SYS_BIC"."PACOTE.CV_DADOS"(
  PLACEHOLDER."$IP_DT_ATE$" => CURRENT_DATE,
- PLACEHOLDER."$IP_DT_FAT_DE$" => '20240101',
+ PLACEHOLDER."$IP_DT_FAT_DE$" => '2024-01-01',
  PLACEHOLDER."$VAR_REGIO$" => 'PR'
 )
 ```
@@ -50,4 +50,37 @@ Se você precisar, pode criar uma variável para armazenar o valor ou pegar o va
 FROM "_SYS_BIC"."PACOTE/CV_DADOS"
 --('PLACEHOLDER' = ('$$IP_PERIODO$$', ANOMES ))
   (PLACEHOLDER."$$IP_PERIODO$$" => :ANOMES)
+```
+
+## Parâmetros da HANA View (Data)
+
+O formato de data deve ser YYYY-MM-DD, conforme exemplo abaixo
+
+```abap
+METHOD get_data by database function for hdb language sqlscript using TVARVC.
+
+    DECLARE IP_DATA_DE  NVARCHAR( 12 );
+    DECLARE IP_DATA_ATE NVARCHAR( 12 );
+
+    SELECT "LOW"
+      INTO IP_DATA_DE DEFAULT TO_VARCHAR(ADD_DAYS (now( ), -365),'YYYY-MM-DD')
+      FROM TVARVC
+     WHERE "NAME" = 'ZCV_VIEW1_DATA_DE';
+
+    SELECT "LOW"
+      INTO IP_DATA_ATE DEFAULT TO_VARCHAR(now( ),'YYYY-MM-DD')
+      FROM TVARVC
+     WHERE "NAME" = 'ZCV_VIEW1_DATA_ATE';
+```
+
+No SELECT, os parâmetros podem ser passados dessa forma (testado e funcionando)
+```sql
+FROM "_SYS_BIC"."PACOTE/CV_DADOS"
+   (
+    -- Tipo Parâmetro: Date
+    -- Ao testar a view, o formato correto é passar YYYY-MM-DD
+    -- Exemplo 'PLACEHOLDER' = ('$$IP_DATA_DE$$',  '2024-12-31')
+    PLACEHOLDER."$$IP_DATA_DE$$"  => :IP_DATA_DE,
+    PLACEHOLDER."$$IP_DATA_ATE$$" => :IP_DATA_ATE
+   );
 ```
