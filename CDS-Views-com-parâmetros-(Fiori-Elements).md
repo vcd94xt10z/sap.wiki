@@ -135,5 +135,10 @@ Crie um App Fiori Elements usando o List Report. A entidade que será escolhida,
 
 Ao testar o App, vai aparecer dois parâmetros obrigatórios que representam os parâmetros da view.
 
+No app, vai aparecer algo como nessa imagem
+
+![image](https://github.com/user-attachments/assets/a2a668e3-c3b3-4ebf-abb5-84e89eacb6a0)
+
+
 Tutorial alternativo ensina como fazer
 https://community.sap.com/t5/technology-blogs-by-members/sap-fiori-list-report-utilizing-cds-view-with-parameters/ba-p/13500626
