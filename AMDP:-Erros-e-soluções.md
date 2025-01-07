@@ -6,8 +6,8 @@ Caso tenha criado uma CDS View e uma Classe para usar AMDP, se ocorrer algum err
 
 ## ERR_SQLSCRIPT_FETCH_MANY_ROWS
 
-Code: 1300
-Type: ERR_SQLSCRIPT_FETCH_MANY_ROWS
-Description: Fetch returns more than requested number of rows
+Code: 1300  
+Type: ERR_SQLSCRIPT_FETCH_MANY_ROWS  
+Description: Fetch returns more than requested number of rows  
 
 Esse erro ocorre quando um SELECT INTO retorna mais de uma linha.
