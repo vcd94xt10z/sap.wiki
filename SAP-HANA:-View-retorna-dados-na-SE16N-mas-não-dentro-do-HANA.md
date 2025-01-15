@@ -17,3 +17,7 @@ SELECT * FROM SAPPRD.MBVMBEW LIMIT 10;
 
 Resultado  
 ![image](https://github.com/user-attachments/assets/d0153aff-22b1-4dfb-9c2b-b9d1d4d46289)
+
+Mais informações, consulte a nota https://me.sap.com/notes/0002558231
+
+![image](https://github.com/user-attachments/assets/ad096581-bc79-491e-aa36-39111780f45f)
