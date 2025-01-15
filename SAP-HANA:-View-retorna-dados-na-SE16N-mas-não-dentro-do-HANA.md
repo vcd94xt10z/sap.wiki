@@ -21,3 +21,7 @@ Resultado
 Mais informações, consulte a nota https://me.sap.com/notes/0002558231
 
 ![image](https://github.com/user-attachments/assets/ad096581-bc79-491e-aa36-39111780f45f)
+
+Outras nota sobre o tema https://me.sap.com/notes/0003550636
+
+![image](https://github.com/user-attachments/assets/52756b02-a351-4db4-a5c1-7b9e735e071f)
