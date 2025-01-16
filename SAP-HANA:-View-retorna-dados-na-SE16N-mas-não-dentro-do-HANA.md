@@ -2,6 +2,8 @@ Se você esta executando uma consulta na SE16N que retorna dados mas no HANA o s
 * A consulta não retorna linhas
 * A consulta retorna linhas mas com os valores nulos
 
+Em resumo, algumas views não retornam dados corretamente dentro do HANA. Para ter certeza, faça a mesma consulta na SE16N e dentro do banco HANA, se der alguma diferença, verifique se a view tem alguma CDS View por trâs, talvez você tenha que trocar as views usadas por outras views/tabelas para que funcione.
+
 Exemplo:  
 ![image](https://github.com/user-attachments/assets/91783b19-0728-4d83-b87b-02c9f9711ca6)
 
