@@ -27,7 +27,9 @@ Redefinir o método DEFINE
 ```
 
 ### Classe DPC_EXT
-Implementar os métodos abaixo
+
+POST /sap/opu/odata/SAP/ZUPLOAD_SRV/FileSet   
+Enviar o conteúdo do arquivo no corpo da requisição, o nome e mime no cabeçalho   
 
 ```abap
 method /IWBEP/IF_MGW_APPL_SRV_RUNTIME~CREATE_STREAM.
@@ -59,6 +61,8 @@ method /IWBEP/IF_MGW_APPL_SRV_RUNTIME~CREATE_STREAM.
   ).
 endmethod.
 ```
+
+Não identifiquei a URI que aciona esse método   
 
 ```abap
 method /IWBEP/IF_MGW_APPL_SRV_RUNTIME~GET_STREAM.
