@@ -299,3 +299,6 @@ method FILESET_DELETE_ENTITY.
    WHERE fileid = ls_key_tab-value.
 endmethod.
 ```
+
+Não é necessário implementar os métodos abaixo:
+* CREATE_ENTITY: Para criar um arquivo, o método CREATE_STREAM será usado
