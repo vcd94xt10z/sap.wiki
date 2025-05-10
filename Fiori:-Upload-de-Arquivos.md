@@ -26,7 +26,7 @@ Redefinir o método DEFINE
   endmethod.
 ```
 
-### Classe DPC_EXT - Métodos para STREAM
+### Classe DPC_EXT - Métodos com STREAM
 
 Criar arquivo, enviar o conteúdo do arquivo no corpo da requisição, o nome e mime no cabeçalho   
 POST /sap/opu/odata/SAP/ZUPLOAD_SRV/FileSet   
