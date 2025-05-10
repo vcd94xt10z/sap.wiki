@@ -77,72 +77,9 @@ method /IWBEP/IF_MGW_APPL_SRV_RUNTIME~CREATE_STREAM.
 endmethod.
 ```
 
-Não identifiquei a URI que aciona esse método   
-
-```abap
-method /IWBEP/IF_MGW_APPL_SRV_RUNTIME~GET_STREAM.
-  DATA: ls_header      TYPE ihttpnvp.
-  DATA: ls_stream      TYPE ty_s_media_resource.
-
-  DATA: ls_zupload TYPE zupload.
-  DATA: ls_key_tab LIKE LINE OF it_key_tab.
-
-  DATA(lo_msg) = me->/iwbep/if_mgw_conv_srv_runtime~get_message_container( ).
-
-  " input
-  READ TABLE it_key_tab INTO ls_key_tab WITH KEY name = 'Fileid'.
-  IF sy-subrc <> 0.
-    lo_msg->add_message_text_only(
-      EXPORTING
-        iv_msg_type = 'E'
-        iv_msg_text = 'Id não informado'
-    ).
-
-    RAISE EXCEPTION type /iwbep/cx_mgw_busi_exception
-      EXPORTING
-        message_container = lo_msg.
-  ENDIF.
-
-  " process
-  CLEAR ls_zupload.
-
-  SELECT SINGLE *
-    INTO ls_zupload
-    FROM zupload
-   WHERE fileid = ls_key_tab-value.
-
-  IF sy-subrc <> 0.
-    lo_msg->add_message_text_only(
-      EXPORTING
-        iv_msg_type = 'E'
-        iv_msg_text = 'Id não encontrado'
-    ).
-
-    RAISE EXCEPTION type /iwbep/cx_mgw_busi_exception
-      EXPORTING
-        message_container = lo_msg.
-  ENDIF.
-
-  " output
-  CLEAR ls_header.
-  ls_header-name = 'content-disposition'.
-  ls_header-value = 'outline; filename="' && ls_zupload-filename && '.pdf"'.
-  set_header( ls_header ).
-
-  ls_stream-value     = ls_zupload-content.
-  ls_stream-mime_type = ls_zupload-mimetype.
-
-  copy_data_to_ref(
-    exporting
-      is_data = ls_stream
-    changing
-      cr_data = er_stream
-  ).
-endmethod.
-```
-
-Obter somente o conteúdo do arquivo   
+Obter somente o conteúdo do arquivo
 GET /sap/opu/odata/SAP/ZUPLOAD_SRV/FileSet(5)/$value   
+Observação: dependendo da versão do seu ambiente, pode ser o GET_STREAM ou READ_STREAM, teste e verifique qual funciona para você   
 
 ```abap
 method /IWBEP/IF_MGW_CORE_SRV_RUNTIME~READ_STREAM.
