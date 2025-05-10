@@ -189,6 +189,68 @@ method /IWBEP/IF_MGW_CORE_SRV_RUNTIME~READ_STREAM.
 endmethod.
 ```
 
+Atualiza o conteúdo do arquivo   
+PUT /sap/opu/odata/SAP/ZUPLOAD_SRV/FileSet(5)/$value   
+
+```abap
+method /IWBEP/IF_MGW_APPL_SRV_RUNTIME~UPDATE_STREAM.
+  DATA: ld_fileid TYPE zupload-fileid.
+  DATA: ls_file   TYPE zupload.
+
+  DATA: ls_zupload TYPE zupload.
+  DATA: ls_key_tab TYPE /iwbep/s_mgw_name_value_pair.
+  DATA: ls_header  TYPE ihttpnvp.
+  DATA: ls_stream  TYPE ty_s_media_resource.
+
+  DATA(lo_msg) = me->/iwbep/if_mgw_conv_srv_runtime~get_message_container( ).
+
+  READ TABLE it_key_tab INTO ls_key_tab WITH KEY name = 'Fileid'.
+  IF sy-subrc <> 0.
+    lo_msg->add_message_text_only(
+      EXPORTING
+        iv_msg_type = 'E'
+        iv_msg_text = 'Id não informado'
+    ).
+
+    RAISE EXCEPTION type /iwbep/cx_mgw_busi_exception
+      EXPORTING
+        message_container = lo_msg.
+  ENDIF.
+
+  " process
+  CLEAR ls_zupload.
+
+  SELECT SINGLE *
+    INTO ls_zupload
+    FROM zupload
+   WHERE fileid = ls_key_tab-value.
+
+  IF sy-subrc <> 0.
+    lo_msg->add_message_text_only(
+      EXPORTING
+        iv_msg_type = 'E'
+        iv_msg_text = 'Id não encontrado'
+    ).
+
+    RAISE EXCEPTION type /iwbep/cx_mgw_busi_exception
+      EXPORTING
+        message_container = lo_msg.
+  ENDIF.
+
+  ls_file-filesize = xstrlen( is_media_resource-value ).
+  ls_file-mimetype = is_media_resource-mime_type.
+  ls_file-content  = is_media_resource-value.
+  MODIFY zupload FROM ls_zupload.
+endmethod.
+```
+
+Deleta o conteúdo do arquivo   
+DELETE /sap/opu/odata/SAP/ZUPLOAD_SRV/FileSet(5)/$value   
+
+```abap
+
+```
+
 Obter os dados de um arquivo só   
 GET /sap/opu/odata/SAP/ZUPLOAD_SRV/FileSet(5)   
 
