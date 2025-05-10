@@ -28,8 +28,8 @@ Redefinir o método DEFINE
 
 ### Classe DPC_EXT
 
+Criar arquivo, enviar o conteúdo do arquivo no corpo da requisição, o nome e mime no cabeçalho   
 POST /sap/opu/odata/SAP/ZUPLOAD_SRV/FileSet   
-Enviar o conteúdo do arquivo no corpo da requisição, o nome e mime no cabeçalho   
 
 ```abap
 method /IWBEP/IF_MGW_APPL_SRV_RUNTIME~CREATE_STREAM.
@@ -189,11 +189,113 @@ method /IWBEP/IF_MGW_CORE_SRV_RUNTIME~READ_STREAM.
 endmethod.
 ```
 
-```abap
-```
+Obter os dados de um arquivo só   
+GET /sap/opu/odata/SAP/ZUPLOAD_SRV/FileSet(5)   
 
 ```abap
+method FILESET_GET_ENTITY.
+  DATA: ls_zupload TYPE zupload.
+  DATA: ls_key_tab LIKE LINE OF it_key_tab.
+
+  DATA(lo_msg) = me->/iwbep/if_mgw_conv_srv_runtime~get_message_container( ).
+
+  READ TABLE it_key_tab INTO ls_key_tab WITH KEY name = 'Fileid'.
+  IF sy-subrc <> 0.
+    lo_msg->add_message_text_only(
+      EXPORTING
+        iv_msg_type = 'E'
+        iv_msg_text = 'Id não informado'
+    ).
+
+    RAISE EXCEPTION type /iwbep/cx_mgw_busi_exception
+      EXPORTING
+        message_container = lo_msg.
+  ENDIF.
+
+  SELECT SINGLE *
+    INTO ls_zupload
+    FROM zupload
+   WHERE fileid = ls_key_tab-value.
+
+  IF sy-subrc <> 0.
+    lo_msg->add_message_text_only(
+      EXPORTING
+        iv_msg_type = 'E'
+        iv_msg_text = 'Id não encontrado'
+    ).
+
+    RAISE EXCEPTION type /iwbep/cx_mgw_busi_exception
+      EXPORTING
+        message_container = lo_msg.
+  ENDIF.
+
+  MOVE-CORRESPONDING ls_zupload TO er_entity.
+endmethod.
 ```
 
+Lista todas as entidades   
+GET /sap/opu/odata/SAP/ZUPLOAD_SRV/FileSet   
+
 ```abap
+method FILESET_GET_ENTITYSET.
+  DATA: lt_zupload   TYPE STANDARD TABLE OF zupload.
+  DATA: ls_zupload   TYPE zupload.
+  DATA: ls_entityset LIKE LINE OF et_entityset.
+
+  DATA(lo_msg) = me->/iwbep/if_mgw_conv_srv_runtime~get_message_container( ).
+
+  CLEAR lt_zupload.
+
+  SELECT *
+    INTO TABLE lt_zupload
+    FROM zupload.
+
+  LOOP AT lt_zupload INTO ls_zupload.
+    MOVE-CORRESPONDING ls_zupload TO ls_entityset.
+    APPEND ls_entityset TO et_entityset.
+  ENDLOOP.
+endmethod.
+```
+
+Deleta um arquivo
+DELETE /sap/opu/odata/SAP/ZUPLOAD_SRV/FileSet(5)    
+
+```abap
+method FILESET_DELETE_ENTITY.
+  DATA: ls_key_tab LIKE LINE OF it_key_tab.
+
+  DATA(lo_msg) = me->/iwbep/if_mgw_conv_srv_runtime~get_message_container( ).
+
+  READ TABLE it_key_tab INTO ls_key_tab WITH KEY name = 'Fileid'.
+  IF sy-subrc <> 0.
+    lo_msg->add_message_text_only(
+      EXPORTING
+        iv_msg_type = 'E'
+        iv_msg_text = 'Id não informado'
+    ).
+
+    RAISE EXCEPTION type /iwbep/cx_mgw_busi_exception
+      EXPORTING
+        message_container = lo_msg.
+  ENDIF.
+
+  SELECT COUNT(*)
+    FROM zupload
+   WHERE fileid = ls_key_tab-value.
+
+  IF sy-subrc <> 0.
+    lo_msg->add_message_text_only(
+      EXPORTING
+        iv_msg_type = 'E'
+        iv_msg_text = 'Id não encontrado'
+    ).
+
+    RAISE EXCEPTION type /iwbep/cx_mgw_busi_exception
+      EXPORTING
+        message_container = lo_msg.
+  ENDIF.
+
+  DELETE FROM zupload
+   WHERE fileid = ls_key_tab-value.
+endmethod.
 ```
