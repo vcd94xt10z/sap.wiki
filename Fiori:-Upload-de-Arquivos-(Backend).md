@@ -31,6 +31,7 @@ Redefinir o método DEFINE
 Criar arquivo, enviar o conteúdo do arquivo no corpo da requisição, o nome e mime no cabeçalho   
 POST /sap/opu/odata/SAP/ZUPLOAD_SRV/FileSet   
 Slug: Documento.pdf   
+No GW Client, clique no "Add File" para inserir o arquivo na requisição   
 
 ```abap
 method /IWBEP/IF_MGW_APPL_SRV_RUNTIME~CREATE_STREAM.
@@ -143,6 +144,7 @@ endmethod.
 
 Atualiza o conteúdo do arquivo   
 PUT /sap/opu/odata/SAP/ZUPLOAD_SRV/FileSet(5)/$value   
+No GW Client, clique no "Add File" para inserir o arquivo na requisição    
 
 ```abap
 method /IWBEP/IF_MGW_APPL_SRV_RUNTIME~UPDATE_STREAM.
@@ -306,8 +308,8 @@ method FILESET_GET_ENTITYSET.
 endmethod.
 ```
 
-Deleta um arquivo
-DELETE /sap/opu/odata/SAP/ZUPLOAD_SRV/FileSet(5)    
+Deleta um arquivo   
+DELETE /sap/opu/odata/SAP/ZUPLOAD_SRV/FileSet(5)     
 
 ```abap
 method FILESET_DELETE_ENTITY.
@@ -349,7 +351,7 @@ method FILESET_DELETE_ENTITY.
 endmethod.
 ```
 
-Atualiza um arquivo
+Atualiza um arquivo   
 PUT /sap/opu/odata/SAP/ZUPLOAD_SRV/FileSet(5)    
 
 ```abap
