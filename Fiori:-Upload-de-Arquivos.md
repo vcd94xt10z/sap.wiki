@@ -30,6 +30,7 @@ Redefinir o método DEFINE
 
 Criar arquivo, enviar o conteúdo do arquivo no corpo da requisição, o nome e mime no cabeçalho   
 POST /sap/opu/odata/SAP/ZUPLOAD_SRV/FileSet   
+Slug: Documento.pdf   
 
 ```abap
 method /IWBEP/IF_MGW_APPL_SRV_RUNTIME~CREATE_STREAM.
@@ -208,9 +209,6 @@ PUT /sap/opu/odata/SAP/ZUPLOAD_SRV/FileSet(5)/$value
 
 ```abap
 method /IWBEP/IF_MGW_APPL_SRV_RUNTIME~UPDATE_STREAM.
-  DATA: ld_fileid TYPE zupload-fileid.
-  DATA: ls_file   TYPE zupload.
-
   DATA: ls_zupload TYPE zupload.
   DATA: ls_key_tab TYPE /iwbep/s_mgw_name_value_pair.
   DATA: ls_header  TYPE ihttpnvp.
@@ -251,9 +249,9 @@ method /IWBEP/IF_MGW_APPL_SRV_RUNTIME~UPDATE_STREAM.
         message_container = lo_msg.
   ENDIF.
 
-  ls_file-filesize = xstrlen( is_media_resource-value ).
-  ls_file-mimetype = is_media_resource-mime_type.
-  ls_file-content  = is_media_resource-value.
+  ls_zupload-filesize = xstrlen( is_media_resource-value ).
+  ls_zupload-mimetype = is_media_resource-mime_type.
+  ls_zupload-content  = is_media_resource-value.
   MODIFY zupload FROM ls_zupload.
 endmethod.
 ```
