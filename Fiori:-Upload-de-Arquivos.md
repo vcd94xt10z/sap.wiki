@@ -33,8 +33,22 @@ POST /sap/opu/odata/SAP/ZUPLOAD_SRV/FileSet
 
 ```abap
 method /IWBEP/IF_MGW_APPL_SRV_RUNTIME~CREATE_STREAM.
-  DATA: ld_fileid TYPE zupload-fileid.
-  DATA: ls_file   TYPE zupload.
+  DATA: ld_fileid  TYPE zupload-fileid.
+  DATA: ls_file    TYPE zupload.
+
+  DATA(lo_msg) = me->/iwbep/if_mgw_conv_srv_runtime~get_message_container( ).
+
+  IF iv_slug = ''.
+    lo_msg->add_message_text_only(
+      EXPORTING
+        iv_msg_type = 'E'
+        iv_msg_text = 'Slug não informado no cabeçalho'
+    ).
+
+    RAISE EXCEPTION type /iwbep/cx_mgw_busi_exception
+      EXPORTING
+        message_container = lo_msg.
+  ENDIF.
 
   CLEAR ld_fileid.
 
