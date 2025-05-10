@@ -260,7 +260,43 @@ Deleta o conteúdo do arquivo
 DELETE /sap/opu/odata/SAP/ZUPLOAD_SRV/FileSet(5)/$value   
 
 ```abap
+method /IWBEP/IF_MGW_APPL_SRV_RUNTIME~DELETE_STREAM.
+  DATA: ls_key_tab LIKE LINE OF it_key_tab.
 
+  DATA(lo_msg) = me->/iwbep/if_mgw_conv_srv_runtime~get_message_container( ).
+
+  READ TABLE it_key_tab INTO ls_key_tab WITH KEY name = 'Fileid'.
+  IF sy-subrc <> 0.
+    lo_msg->add_message_text_only(
+      EXPORTING
+        iv_msg_type = 'E'
+        iv_msg_text = 'Id não informado'
+    ).
+
+    RAISE EXCEPTION type /iwbep/cx_mgw_busi_exception
+      EXPORTING
+        message_container = lo_msg.
+  ENDIF.
+
+  SELECT COUNT(*)
+    FROM zupload
+   WHERE fileid = ls_key_tab-value.
+
+  IF sy-subrc <> 0.
+    lo_msg->add_message_text_only(
+      EXPORTING
+        iv_msg_type = 'E'
+        iv_msg_text = 'Id não encontrado'
+    ).
+
+    RAISE EXCEPTION type /iwbep/cx_mgw_busi_exception
+      EXPORTING
+        message_container = lo_msg.
+  ENDIF.
+
+  DELETE FROM zupload
+   WHERE fileid = ls_key_tab-value.
+endmethod.
 ```
 
 Obter os dados de um arquivo só   
