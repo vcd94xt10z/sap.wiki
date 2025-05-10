@@ -77,8 +77,8 @@ method /IWBEP/IF_MGW_APPL_SRV_RUNTIME~CREATE_STREAM.
 endmethod.
 ```
 
-Obter somente o conteúdo do arquivo
-GET /sap/opu/odata/SAP/ZUPLOAD_SRV/FileSet(5)/$value   
+Obter somente o conteúdo do arquivo   
+GET /sap/opu/odata/SAP/ZUPLOAD_SRV/FileSet(5)/$value      
 Observação: dependendo da versão do seu ambiente, pode ser o GET_STREAM ou READ_STREAM, teste e verifique qual funciona para você   
 
 ```abap
