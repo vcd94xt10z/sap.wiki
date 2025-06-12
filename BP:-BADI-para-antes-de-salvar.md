@@ -23,3 +23,6 @@ cvi_bdt_adapter=>get_table_data(
 * BUP_BUPA_TAX_GET  
 * BUA_BUPA_*_GET  
 * BUP_BUPA_*_GET  
+
+# Artigos relacionados  
+https://ilakkiasabap.wordpress.com/2019/03/10/validation-bp-tcode-in-runtime/
