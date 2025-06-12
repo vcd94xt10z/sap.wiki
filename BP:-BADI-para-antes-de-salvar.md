@@ -16,3 +16,7 @@ cvi_bdt_adapter=>get_table_data(
     e_data_new = lt_knvp_new
 ).
 ```
+
+Outras formas de obter os dados do BP atual:
+
+- Funções: BUP_MEMORY_*_GET, BUA_BUPA_ADRC_GET, BUP_BUPA_TAX_GET, BUA_BUPA_*_GET, BUP_BUPA_*_GET
