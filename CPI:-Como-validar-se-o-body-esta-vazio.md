@@ -6,11 +6,18 @@ Segue exemplo usando Groovy Script
 import com.sap.gateway.ip.core.customdev.util.Message;
 
 def Message processData(Message message) {
-    def body = message.getBody();
+    def messageBody = message.getBody();
+    def body        = '';
     
-    message.setProperty("emptyBody","0");
-    if(body == ''){
-        message.setProperty("emptyBody","1");
+    if (messageBody instanceof org.apache.camel.converter.stream.InputStreamCache) {
+        body = messageBody.getText('UTF-8');
+    }else{
+        body = messageBody.toString();
+    }
+    
+    message.setProperty("emptyBody",'0');
+    if(body == ""){
+        message.setProperty("emptyBody",'1');
     }
     
     return message;
