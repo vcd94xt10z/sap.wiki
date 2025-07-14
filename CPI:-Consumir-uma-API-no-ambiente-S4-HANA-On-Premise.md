@@ -14,3 +14,4 @@ Pesquise qual API deseja consumir
 <img width="640px" height="auto" alt="image" src="https://github.com/user-attachments/assets/9776fc9d-7257-44e4-b9a5-f03e159379ad" />
 
 
+
