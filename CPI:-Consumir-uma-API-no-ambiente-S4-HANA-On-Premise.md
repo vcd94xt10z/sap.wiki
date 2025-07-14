@@ -13,7 +13,8 @@ Pesquise qual API deseja consumir
 
 <img width="640px" height="auto" alt="image" src="https://github.com/user-attachments/assets/9776fc9d-7257-44e4-b9a5-f03e159379ad" />
 
-Para registrar o serviço odata, se for odata v2, você registra na maint service. Se for odata v4, você precisa fazer via Eclipse, criando um service binding, informando a service definition da API
+Para registrar o serviço odata, se for odata v2, você registra na maint service. Se for odata v4, você precisa fazer via Eclipse, criando um service binding, informando a service definition da API.
 
-<img width="640px" height="auto" alt="image" src="https://github.com/user-attachments/assets/70fcd621-78f3-4a56-8472-a9fd7152fdea" />
+# IMPORTANTE!  
+Verifique se a API realmente esta disponível no ambiente que você esta tentando usar, não adianta tentar usar uma API que só existe no Public Edition, no Private Edition.
 
