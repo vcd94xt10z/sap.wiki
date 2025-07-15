@@ -31,4 +31,4 @@ Transações úteis no SOAMANAGER:
 
 # Resolver o erro You are not authorized to access the page "shell/design/package" or the page does not exist; contact your application or tenant administrator.
 
-Aguarde e tente novamente mais tarde que vai dar certo.
+Aguarde e tente novamente mais tarde que vai dar certo. No meu teste (15/07/2025) demorou 1 hora mais ou menos após a configuração (add capabilities e atribuir as roles)
