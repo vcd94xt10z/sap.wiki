@@ -28,3 +28,7 @@ Quando for fazer deploy, na primeira vez, pode ser que dê erros, aguarde pelo m
 Transações úteis no SOAMANAGER: 
 - SRT_ELOG: Log de erros
 - SRT_UTIL: Monitor de mensagens
+
+# Resolver o erro You are not authorized to access the page "shell/design/package" or the page does not exist; contact your application or tenant administrator.
+
+Aguarde e tente novamente mais tarde que vai dar certo.
