@@ -21,3 +21,5 @@ Fazer artigo avulso passo a passo
 * Validar se body esta vazio
 * Validar campos obrigatórios
 * Tratamento de erros
+* Groovy: Fazer loop
+* Groovy: Declarar variaveis, métodos, POO etc
