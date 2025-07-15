@@ -18,6 +18,8 @@ Para registrar o serviço odata, se for odata v2, você registra na maint servic
 # IMPORTANTE!  
 Verifique se a API realmente esta disponível no ambiente que você esta tentando usar, não adianta tentar usar uma API que só existe no Public Edition, no Private Edition.
 
+Se precisar testar em outro client, use a transação SCC1 para copiar a configuração de publicação para outro client.
+
 # Publicar serviço Odata V2
 
 Use a transação /IWFND/MAINT_SERVICE
