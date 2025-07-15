@@ -47,3 +47,27 @@ Escolha a entidade e faça uma consulta
 <img width="640" height="auto" alt="image" src="https://github.com/user-attachments/assets/d09128e6-6ab1-4fd2-8404-9ce140ab8b73" />
 
 
+Para incluir os itens, use o expand exemplo
+
+/sap/opu/odata4/sap/api_purchaseorder_2/srvd_a2x/sap/purchaseorder/0001/PurchaseOrder('4500000037')?$expand=_PurchaseOrderItem
+
+Para ver os valores disponíveis para expandir, consulte a documentação da API
+
+<img width="640" height="auto" alt="image" src="https://github.com/user-attachments/assets/71adf379-7b52-40de-b91d-44bd5cdecafb" />
+
+# O perfil virus scan /IWBEP/V4/ODATA_UPLOAD não está ativo
+
+Se estiver recebendo o erro "O perfil virus scan /IWBEP/V4/ODATA_UPLOAD não está ativo (consultar nota SAP 3027559)", siga o procedimento da nota 3027559
+
+Solução
+A solução depende da exceção real e se você deseja que seus dados de solicitação sejam verificados por um scanner de vírus ou não.
+
+Se a mensagem indicar que o perfil /IWBEP/V4/ODATA_UPLOAD ou /IWBEP/CP/ODATA_DOWNLOAD não existe, este perfil não foi encontrado na transação VSCANPROFILE. Uma vez que estes perfis são enviados regularmente pela SAP, você deve verificar com o administrador do sistema o motivo pelo qual o perfil está em falta.
+
+Se a mensagem for sobre um perfil virus scan não ativo /IWBEP/V4/ODATA_UPLOAD, a solução depende de você querer que seus dados de solicitação sejam escaneados por um scanner de vírus.
+
+Se você quiser que ele seja escaneado, certifique-se de que existe um perfil "Padrão" ativo na transação VSCANPROFILE, bem como um perfil ativo /IWBEP/V4/ODATA_UPLOAD.
+
+Se você não quiser que ele seja escaneado, é possível ignorar as exceções sobre perfis virus scan inativos; para isso, utilize a transação /IWFND/VIRUS_SCAN e marque o campo de seleção "Omitir exceções para virus scan" no campo de seleção V4 "Opções virus scan". Por fim, pressione "Executar" (F8).
+
+Considere: no caso do proxy do cliente, um perfil virus scan inativo /IWBEP/CP/ODATA_DOWNLOAD não irá criar uma exceção; em vez disso, a solicitação é simplesmente executada sem escanear vírus.
