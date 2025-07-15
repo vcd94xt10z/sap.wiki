@@ -30,8 +30,18 @@ Clique no botão "Publish Service Groups"
 
 <img width="640" height="auto" alt="image" src="https://github.com/user-attachments/assets/ac93ee8f-b1e7-463d-a3be-7afb9e074a0e" />
 
+
 Procure a API que deseja publicar, conforme exemplo abaixo  
 
 <img width="640" height="auto" alt="image" src="https://github.com/user-attachments/assets/c6f0bf1c-de39-4cbc-90cd-f61484282e43" />
+
+Para consumir, clique no botão "Service Test"
+
+<img width="640" height="auto" alt="image" src="https://github.com/user-attachments/assets/97e1d80c-7de5-4879-bc5e-5f4b036d50d6" />
+
+
+Escolha a entidade e faça uma consulta
+
+<img width="640" height="auto" alt="image" src="https://github.com/user-attachments/assets/d09128e6-6ab1-4fd2-8404-9ce140ab8b73" />
 
 
