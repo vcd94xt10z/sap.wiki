@@ -35,8 +35,7 @@ Exemplo: Concatenar dois ou mais campos ou um campo e um valor estático, etc
 
 <img width="1041" height="312" alt="image" src="https://github.com/user-attachments/assets/440f06c3-da5e-4be3-934d-45e20fcbe4c9" />
 
+# Simulate
+Após terminar o mapeamento, você pode testar clicando no botão Simulate, informando o XML origem e verificando como ficaria o XML destino após a simulação
 
-
-
-
-
+Se precisar testar com uma servidor de testes, você pode usar o site https://beeceptor.com/
