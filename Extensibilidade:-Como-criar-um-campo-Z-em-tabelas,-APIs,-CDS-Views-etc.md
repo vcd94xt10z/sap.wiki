@@ -1,4 +1,4 @@
-Esse APP provavelmente só esta disponível no S4/HANA.
+Esse APP provavelmente só esta disponível no S4/HANA. No ECC, você provavelmente vai ter que ver se tem algum projeto de extensão na CMOD ou criar um append manualmente na tabela standard, tudo depende do que você precisa fazer.
 
 Procure o App "Campos personalizados", se não estiver aparecendo, solicite permissão ao seu usuário 
 
