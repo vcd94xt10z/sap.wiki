@@ -17,6 +17,10 @@ No contexto comercial, procure o que mais se enquadra. Escolhi "Suprimento: docu
 <img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/ffeaff51-430f-4765-bd76-566b2fde3aef" />
 
 
+Na documentação da API, na parte de extensibilidade, também diz que esse é o contexto correto  
+https://api.sap.com/api/OP_PURCHASEORDER_0001/overview  
+
+<img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/aada23c8-061c-419f-b7d4-4d72e19b93df" />
 
 
 
