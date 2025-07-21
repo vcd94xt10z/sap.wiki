@@ -1,7 +1,22 @@
 Esse APP provavelmente só esta disponível no S4/HANA.
 
-Procure o App "Campos personalizados", se não estiver aparecendo, solicite permissão ao seu usuário  
-<img width="1154" height="622" alt="image" src="https://github.com/user-attachments/assets/5a60b9f8-928e-43f3-b50f-a0f16470f77f" />
+Procure o App "Campos personalizados", se não estiver aparecendo, solicite permissão ao seu usuário 
+
+Objeto Semântico / Ação: CustomField-manage
+ 
+<img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/5a60b9f8-928e-43f3-b50f-a0f16470f77f" />
+
+Clique no "+"  
+
+<img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/0f6369a6-a2b3-4cda-a081-8d8cd34bec78" />  
+
+Informe os dados do campo
+
+No contexto comercial, procure o que mais se enquadra. Escolhi "Suprimento: documento de compra (MM_PURDOC_HEADER)" porque quero cria-lo na tabela EKKO e usar na API api_purchaseorder_2  
+
+<img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/ffeaff51-430f-4765-bd76-566b2fde3aef" />
+
+
 
 
 
