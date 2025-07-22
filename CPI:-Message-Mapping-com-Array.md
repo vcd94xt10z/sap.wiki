@@ -61,7 +61,9 @@ def Message processData(Message message) {
 }
 ```
 
-# Cenário 1 - XML sem Itens
+## Cenário 1 - XML sem Itens
+
+Entrada   
 ```xml
 <?xml version="1.0" encoding="UTF-8" ?>
  <root>
@@ -70,5 +72,53 @@ def Message processData(Message message) {
  </root>
 ```
 
+Saída  
+```json
+{"root":{"OrdemId":"123","NomeCliente":"Teste","Itens":[]}}
+```
 
+## Cenário 2 - XML com 1 item
 
+Entrada   
+```xml
+<?xml version="1.0" encoding="UTF-8" ?>
+<root>
+  <OrdemId>123</OrdemId>
+  <NomeCliente>Teste</NomeCliente>
+  <Itens>
+    <ItemId>1</ItemId>
+    <Titulo>Teclado</Titulo>
+  </Itens>
+</root>
+```
+
+Saída  
+```json
+{"root":{"OrdemId":"123","NomeCliente":"Teste","Itens":[{"ItemId":"1","Titulo":"Teclado"}]}}
+```
+
+## Cenário 3 - XML com 2 ou mais itens
+
+Entrada   
+```xml
+<?xml version="1.0" encoding="UTF-8" ?>
+<root>
+  <OrdemId>123</OrdemId>
+  <NomeCliente>Teste</NomeCliente>
+  <Itens>
+    <ItemId>1</ItemId>
+    <Titulo>Teclado</Titulo>
+  </Itens>
+  <Itens>
+    <ItemId>2</ItemId>
+    <Titulo>Mouse</Titulo>
+  </Itens>
+</root>
+```
+
+Saída  
+```json
+{"root":{"OrdemId":"123","NomeCliente":"Teste","Itens":[{"ItemId":"1","Titulo":"Teclado"},{"ItemId":"2","Titulo":"Mouse"}]}}
+```
+
+Observação: Se preferir, pode suprimir o nó root no JSON, só precisa ajustar o arquivo do Groovy também.
