@@ -22,6 +22,13 @@ https://api.sap.com/api/OP_PURCHASEORDER_0001/overview
 
 <img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/aada23c8-061c-419f-b7d4-4d72e19b93df" />
 
+Ative nos pontos onde deseja  
+
+<img width="1004" height="412" alt="image" src="https://github.com/user-attachments/assets/01de379b-7b3d-4c57-a427-a7c116f04e16" />
+
+<img width="1004" height="203" alt="image" src="https://github.com/user-attachments/assets/613e5d58-d4b4-4237-9bac-1220a76b7017" />
+
+Publique
 
 
 
