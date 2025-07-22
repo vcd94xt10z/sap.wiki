@@ -1,3 +1,5 @@
+Esse exemplo mostra como garantir que um array de itens seja sempre um array, independente da entrada. Não encontrei uma forma de fazer 100% sem groovy script, só com message mapping (mesmo especificando o tag itens como minOccurs="0" maxOccurs="unbounded"). Também não encontrei solução pesquisando diretamente no Google, usando IA etc.
+
 Cenários possíveis:
 * XML sem itens
 * XML com 1 item
@@ -5,40 +7,15 @@ Cenários possíveis:
 
 iFlow (conecte as linhas de acordo com o cenário que deseja testar)
 
-<img width="1055" height="283" alt="image" src="https://github.com/user-attachments/assets/9a2f9064-cc11-4a43-83eb-2a463b62de74" />
+<img width="895" height="275" alt="image" src="https://github.com/user-attachments/assets/2caef877-e687-499d-a288-b6778564db4c" />
 
-Message Mapping (use o mesmo arquivo na entrada e saída)
-<img width="946" height="305" alt="image" src="https://github.com/user-attachments/assets/ccabc712-1c63-4186-9851-fb171e90152b" />
-
-```xsd
-<?xml version="1.0" encoding="UTF-8"?>
-<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
-  <xs:element name="root">
-    <xs:complexType>
-      <xs:sequence>
-        <xs:element name="OrdemId" type="xs:string"/>
-        <xs:element name="NomeCliente" type="xs:string"/>
-        <xs:element name="Itens" minOccurs="0" maxOccurs="unbounded">
-          <xs:complexType>
-            <xs:sequence>
-              <xs:element name="ItemId" minOccurs="0" type="xs:string"/>
-              <xs:element name="Titulo" minOccurs="0" type="xs:string"/>
-            </xs:sequence>
-          </xs:complexType>
-        </xs:element>
-      </xs:sequence>
-    </xs:complexType>
-  </xs:element>
-</xs:schema>
-```
+Message Mapping e arquivo XSD não são necessários, visto que vamos manter os mesmo campos do XML e do JSON.
 
 XML to JSON  
 <img width="652" height="447" alt="image" src="https://github.com/user-attachments/assets/c5ca32d7-42d8-455d-8cc1-113b4fbaaea5" />
 
 ForceArray (Groovy)
 ```groovy
-
-
 import com.sap.gateway.ip.core.customdev.util.Message;
 
 import groovy.json.JsonOutput;
