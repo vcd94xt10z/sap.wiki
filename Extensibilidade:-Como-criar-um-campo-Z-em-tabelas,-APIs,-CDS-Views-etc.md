@@ -28,7 +28,7 @@ Ative nos pontos onde deseja
 
 <img width="1004" height="203" alt="image" src="https://github.com/user-attachments/assets/613e5d58-d4b4-4237-9bac-1220a76b7017" />
 
-Publique. Durante a publicação, DUMPs podem ocorrer no sistema pois o aplicativo esta modificando uma série de objetos como tabelas, programas, views etc, aguarde a conclusão.
+Clique no botão "Publicar". Durante a publicação, DUMPs podem ocorrer no sistema pois o aplicativo esta modificando uma série de objetos como tabelas, programas, views etc, aguarde a conclusão.
 
 Após publicar, o status do campo ficará assim   
 <img width="484" height="224" alt="Print1" src="https://github.com/user-attachments/assets/06ec19cd-5b2b-40c3-8785-e673b549c4ad" />
@@ -44,7 +44,5 @@ API
 Transação ME21N/ME22N/ME23N
 
 Entre outros objetos. Dessa forma, você já consegue usar o campo pra tudo, já esta funcionando. Você pode passar esse campo na API e já vai inserir na EKKO ou passar algum valor pela ME21N ou ME22N, não precisa de nenhuma ação adicional.
-
-
 
 
