@@ -30,8 +30,20 @@ Ative nos pontos onde deseja
 
 Publique. Durante a publicação, DUMPs podem ocorrer no sistema pois o aplicativo esta modificando uma série de objetos como tabelas, programas, views etc, aguarde a conclusão.
 
-Após publicar, o status do campo ficará assim:
+Após publicar, o status do campo ficará assim   
+<img width="484" height="224" alt="Print1" src="https://github.com/user-attachments/assets/06ec19cd-5b2b-40c3-8785-e673b549c4ad" />
 
+A partir desse momento, o campo já foi inserido no sistema, você pode conferir por exemplo:
+
+Tabela Transparente EKKO   
+<img width="664" height="162" alt="Print3" src="https://github.com/user-attachments/assets/1ebd72c5-af3c-4e64-a9e8-f4b91188301c" />
+
+API  
+<img width="450" height="320" alt="Print2" src="https://github.com/user-attachments/assets/e089bb2e-d077-46a0-94fc-2ad83b104f69" />
+
+Transação ME21N/ME22N/ME23N
+
+Entre outros objetos. Dessa forma, você já consegue usar o campo pra tudo, já esta funcionando. Você pode passar esse campo na API e já vai inserir na EKKO ou passar algum valor pela ME21N ou ME22N, não precisa de nenhuma ação adicional.
 
 
 
