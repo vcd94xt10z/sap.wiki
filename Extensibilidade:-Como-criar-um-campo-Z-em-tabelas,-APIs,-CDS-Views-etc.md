@@ -41,7 +41,8 @@ Tabela Transparente EKKO
 API  
 <img width="450" height="320" alt="Print2" src="https://github.com/user-attachments/assets/e089bb2e-d077-46a0-94fc-2ad83b104f69" />
 
-Transação ME21N/ME22N/ME23N
+Transação ME21N/ME22N/ME23N  
+<img width="622" height="166" alt="image" src="https://github.com/user-attachments/assets/57dd3209-69a9-411f-99b1-19f42f721126" />
 
 Entre outros objetos. Dessa forma, você já consegue usar o campo pra tudo, já esta funcionando. Você pode passar esse campo na API e já vai inserir na EKKO ou passar algum valor pela ME21N ou ME22N, não precisa de nenhuma ação adicional.
 
