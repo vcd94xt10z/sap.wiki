@@ -103,7 +103,13 @@ def Message processData(Message message) {
 ## Modo 2: Não lançar exceção, validar e usar um Router para encerrar a mensagem com erro
 Nesse modo, você vai validar, seja usando Groovy + Router ou Router direto (se for simples a validação) os erros. Como nenhuma exceção será lançada, você tem mais controle no iFlow, pode ligar a seta do Router aonde quiser e fazer caminhos alternativos.
 
+Exemplo: Você valida o que quiser dentro do Groovy, a entrada do usuário e seta uma propriedade com o erro  
+<img width="462" height="328" alt="image" src="https://github.com/user-attachments/assets/c552fec2-50ac-4f89-bf24-0056990140d2" />
+
+Depois basta fazer um Router e verificar se o erro existe ou não. Se existe, basta gerar uma mensagem de erro personalizada e encerrar a mensagem  
+<img width="1296" height="145" alt="image" src="https://github.com/user-attachments/assets/3d498412-e503-4d5c-9fce-2e488b1bac23" />
+
 ## Observações
 - Você pode fazer um bloco try catch dentro de um Groovy para tratar erros
 - Alguns adaptadores tem um flag onde você pode decidir se quer lançar uma exceção em caso de erro
-
+- É recomendado sempre fazer um tratamento de erro com Exception Subprocess independente de qualquer coisa, para pegar uma possível Exceção em qualquer lugar no iFlow, e dar uma mensagem amigável para quem estiver consumindo o iFlow, junto com um status HTTP adequado (400, 404, 500 etc.)
