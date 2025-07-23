@@ -28,7 +28,11 @@ Ative nos pontos onde deseja
 
 <img width="1004" height="203" alt="image" src="https://github.com/user-attachments/assets/613e5d58-d4b4-4237-9bac-1220a76b7017" />
 
-Publique
+Publique. Durante a publicação, DUMPs podem ocorrer no sistema pois o aplicativo esta modificando uma série de objetos como tabelas, programas, views etc, aguarde a conclusão.
+
+Após publicar, o status do campo ficará assim:
+
+
 
 
 
