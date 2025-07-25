@@ -20,6 +20,8 @@ A integração é baseada no Camel Message Model, são 3 partes:
 * Local integration process: Tem a mesma função do Integration Process porém, é usado para separar a complexidade de um iFlow quando você tem muita coisa acontecendo dentro do mesmo lugar. Dessa forma, você consegue criar um processo separado do principal e depois só conectar ambos numa só timeline usando um Process Call
 * Process Call: Chama um Local integration process
 * Converters: Converte um formato para outro, é possível mudar algumas configurações durante a conversão
+* Timer: Permite que seu iFlow seja iniciado a partir de um temporizador, como se fosse um crontab
+* Message Mapping: Permite mapear campos de um XML de entrada para outro XML de saída usando XSD
 
 ## Processo geral
 * Criar o iFlow
