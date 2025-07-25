@@ -22,6 +22,7 @@ A integração é baseada no Camel Message Model, são 3 partes:
 * Converters: Converte um formato para outro, é possível mudar algumas configurações durante a conversão
 * Timer: Permite que seu iFlow seja iniciado a partir de um temporizador, como se fosse um crontab
 * Message Mapping: Permite mapear campos de um XML de entrada para outro XML de saída usando XSD
+* Encoders/Decoders: Converte o corpo da mensagem de um formato para outro, como base64.
 
 ## Processo geral
 * Criar o iFlow
