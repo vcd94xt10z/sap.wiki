@@ -1,5 +1,13 @@
 Esse APP provavelmente só esta disponível no S4/HANA. No ECC, você provavelmente vai ter que ver se tem algum projeto de extensão na CMOD ou criar um append manualmente na tabela standard, tudo depende do que você precisa fazer.
 
+## Libere os Apps
+
+Você precisa de dois apps:
+* Campos personalizados (F1481)
+* Registrar ampliações para transporte (F1589)
+
+## Crie o campo e publique
+
 Procure o App "Campos personalizados", se não estiver aparecendo, solicite permissão ao seu usuário 
 
 Objeto Semântico / Ação: CustomField-manage
@@ -46,4 +54,6 @@ Transação ME21N/ME22N/ME23N
 
 Entre outros objetos. Dessa forma, você já consegue usar o campo pra tudo, já esta funcionando. Você pode passar esse campo na API e já vai inserir na EKKO ou passar algum valor pela ME21N ou ME22N, não precisa de nenhuma ação adicional.
 
+## Mova as alterações para uma request
 
+Para mover
