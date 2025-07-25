@@ -2,8 +2,9 @@ Esse APP provavelmente só esta disponível no S4/HANA. No ECC, você provavelme
 
 ## Libere os Apps
 
-Você precisa de dois apps:
+Você precisa dos seguintes apps:
 * Campos personalizados (F1481)
+* Configurar pacotes de software (F1590)
 * Registrar ampliações para transporte (F1589)
 
 ## Crie o campo e publique
