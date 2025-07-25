@@ -6,7 +6,7 @@ A integração é baseada no Camel Message Model, são 3 partes:
 * Propriedades: São como se fossem variáveis que podem ser usadas durante a execução da integração
 * Corpo: É o corpo da mensagem, pode ter um XML, JSON etc. O formato mais compatível com os recursos do CPI é XML, porém você pode a qualquer momento converter XML para outro formato como JSON, CSV etc e vice versa.
 
-## Recursos
+## Steps disponíveis
 * Sender: Sistema que inicia a comunicação
 * Receiver: Sistema que recebe a comunicação
 * Content Modifier: permite modificar a mensagem (cabeçalho, propriedade e corpo)
