@@ -42,7 +42,7 @@ Clique no botão "Publicar". Durante a publicação, DUMPs podem ocorrer no sist
 Após publicar, o status do campo ficará assim   
 <img width="484" height="224" alt="Print1" src="https://github.com/user-attachments/assets/06ec19cd-5b2b-40c3-8785-e673b549c4ad" />
 
-A partir desse momento, o campo já foi inserido no sistema, você pode conferir por exemplo:
+A partir desse momento, o campo já foi inserido no sistema porém em um pacote local temporário, você pode conferir por exemplo:
 
 Tabela Transparente EKKO   
 <img width="664" height="162" alt="Print3" src="https://github.com/user-attachments/assets/1ebd72c5-af3c-4e64-a9e8-f4b91188301c" />
@@ -55,6 +55,22 @@ Transação ME21N/ME22N/ME23N
 
 Entre outros objetos. Dessa forma, você já consegue usar o campo pra tudo, já esta funcionando. Você pode passar esse campo na API e já vai inserir na EKKO ou passar algum valor pela ME21N ou ME22N, não precisa de nenhuma ação adicional.
 
+## Crie um pacote e request
+
+* Crie uma request de workbench
+* Crie um pacote e coloque na request
+* Entre no App Configurar pacotes de software
+* Clique no botão "Adicionar registro"
+* Procure seu pacote e selecione
+* Após aparecer a linha do pacote, use o match code para procurar a request
+
 ## Mova as alterações para uma request
 
-Para mover
+* Entre no App "Registrar ampliações para transporte"
+* Selecione a sua ampliação e clique no botão "Reatribuir a pacote"
+* Selecione o pacote destino
+* Pronto, as alterações já estão em uma request transportável
+
+Para mais informações, você pode acessar o artigo que me baseei abaixo   
+
+https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-members/sap-s-4hana-create-custom-field-and-logic-transporting-and-delete-process/ba-p/13684532
