@@ -64,7 +64,7 @@ Entre outros objetos. Dessa forma, você já consegue usar o campo pra tudo, já
 * Procure seu pacote e selecione
 * Após aparecer a linha do pacote, use o match code para procurar a request
 
-## Mova as alterações para uma request
+## Mova as alterações para uma request transportável
 
 * Entre no App "Registrar ampliações para transporte"
 * Selecione a sua ampliação e clique no botão "Reatribuir a pacote"
