@@ -4,6 +4,7 @@ Pendências para aprender
 - Copiar uma integração do discovery
 - Exportar iflow
 - Importar iflow
+- Looping Process Call
 
 CPI é um sistema no BTP que permite fazer integrações entre sistemas, seja SAP ou não SAP.
 
