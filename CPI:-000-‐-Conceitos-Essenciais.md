@@ -1,6 +1,9 @@
 Pendências para aprender
 - Criar anexos pelo groovy
 - Log pelo groovy
+- Copiar uma integração do discovery
+- Exportar iflow
+- Importar iflow
 
 CPI é um sistema no BTP que permite fazer integrações entre sistemas, seja SAP ou não SAP.
 
