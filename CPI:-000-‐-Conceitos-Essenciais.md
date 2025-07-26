@@ -1,3 +1,7 @@
+Pendências para aprender
+- Criar anexos pelo groovy
+- Log pelo groovy
+
 CPI é um sistema no BTP que permite fazer integrações entre sistemas, seja SAP ou não SAP.
 
 ## Camel Message Model
