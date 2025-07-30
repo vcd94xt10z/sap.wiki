@@ -2,6 +2,8 @@ Acesse o endereço da APIs do SAP e procure a API que deseja consumir
 https://api.sap.com/
 
 Clique em S4/HANA Cloud Private Edition para ambientes S4 On Premise
+
+**Atenção! Caso não encontre uma API de acordo com o seu sistema, faça uma busca geral (sem especificar o sistema) pois algumas estão disponíveis apenas de forma genérica e não aparecem!**
   
 <img width="640px" height="auto" alt="image" src="https://github.com/user-attachments/assets/4022435a-4342-41b3-8110-5b2c2db506ad" />
 
