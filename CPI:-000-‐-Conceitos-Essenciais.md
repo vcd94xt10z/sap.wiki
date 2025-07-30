@@ -5,6 +5,8 @@ Pendências para aprender
 - Exportar iflow
 - Importar iflow
 - Looping Process Call
+- XMLSlurper
+- JSONSlurper
 
 CPI é um sistema no BTP que permite fazer integrações entre sistemas, seja SAP ou não SAP.
 
