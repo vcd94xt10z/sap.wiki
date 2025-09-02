@@ -19,7 +19,8 @@ Algumas tabelas foram substituídas mas não foram excluídas do sistema. Não q
 - Nota 2267292/2368835: Se aparecer alguma dessas tabelas/estruturas (WIC_CCARD), apenas coloque o pseudo comentário pois são objetos que não serão mais utilizados no S4.
 - Nota 2270199: Pode colocar pseudo código pois os objetos continuam funcionando, tabelas (VTTK,vfkp,vfsi), transações (VT03N,VI03)
 - Nota 2999249: Colocar pseudo código
-- Nota 2267246: Colocar pseudo código, nenhuma mudança necessária.
+- Nota 2267246: Colocar pseudo código
+- Nota 2227579: Colocar pseudo código
 
 # Troca de BAPIs
 * BAPI_PO_CREATE    => BAPI_PO_CREATE1 (é possível usar a função EHSWA_112_PO_BAPI_CONVERT para converter o formato antigo para o novo)
