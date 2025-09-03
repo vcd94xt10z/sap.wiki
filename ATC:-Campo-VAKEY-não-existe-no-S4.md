@@ -1,4 +1,8 @@
 ```abap
+data: lv_vakey type vakey_long,
+      lo_cond_vakey_srv type ref to cl_cond_vakey_srv,
+      o_cx_ref type ref to cx_c.
+
 SELECT SINGLE * FROM KONH WHERE KNUMH = CONDITION_NUMBER.
 if sy-subrc = 0.
   try.
