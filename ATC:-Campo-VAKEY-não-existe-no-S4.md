@@ -12,3 +12,5 @@ if sy-subrc = 0.
   endtry.
 endif.
 ```
+
+Fonte: https://me.sap.com/notes/2220005
