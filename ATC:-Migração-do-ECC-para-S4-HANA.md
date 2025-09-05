@@ -18,7 +18,7 @@ Algumas tabelas foram substituídas mas não foram excluídas do sistema. Não q
 - EIPO: Nota 2223144: A funcionalidade não esta mais disponível no S4 e não há tabelas substitutas. Apenas colocar pseudo comentário
 - Nota 2267292/2368835: Se aparecer alguma dessas tabelas/estruturas (WIC_CCARD), apenas coloque o pseudo comentário pois são objetos que não serão mais utilizados no S4.
 
-# Se estiver relacionado com as notas abaixo, colocar pseudo código
+# pseudo comment SNOTES
 - 2270199 - S4TWL - Transportation (LE-TRA)
 - 2999249 - S4TWL - Consolidation and Preparation for Consolidation
 - 2267246 - S4TWL - MRP fields in Material/Article Master
