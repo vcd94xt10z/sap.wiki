@@ -17,12 +17,15 @@ Algumas tabelas foram substituídas mas não foram excluídas do sistema. Não q
 - GLPCA: Nota 2993220, colocar somente psudo comentário
 - EIPO: Nota 2223144: A funcionalidade não esta mais disponível no S4 e não há tabelas substitutas. Apenas colocar pseudo comentário
 - Nota 2267292/2368835: Se aparecer alguma dessas tabelas/estruturas (WIC_CCARD), apenas coloque o pseudo comentário pois são objetos que não serão mais utilizados no S4.
-- Nota 2270199: Pode colocar pseudo código pois os objetos continuam funcionando, tabelas (VTTK,vfkp,vfsi), transações (VT03N,VI03)
-- Nota 2999249: Colocar pseudo código
-- Nota 2267246: Colocar pseudo código
-- Nota 2227579: Colocar pseudo código
-- Nota 2354768: Colocar pseudo código
-- Nota 2332591: Colocar pseudo código
+
+# Se estiver relacionado com as notas abaixo, colocar pseudo código
+- 2270199 - S4TWL - Transportation (LE-TRA)
+- 2999249 - S4TWL - Consolidation and Preparation for Consolidation
+- 2267246 - S4TWL - MRP fields in Material/Article Master
+- 2227579 - SAP S/4HANA Simplification Item: Logistics_PP-MRP - Storage Location MRP
+- 2354768 - S4TWL - Technical Changes in Material Ledger with Actual Costing
+- 2332591 - S4TWL - Technical Changes in Material Ledger
+- 2371631 - S4TWL - Retail Additionals
 
 # Troca de BAPIs
 * BAPI_PO_CREATE    => BAPI_PO_CREATE1 (é possível usar a função EHSWA_112_PO_BAPI_CONVERT para converter o formato antigo para o novo)
