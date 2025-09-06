@@ -26,6 +26,7 @@ Algumas tabelas foram substituídas mas não foram excluídas do sistema. Não q
 - 2354768 - S4TWL - Technical Changes in Material Ledger with Actual Costing
 - 2332591 - S4TWL - Technical Changes in Material Ledger
 - 2371631 - S4TWL - Retail Additionals
+- 2227532 - Item de simplificação do SAP S/4HANA: Logística_PP-MRP - Subcontratação
 
 # Troca de BAPIs
 * BAPI_PO_CREATE    => BAPI_PO_CREATE1 (é possível usar a função EHSWA_112_PO_BAPI_CONVERT para converter o formato antigo para o novo)
