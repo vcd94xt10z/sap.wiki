@@ -30,6 +30,7 @@ Algumas tabelas foram substituídas mas não foram excluídas do sistema. Não q
 - 2268085 - S4TWL - MRP Live on SAP HANA - MD01N
 - 3211383 - SAP S/4HANA Simplification Item SI_PP14: Logistics_PP-MRP - Forecast Based Planning
 - 2268063 - S4TWL - Logistic Information System in PP
+- 2371616 - S4TWL - Retail Sales Forecasting
 
 # Troca de BAPIs
 * BAPI_PO_CREATE    => BAPI_PO_CREATE1 (é possível usar a função EHSWA_112_PO_BAPI_CONVERT para converter o formato antigo para o novo)
