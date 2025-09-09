@@ -37,6 +37,9 @@ CLASS ZCL_MIGRATION_UTILS IMPLEMENTATION.
 * | [--->] ID_MODE                        TYPE        CHAR1
 * +--------------------------------------------------------------------------------------</SIGNATURE>
 method CALL_TRANSACTION_BP.
+  DATA ld_kunnr        TYPE kunnr.
+  DATA ld_lifnr        TYPE lifnr.
+
   DATA ld_partner      TYPE but000-partner.
   DATA ld_partner_guid TYPE bus_partner-guid.
   DATA ld_activity     TYPE bu_aktyp.
@@ -47,17 +50,33 @@ method CALL_TRANSACTION_BP.
 
   " trocando código antigo pelo do BP
   IF id_lifnr IS NOT INITIAL.
+    ld_lifnr = id_lifnr.
+
+    CALL FUNCTION 'CONVERSION_EXIT_ALPHA_INPUT'
+      EXPORTING
+        input  = ld_lifnr
+      IMPORTING
+        output = ld_lifnr.
+
     SELECT SINGLE t2~partner, t2~partner_guid
       INTO (@ld_partner,@ld_partner_guid)
       FROM cvi_vend_link AS t1
      INNER JOIN but000   AS t2 ON t1~partner_guid = t2~partner_guid
-     WHERE t1~vendor = @id_lifnr.
+     WHERE t1~vendor = @ld_lifnr.
   ELSEIF id_kunnr IS NOT INITIAL.
+    ld_kunnr = id_kunnr.
+
+    CALL FUNCTION 'CONVERSION_EXIT_ALPHA_INPUT'
+      EXPORTING
+        input  = ld_kunnr
+      IMPORTING
+        output = ld_kunnr.
+
     SELECT SINGLE t2~partner, t2~partner_guid
       INTO (@ld_partner,@ld_partner_guid)
       FROM cvi_cust_link AS t1
      INNER JOIN but000   AS t2 ON t1~partner_guid = t2~partner_guid
-     WHERE t1~customer = @id_kunnr.
+     WHERE t1~customer = @ld_kunnr.
   ENDIF.
 
   IF ld_partner_guid IS NOT INITIAL.
