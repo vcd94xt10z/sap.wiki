@@ -122,11 +122,21 @@ endmethod.
 * | [<-()] RD_PARTNER                     TYPE        BU_PARTNER
 * +--------------------------------------------------------------------------------------</SIGNATURE>
 method GET_BPID_BY_KUNNR.
+  DATA ld_kunnr TYPE kunnr.
+
+  ld_kunnr = id_kunnr.
+
+  CALL FUNCTION 'CONVERSION_EXIT_ALPHA_INPUT'
+    EXPORTING
+      input  = ld_kunnr
+    IMPORTING
+      output = ld_kunnr.
+
   SELECT SINGLE t2~partner
     INTO rd_partner
     FROM cvi_cust_link AS t1
    INNER JOIN but000   AS t2 ON t1~partner_guid = t2~partner_guid
-   WHERE t1~customer = id_kunnr.
+   WHERE t1~customer = ld_kunnr.
 endmethod.
 
 
@@ -137,11 +147,21 @@ endmethod.
 * | [<-()] RD_PARTNER                     TYPE        BU_PARTNER
 * +--------------------------------------------------------------------------------------</SIGNATURE>
 method GET_BPID_BY_LIFNR.
+  DATA ld_lifnr TYPE lifnr.
+
+  ld_lifnr = id_lifnr.
+
+  CALL FUNCTION 'CONVERSION_EXIT_ALPHA_INPUT'
+    EXPORTING
+      input  = ld_lifnr
+    IMPORTING
+      output = ld_lifnr.
+
   SELECT SINGLE t2~partner
     INTO rd_partner
     FROM cvi_vend_link AS t1
    INNER JOIN but000   AS t2 ON t1~partner_guid = t2~partner_guid
-   WHERE t1~vendor = id_lifnr.
+   WHERE t1~vendor = ld_lifnr.
 endmethod.
 ENDCLASS.
 ```
