@@ -20,6 +20,11 @@ public section.
       value(ID_LIFNR) type ANY
     returning
       value(RD_PARTNER) type BU_PARTNER .
+  class-methods GET_KONH_VADAT
+    importing
+      value(ID_KNUMH) type KNUMH
+    returning
+      value(RD_VADAT) type VADAT .
 protected section.
 private section.
 ENDCLASS.
@@ -29,13 +34,6 @@ ENDCLASS.
 CLASS ZCL_MIGRATION_UTILS IMPLEMENTATION.
 
 
-* <SIGNATURE>---------------------------------------------------------------------------------------+
-* | Static Public Method ZCL_MIGRATION_UTILS=>CALL_TRANSACTION_BP
-* +-------------------------------------------------------------------------------------------------+
-* | [--->] ID_KUNNR                       TYPE        KUNNR(optional)
-* | [--->] ID_LIFNR                       TYPE        LIFNR(optional)
-* | [--->] ID_MODE                        TYPE        CHAR1
-* +--------------------------------------------------------------------------------------</SIGNATURE>
 method CALL_TRANSACTION_BP.
   DATA ld_kunnr        TYPE kunnr.
   DATA ld_lifnr        TYPE lifnr.
@@ -115,12 +113,6 @@ method CALL_TRANSACTION_BP.
 endmethod.
 
 
-* <SIGNATURE>---------------------------------------------------------------------------------------+
-* | Static Public Method ZCL_MIGRATION_UTILS=>GET_BPID_BY_KUNNR
-* +-------------------------------------------------------------------------------------------------+
-* | [--->] ID_KUNNR                       TYPE        ANY
-* | [<-()] RD_PARTNER                     TYPE        BU_PARTNER
-* +--------------------------------------------------------------------------------------</SIGNATURE>
 method GET_BPID_BY_KUNNR.
   DATA ld_kunnr TYPE kunnr.
 
@@ -140,12 +132,6 @@ method GET_BPID_BY_KUNNR.
 endmethod.
 
 
-* <SIGNATURE>---------------------------------------------------------------------------------------+
-* | Static Public Method ZCL_MIGRATION_UTILS=>GET_BPID_BY_LIFNR
-* +-------------------------------------------------------------------------------------------------+
-* | [--->] ID_LIFNR                       TYPE        ANY
-* | [<-()] RD_PARTNER                     TYPE        BU_PARTNER
-* +--------------------------------------------------------------------------------------</SIGNATURE>
 method GET_BPID_BY_LIFNR.
   DATA ld_lifnr TYPE lifnr.
 
@@ -162,6 +148,29 @@ method GET_BPID_BY_LIFNR.
     FROM cvi_vend_link AS t1
    INNER JOIN but000   AS t2 ON t1~partner_guid = t2~partner_guid
    WHERE t1~vendor = ld_lifnr.
+endmethod.
+
+
+method GET_KONH_VADAT.
+  DATA: lv_vakey          TYPE vakey_long,
+        lo_cond_vakey_srv TYPE REF TO cl_cond_vakey_srv,
+        o_cx_ref          TYPE REF TO cx_cond_vakey.
+
+  lo_cond_vakey_srv = cl_cond_vakey_srv=>get_instance( ).
+
+  SELECT SINGLE kvewe, kotabnr
+    INTO @DATA(ls_konh)
+    FROM konh
+   WHERE knumh = @id_knumh.
+
+  lo_cond_vakey_srv->determine_vadat_from_db(
+    EXPORTING
+      iv_usage            = ls_konh-kvewe
+      iv_knumh            = id_knumh
+      iv_kotabnr          = ls_konh-kotabnr
+    RECEIVING
+      rv_vadat            = rd_vadat
+  ).
 endmethod.
 ENDCLASS.
 ```
