@@ -24,3 +24,6 @@ Ao salvar a transação, atribua uma request. Lembrando que o InfoSet também de
 Esse procedimento garante que a sua transação vai funcionar em qualquer ambiente que for transportada, pois o programa será gerado no ambiente.
 
 Alguns clientes colocam na transação o report gerado "AQZZZMM=========ZMM_MEU_INFOSET" mas isso é errado pois cada ambiente pode gerar o report com nome diferente. 
+
+## Exemplo
+<img width="1007" height="680" alt="image" src="https://github.com/user-attachments/assets/4697e1bd-8f1d-4a83-ba0d-6782c8687143" />
