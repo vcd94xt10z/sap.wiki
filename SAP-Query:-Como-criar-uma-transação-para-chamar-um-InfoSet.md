@@ -26,4 +26,7 @@ Esse procedimento garante que a sua transação vai funcionar em qualquer ambien
 Alguns clientes colocam na transação o report gerado "AQZZZMM=========ZMM_MEU_INFOSET" mas isso é errado pois cada ambiente pode gerar o report com nome diferente. 
 
 ## Exemplo
+
+Função para separar as informações: RSAQ_DECODE_REPORT_NAME
+
 <img width="1007" height="680" alt="image" src="https://github.com/user-attachments/assets/4697e1bd-8f1d-4a83-ba0d-6782c8687143" />
