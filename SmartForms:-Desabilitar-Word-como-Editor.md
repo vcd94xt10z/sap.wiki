@@ -14,7 +14,7 @@ Na janela que ficou aberta, vá no menu Ir para > Definir Editor
 
 Desmarque o flag   
 
-<img width="640" height="auto" alt="image" src="https://github.com/user-attachments/assets/7b58f04f-3774-4b41-bb83-d5ae2e0c758a" />
+<img width="400" height="auto" alt="image" src="https://github.com/user-attachments/assets/7b58f04f-3774-4b41-bb83-d5ae2e0c758a" />
 
 Pronto, agora você pode usar o editor clássico
 
