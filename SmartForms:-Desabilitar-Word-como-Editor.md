@@ -20,6 +20,9 @@ Pronto, agora você pode usar o editor clássico
 
 <img width="640" height="auto" alt="image" src="https://github.com/user-attachments/assets/87db2cf5-8473-46e4-abd1-9cfbd3a214e9" />
 
+## Observação  
+O procedimento da nota não funciona no S4/HANA  
+https://me.sap.com/notes/742662  
 
 
 
