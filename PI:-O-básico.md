@@ -16,7 +16,10 @@ Escolha de acordo com a versão do PI
 
 Quando acessar o PI, você deve encontrar uma tela mais ou menos assim:
 
-<img width="771" height="477" alt="image" src="https://github.com/user-attachments/assets/655d45ef-bb7e-4c45-9107-06e75114fcb3" />
+<img width="640" height="auto" alt="image" src="https://github.com/user-attachments/assets/cdc729ed-03a2-4eb2-8414-c1258eba8cdd" />
+
+
+# Enterprise Service Repository
 
 ## Enterprise Service Builder
 
@@ -28,6 +31,9 @@ Esse link chama uma aplicação Java, dê OK nas mensagens que aparecerem até a
 <img width="502" height="328" alt="image" src="https://github.com/user-attachments/assets/fe141df2-cad2-42a3-aa79-83f3d7ce60de" />  
 
 <img width="434" height="267" alt="image" src="https://github.com/user-attachments/assets/730fca97-2794-480b-9780-d2f6517f4005" />
+
+## Web UI
+<img width="684" height="529" alt="image" src="https://github.com/user-attachments/assets/92422ef9-a635-4a9f-b989-b0357f1608ac" />
 
   
 
