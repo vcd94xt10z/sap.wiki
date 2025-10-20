@@ -47,4 +47,17 @@ Chama um App Java
 
 <img width="525" height="388" alt="image" src="https://github.com/user-attachments/assets/ab7c6e69-77f5-4a4e-80fe-02447dbfa45e" />
 
+# System Landscape
+
+## System Landscape Directory
+
+<img width="1008" height="421" alt="image" src="https://github.com/user-attachments/assets/769737f4-e6fd-4f80-9c21-b32844a5ed0e" />
+
+# Configure and Monitoring
+
+## Configure and Monitoring Home  
+
+<img width="774" height="349" alt="image" src="https://github.com/user-attachments/assets/3a2df38e-b7d4-4002-aa20-d8b758007990" />
+
+
 
