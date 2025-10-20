@@ -21,7 +21,13 @@ Quando acessar o PI, você deve encontrar uma tela mais ou menos assim:
 ## Enterprise Service Builder
 
 Esse link chama uma aplicação Java, dê OK nas mensagens que aparecerem até abrir o App   
-<img width="515" height="210" alt="image" src="https://github.com/user-attachments/assets/efe74a29-13e7-404d-962e-127f5312bc11" />
+<img width="515" height="210" alt="image" src="https://github.com/user-attachments/assets/efe74a29-13e7-404d-962e-127f5312bc11" />  
+  
+<img width="553" height="386" alt="image" src="https://github.com/user-attachments/assets/612c1ad3-815f-4bcf-a9bb-0aa31f618012" />   
+  
+<img width="502" height="328" alt="image" src="https://github.com/user-attachments/assets/fe141df2-cad2-42a3-aa79-83f3d7ce60de" />  
 
+<img width="434" height="267" alt="image" src="https://github.com/user-attachments/assets/730fca97-2794-480b-9780-d2f6517f4005" />
 
+  
 
