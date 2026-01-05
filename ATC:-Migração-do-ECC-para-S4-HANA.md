@@ -6,7 +6,10 @@ Algumas tabelas foram substituídas mas não foram excluídas do sistema. Não q
 - Tabelas Substituídas: Muitas tabelas foram substituídas por outras
 - Batch Input: Muitas transações não existem mais ou foram modificadas, quebrando os batch inputs
 - Mudança de tamanho de campos: Campos foram aumentados
-- BAPIs Substituídas
+- Introdução do business partner
+- Grandes mudanças na parte de crédito
+- O campo matnr aumentou de 18 para 40: Nesse caso, se atende a função de conversão CONVERSION_EXIT_MATN1_INPUT ainda funciona com 18 casas, parece que isso pode ser configurado no sistema. Uma forma de resolver em massa, é usar a lista de utilizações da função CONVERSION_EXIT_ALPHA_INPUT e CONVERSION_EXIT_ALPHA_OUTPUT e trocar pra MATN1 se for para material.
+- Substituição de várias tabelas standard: Algumas tabelas não serão utilizadas, por exemplo, VBUK, VBUP. Sempre olhe a nota indicada para saber se existe uma view substituta ou uma função que retorna os dados da tabela.
 
 # Troca de tabelas
 - KONV => PRCD_ELEMENTS
@@ -72,12 +75,6 @@ Para resolver, basta entrar no objeto e modificar alguma coisa como colocar um c
 
 ## Correções Semi Automáticas
 Se você rodar o ATC no SAP GUI, não terá nenhuma assistência para fazer os ajustes, tudo deverá ser manual. Agora se você usar o Eclipse e rodar o ATC no objeto desejado, ele tem uma opção de "Quick Fix" que te diz como substituir o código. Nem todo o objeto tem esse recurso.
-
-## Mudanças mais relevantes
-- Introdução do business partner
-- Grandes mudanças na parte de crédito
-- O campo matnr aumentou de 18 para 40: Nesse caso, se atende a função de conversão CONVERSION_EXIT_MATN1_INPUT ainda funciona com 18 casas, parece que isso pode ser configurado no sistema.
-- Substituição de várias tabelas standard: Algumas tabelas não serão utilizadas, por exemplo, VBUK, VBUP. Sempre olhe a nota indicada para saber se existe uma view substituta ou uma função que retorna os dados da tabela.
 
 # Obter partnerid pelo cliente/fornecedor
 - View CVI_CUST_LINK-PARTNER_GUID -> BUT000-PARTNER_GUID
