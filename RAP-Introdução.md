@@ -5,12 +5,29 @@ Uma aplicação RAP consistente basicamente dos seguintes elementos:
 - View de Interface: Onde você vai definir os campos a partir de sua tabela
 - View de Consumo: Onde você vai definir os campos a partir de sua interface e fornecer anotações
 - Extensões de Metadados: Onde você pode definir anotações da sua view de consumo em um arquivo separado
-- Comportamento da Interface: Onde você define quais operações sua entidade vai ter (CREATE, UPDATE, DELETE etc), ações, determinações, mapeamento de campos, rascunho, campos obrigatórios, somente leitura etc.
+- Comportamento da Interface (Behavior Definition): Onde você define quais operações sua entidade vai ter (CREATE, UPDATE, DELETE etc), ações, determinações, mapeamento de campos, rascunho, campos obrigatórios, somente leitura etc.
 - Comportamento do Consumo: Onde você vai habilitar algumas opções do comportamento da interface
-- Classes: Algumas funcionalidades, devem ser completadas escrevendo código ABAP e usando a linguagem EML (Entity Manipulation Language)
+- Classes (Behavior Implementation): Algumas funcionalidades, devem ser completadas escrevendo código ABAP e usando a linguagem EML (Entity Manipulation Language)
 - Service Definition: Define quais entidades de consumo (View de Consumo) estaram disponíveis no serviço
 - Service Binding: Define qual protocolo o serviço estará disponível como ODataV2, ODataV4 etc.
 
 Caso você tenha algum requisito que o RAP Padrão não te atende, você pode criar uma aplicação usando Fiori Elements e customizar a aplicação.
 
 Caso pode publicar uma aplicação RAP e gerar uma aplicação Fiori Elements em cima dela.
+
+# Consumo
+Você tem duas formas de consumir os objetos de negócio
+- Criando um serviço oData
+- Usando EML
+
+# Behavior Definition
+É onde você decide se vai:
+- Habilitar as operações standard: create, modify e delete
+- Criar operações não standard (actions) como : Mudar Status do Pedido, Bloquear Cliente, Faturar etc
+- Criar validações (Check) exemplo, validar CPF, validar campos que são obrigatórios em determinadas situações etc
+- Criar determinações: onde você vai preencher campos com base em regras
+
+Com relação as operações, validações e determinações, você só vai criar a "assinatura" delas aqui, a implementação real fica no Behavior Implementation, que seria classe ABAP que tem toda a lógica
+
+# Actions
+Para cada ação, você deve inserir uma instrução no Behavior Definition e depois criar a implementação no Behavior Implementation (classe), na classe, cada ação tem um método exclusivo.
