@@ -31,3 +31,6 @@ Com relação as operações, validações e determinações, você só vai cria
 
 # Actions
 Para cada ação, você deve inserir uma instrução no Behavior Definition e depois criar a implementação no Behavior Implementation (classe), na classe, cada ação tem um método exclusivo.
+
+# EML
+É a linguagem utilizada dentro do ABAP para usar as operações standard ou não standard e invocar as ações.
