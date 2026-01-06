@@ -29,6 +29,9 @@ Você tem duas formas de consumir os objetos de negócio
 
 Com relação as operações, validações e determinações, você só vai criar a "assinatura" delas aqui, a implementação real fica no Behavior Implementation, que seria classe ABAP que tem toda a lógica
 
+# Projection
+Serve basicamente para você escolher quais campos serão expostos no serviço.
+
 # Actions
 Para cada ação, você deve inserir uma instrução no Behavior Definition e depois criar a implementação no Behavior Implementation (classe), na classe, cada ação tem um método exclusivo.
 
