@@ -15,6 +15,10 @@ Classe cl_j_1bnf_longtext=>get_all_nf_texts
 Quando o download do XML é solicitado na transação J1BNFE, o método vai buscar o XML em outro serviço  
 <img width="829" height="372" alt="image" src="https://github.com/user-attachments/assets/8239a778-f898-49eb-9a48-c977effc3a17" />
 
+## Textos dos impostos  
+<img width="740" height="455" alt="image" src="https://github.com/user-attachments/assets/698aad12-5d2c-414c-a26f-d0fa3754d8b7" /> 
+
+
 ## Estornar nova fiscal
 Entre na transação J1BNFE
 Faça o filtro para encontrar a nota e execute
