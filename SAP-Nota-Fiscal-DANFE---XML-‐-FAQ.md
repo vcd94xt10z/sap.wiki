@@ -16,6 +16,9 @@ Quando o download do XML é solicitado na transação J1BNFE, o método vai busc
 ## Textos dos impostos  
 <img width="740" height="455" alt="image" src="https://github.com/user-attachments/assets/698aad12-5d2c-414c-a26f-d0fa3754d8b7" /> 
 
+## Ponto onde o XML é enviado ao SEFAZ / Mensageria
+<img width="630" height="182" alt="image" src="https://github.com/user-attachments/assets/077799f0-f72b-4fa3-b6ba-f5fbbfe2f0e1" />
+
 
 ## Estornar nova fiscal
 - Entre na transação J1BNFE
