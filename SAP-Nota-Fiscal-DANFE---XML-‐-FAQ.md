@@ -1,8 +1,7 @@
 Módulos de funções
 - J_1B_NF_MAP_TO_XML: Permite manipular os campos do XML
-- J_1B_NF_BI_PREPOSTING: 
+- J_1B_NF_BI_PREPOSTING: Cria a nota fiscal
 
-RV_INVOICE_REFRESH
 
 BADIs
 - CL_NFE_PRINT
