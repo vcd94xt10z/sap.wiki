@@ -25,3 +25,4 @@ Quando o download do XML é solicitado na transação J1BNFE, o método vai busc
 - Selecione a linha na tabela
 - Clique no botão "Copiar p/documentos marcados"
 - Clique no botão "Enviar Solicitações"
+- Aguarde o processamento do estorno ser concluído, você pode dar refresh para acompanhar
