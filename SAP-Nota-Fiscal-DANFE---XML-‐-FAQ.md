@@ -1,13 +1,12 @@
-Módulos de funções
+## Módulos de funções
 - J_1B_NF_MAP_TO_XML: Permite manipular os campos do XML
 - J_1B_NF_BI_PREPOSTING: Cria a nota fiscal
 
-
-BADIs
+## BADIs
 - CL_NFE_PRINT
 - J_1BNF_ADD_DATA
 
-# Textos
+##  Textos
 Tabela LOGBR_NF_TEXTS
 Classe cl_j_1bnf_longtext=>get_all_nf_texts
 
@@ -19,10 +18,10 @@ Quando o download do XML é solicitado na transação J1BNFE, o método vai busc
 
 
 ## Estornar nova fiscal
-Entre na transação J1BNFE
-Faça o filtro para encontrar a nota e execute
-Selecione a linha e clique em "Solicitar estorno"
-Informe o motivo 01
-Clique em copiar linha 
-Clique em enviar alterações
-
+- Entre na transação J1BNFE
+- Faça o filtro para encontrar a nota e execute
+- Selecione a linha e clique em "Solicitar estorno"
+- Informe o motivo 01
+- Selecione a linha na tabela
+- Clique no botão "Copiar p/documentos marcados"
+- Clique no botão "Enviar Solicitações"
