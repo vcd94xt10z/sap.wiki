@@ -13,7 +13,7 @@ data: a, b.
 ```
 
 ## Includes
-- LJ_1B_NFEF93: Tem forms para enviar a NFe ao SEFAZ
+- LJ_1B_NFEF93: Tem o form send_nfe_400 usado para enviar o XML da NFe ao SEFAZ
 
 ## Módulos de funções
 - J_1B_NF_MAP_TO_XML: Permite manipular os campos do XML
