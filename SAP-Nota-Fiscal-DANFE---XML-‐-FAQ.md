@@ -1,3 +1,17 @@
+## Debug
+Para debugar, talvez não acione com break point simples ou de usuário. Nesses casos, você vai ter que criar um enhancement no inicio do objeto com um loop infinito e ao executar, debugar o processo usando a transação SM50.
+
+Exemplo de código para debug
+```abap
+data: a, b.
+ a = 'X'.
+ do.
+   if a = b.
+     exit.
+   endif.
+ enddo.
+```
+
 ## Módulos de funções
 - J_1B_NF_MAP_TO_XML: Permite manipular os campos do XML
 - J_1B_NF_BI_PREPOSTING: Cria a nota fiscal (form nf_create_objects)
