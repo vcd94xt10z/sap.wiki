@@ -1,5 +1,5 @@
 ## Classe CRUD
-```sql
+```abap
 CLASS zcl_amdp_test DEFINITION
   PUBLIC
   FINAL
