@@ -49,7 +49,15 @@ METHOD delete_data BY DATABASE PROCEDURE
 
 ## Consumindo dados
 ```abap
- CALL METHOD zcl_amdp_test=>get_data
+  CALL METHOD zcl_amdp_test=>get_data
     IMPORTING
       et_data = DATA(lt_data).
+
+  CALL METHOD zcl_amdp_test=>insert_data
+    EXPORTING
+      it_data = lt_data.
+
+  CALL METHOD zcl_amdp_test=>delete_data
+    EXPORTING
+      it_data = lt_data.
 ```
