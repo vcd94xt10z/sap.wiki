@@ -1,0 +1,1 @@
+Se a função SSFCOMP_PRINT_GRAPHIC der erro, a imagem pode estar corrompida ou não existir no servidor.
