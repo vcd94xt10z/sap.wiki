@@ -19,6 +19,10 @@ Solução: Se estiver inativo, ative
 Certifique que a configuração do deploy ignora erros de SSL e se a URL esta correta do servidor destino   
 Solução: Ajuste a configuração   
 
+```abap
+ignoreCertError: true
+```
+
 <img width="815" height="auto" alt="image" src="https://github.com/user-attachments/assets/fb157ada-2b44-4d04-b78b-b05b20099645" />
 
 
