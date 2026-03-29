@@ -11,11 +11,11 @@
 - /xnfe/tstatt: Status de Processamento
 
 ## Tabelas DRC
-- edocument:
-- edobrincoming:
-- edobrevent: 
-- edobrcteincoming: 
-- edobrrefdoc: 
+- edocument: Documento
+- edobrincoming: Cabeçalho de NFe
+- edobrevent: Eventos
+- edobrcteincoming: Cabeçalho de CTe
+- edobrrefdoc: Referências
 
 ## Views para converter tabelas do GRC para DRC
 
