@@ -1,14 +1,16 @@
 ## Tabelas GRC
-- /xnfe/events
-- /xnfe/inctehd
-- /xnfe/inctenfe
-- /xnfe/inctexml
-- /XNFE/INNFEHD
-- /xnfe/innfeit
-- /xnfe/innfenfe
-- /xnfe/inxml
-- /xnfe/nfedistxml
-- /xnfe/tstatt
+- /xnfe/innfehd: Cabeçalho
+- /xnfe/innfeit: Itens
+- /xnfe/innfenfe: Chaves de acesso
+- /xnfe/nfedistxml: Contém o XML
+
+- /xnfe/inctehd: Cabeçalho
+- /xnfe/inctenfe: Chaves de acesso
+- /xnfe/inctexml: Contém o XML
+
+- /xnfe/events: Eventos
+- /xnfe/inxml: Contém o XML
+- /xnfe/tstatt: Status de Processamento
 
 ## Tabelas DRC
 - edocument:
