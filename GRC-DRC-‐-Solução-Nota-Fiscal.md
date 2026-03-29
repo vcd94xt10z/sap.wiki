@@ -1,4 +1,16 @@
-## Tabelas
+## Tabelas GRC
+- /xnfe/events
+- /xnfe/inctehd
+- /xnfe/inctenfe
+- /xnfe/inctexml
+- /XNFE/INNFEHD
+- /xnfe/innfeit
+- /xnfe/innfenfe
+- /xnfe/inxml
+- /xnfe/nfedistxml
+- /xnfe/tstatt
+
+## Tabelas DRC
 - edocument:
 - edobrincoming:
 - edobrevent: 
