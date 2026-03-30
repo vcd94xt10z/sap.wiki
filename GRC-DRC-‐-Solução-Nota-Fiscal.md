@@ -16,6 +16,9 @@
 - edobrevent: Eventos
 - edobrcteincoming: Cabeçalho de CTe
 - edobrrefdoc: Referências
+  
+## Transações
+- edoc_cockpit
 
 ## Views para converter tabelas do GRC para DRC
 
