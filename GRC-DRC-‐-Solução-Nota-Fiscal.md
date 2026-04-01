@@ -131,12 +131,12 @@ as select from edobrcteincoming as t1
     @Semantics.amount.currencyCode: 'waers'
     t1.goods_value as vmerc,
     
-    cast('' as zxnfe_cte_cnpj_tomador) as cnpj_derived_tom,
+    cast(t1.toma_cnpj as zxnfe_cte_cnpj_tomador) as cnpj_derived_tom,
     cast(t1.model as zxnfe_cte_mod) as mod,
     cast('' as zxnfe_cte_type) as type,
     cast('' as zxnfe_baseproctyp) as baseproctyp,
     t1.currency as waers,
-    cast('' as zxnfe_xml_version_cte) as version,
+    cast(substring(cast(t1.xml_version as abap.char(10)),1,5) as zxnfe_xml_version_cte) as version,
     cast('' as zxnfe_cte_intctr) as intctr,
     cast('' as zxnfe_proctyp) as proctyp,
     cast('' as zxnfe_actstat) as actstat,
@@ -304,7 +304,7 @@ left outer join edocument as t2 on t1.edoc_guid = t2.edoc_guid
     
     cast(concat(t1.issue_date,t1.issue_time) as abap.char(14)) as dhemi, // Dt.hora emissão
     
-    cast('' as zxnfe_dhrecbto_utc) as dhrecbto // Data procmto.
+    cast(concat(t1.issue_date,t1.issue_time) as zxnfe_dhrecbto_utc) as dhrecbto // Data procmto.
 }
 ```
 
@@ -344,12 +344,12 @@ as select from edobrincoming as t1
 @Metadata.ignorePropagatedAnnotations: true
 define root view entity ZI_xnfe_innfenfe 
 --as select from zxnfe_innfenfe
-as select from edobrincoming as t1
+as select from edobrrefdoc as t1
 {
     --key mandt,
     key hextobin( t1.edoc_guid ) as guid_header,      // GUID
     key cast('001' as zxnfe_nfe_counter) as counter,  // Contador
-    t1.accesskey as access_key                        // Chave de acesso
+    cast(t1.refdoc_id as zxnfe_id) as access_key      // Chave de acesso
 }
 ```
 
