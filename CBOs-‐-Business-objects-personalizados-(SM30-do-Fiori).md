@@ -1,0 +1,46 @@
+No Fiori, uma alternativa para as transações SM30 de CRUD usadas no SAP GUI são as CBOs. 
+
+É uma forma de criar seu CRUD usando um App Fiori.
+
+## Como criar?
+Você precisa do App F1712 - Business object personalizado.
+
+Aqui você vai definir para criar uma interface e serviço oData, você pode marcar e desmarcar outras opções se preferir.
+
+<img width="1039" height="544" alt="image" src="https://github.com/user-attachments/assets/c9d1125c-4a56-49fb-9f0d-6e261e6666a0" />
+
+Aqui você vai definir os campos da sua tabela, alguns campos são criados automaticamente dependendo dos flags que você marca
+
+<img width="960" height="449" alt="image" src="https://github.com/user-attachments/assets/a675f711-7cfb-4a73-8ce7-9fa0d7ff5cd5" />
+
+Após criar, basta Clicar em "Publicar".
+
+## Registrar Serviço
+
+O serviço será criado mas você tem que adicionar pela transação /IWFND/MAINT_SERVICE. Após adicionar, ative o serviço na SICF e inclua as alterações numa request.
+
+## Cadastro do Catalogo
+Após registrar o serviço, crie o catalogo, tile e target mapping na transação /N/UI2/FLPD_CONF. No target mapping, o ID deve ser o SAPUI5 Component ID do CBO.
+
+# Liberação
+
+Crie uma role e faça as liberações na transação PFCG
+
+<img width="889" height="633" alt="image" src="https://github.com/user-attachments/assets/d9163341-9f86-4a82-9453-62cb568b51f9" />
+
+<img width="570" height="518" alt="image" src="https://github.com/user-attachments/assets/a1783162-21f0-468d-a7c9-092b8eeab23b" />
+
+<img width="541" height="428" alt="image" src="https://github.com/user-attachments/assets/30ab7609-ac7c-4353-b495-7d31d73f737e" />
+
+<img width="556" height="172" alt="image" src="https://github.com/user-attachments/assets/8148373d-8ecf-4ac0-8912-d1f1242f798c" />
+
+<img width="603" height="167" alt="image" src="https://github.com/user-attachments/assets/5257443f-d2c4-4888-a261-1408bf7aac76" />
+
+## Teste
+Após fazer todo o procedimento, acesse o Launchpad e teste o App.
+
+
+
+
+
+
