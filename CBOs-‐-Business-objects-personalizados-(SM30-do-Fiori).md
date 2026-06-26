@@ -51,6 +51,11 @@ Após fazer todo o procedimento, acesse o Launchpad e teste o App.
 
 Na transação SM30, se você tem um domínio, a própria transação já monta um match code para listar as opções possíveis. Isso não acontece na CBO porque lá não tem opção de domínio. Mas você tem uma opção equivalente onde pode cadastrar uma lista de códigos no App "F3248 - Elementos reutilizáveis personalizados" ou escolher a opção no campo Tipo "Associação a business object", onde ele busca os dados de uma CDS View.
 
+## Camada de dados
+
+No banco, o sistema cria uma CDS View com o mesmo nome da CBO e também uma tabela de banco para armazenar os dados, o nome da tabela é gerado por um hash.  
+
+<img width="524" height="408" alt="image" src="https://github.com/user-attachments/assets/52a21537-860d-410a-9620-535241e5743c" />  
 
 
 
