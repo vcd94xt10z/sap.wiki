@@ -2,6 +2,11 @@ No Fiori, uma alternativa para as transações SM30 de CRUD usadas no SAP GUI s�
 
 É uma forma de criar seu CRUD usando um App Fiori.
 
+## Apps utilizados
+
+- F1712 - Business object personalizado
+- F3248 - Elementos reutilizáveis personalizados
+
 ## Como criar?
 
 Você precisa do App F1712 - Business object personalizado.
