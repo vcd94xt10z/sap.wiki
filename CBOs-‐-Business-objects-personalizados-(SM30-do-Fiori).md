@@ -65,6 +65,21 @@ Porém, para garantir a sua chave (de negócio), um indice único é criado no b
 
 <img width="920" height="439" alt="image" src="https://github.com/user-attachments/assets/d0239ef0-e49c-4014-84b5-816c695e5dab" />
 
+## Tipos de Campos
 
+- Associação a business object: Usado para usar uma CDS View como se fosse um domínio
+- Campo de seleção: Usado para flags, booleanos
+- Data: Gera um DatePicker
+- Endereço de e-mail: Campo específico para email
+- Endereço Web: Campo específico para sites
+- Hora: Gera um TimePicker
+- Identificador numérico: Só números (numc)
+- Lista de códigos: Lista de códigos (do app F3248 - Elementos reutilizáveis personalizados)
+- Montante com moeda: Para moedas USD, BRL etc
+- Número: Só número (inteiro)
+- Número de telefone: Campo específico para telefone
+- Quantidade com unidade: Campo específico para quantidade e unidade
+- Registro da hora: Campo específico para Hora
+- Texto: Campo específico para sites
 
 
