@@ -57,6 +57,14 @@ No banco, o sistema cria uma CDS View com o mesmo nome da CBO e também uma tabe
 
 <img width="524" height="408" alt="image" src="https://github.com/user-attachments/assets/52a21537-860d-410a-9620-535241e5743c" />  
 
+A chave primária da tabela não será a chave que você definiu, o sistema cria uma chave SAP_UUID para isso
+
+<img width="956" height="337" alt="image" src="https://github.com/user-attachments/assets/31ab01d3-a85c-43fa-8414-f2a656c01674" />
+
+Porém, para garantir a sua chave (de negócio), um indice único é criado no banco de dados
+
+<img width="920" height="439" alt="image" src="https://github.com/user-attachments/assets/d0239ef0-e49c-4014-84b5-816c695e5dab" />
+
 
 
 
