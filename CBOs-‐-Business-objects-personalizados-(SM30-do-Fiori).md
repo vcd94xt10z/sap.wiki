@@ -26,19 +26,20 @@ Após registrar o serviço, crie o catalogo, tile e target mapping na transaçã
 
 # Liberação
 
-Crie uma role e faça as liberações na transação PFCG
+Crie uma role e faça as liberações na transação PFCG  
 
-<img width="889" height="633" alt="image" src="https://github.com/user-attachments/assets/d9163341-9f86-4a82-9453-62cb568b51f9" />  
+<img width="889" height="633" alt="image" src="https://github.com/user-attachments/assets/d9163341-9f86-4a82-9453-62cb568b51f9" />    
 
-<img width="570" height="518" alt="image" src="https://github.com/user-attachments/assets/a1783162-21f0-468d-a7c9-092b8eeab23b" />  
+<img width="563" height="513" alt="image" src="https://github.com/user-attachments/assets/54a58939-6b32-4d33-afbd-58d07b12bacd" />    
 
-<img width="541" height="428" alt="image" src="https://github.com/user-attachments/assets/30ab7609-ac7c-4353-b495-7d31d73f737e" />  
+<img width="541" height="428" alt="image" src="https://github.com/user-attachments/assets/30ab7609-ac7c-4353-b495-7d31d73f737e" />    
 
-<img width="556" height="172" alt="image" src="https://github.com/user-attachments/assets/8148373d-8ecf-4ac0-8912-d1f1242f798c" />  
+<img width="556" height="172" alt="image" src="https://github.com/user-attachments/assets/8148373d-8ecf-4ac0-8912-d1f1242f798c" />    
 
-<img width="603" height="167" alt="image" src="https://github.com/user-attachments/assets/5257443f-d2c4-4888-a261-1408bf7aac76" />  
+<img width="603" height="167" alt="image" src="https://github.com/user-attachments/assets/5257443f-d2c4-4888-a261-1408bf7aac76" />    
 
 ## Teste
+
 Após fazer todo o procedimento, acesse o Launchpad e teste o App.
 
 ## Lista de códigos
