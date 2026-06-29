@@ -2,6 +2,9 @@ No Fiori, uma alternativa para as transações SM30 de CRUD usadas no SAP GUI s�
 
 É uma forma de criar seu CRUD usando um App Fiori.
 
+## Possíveis erros
+- Não é possível definir o tipo do campo como associação a business object se ele é campo chave.
+
 ## Apps utilizados
 
 - F1712 - Business object personalizado
