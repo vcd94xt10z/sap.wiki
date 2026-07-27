@@ -29,20 +29,20 @@ Recomendações
 ## Service Definition
 Objeto responsável por expor quais entidades podem ser consumidas no serviço oData
 
-ZUI_<ID do App>
-ZUI_GESTAO_CLIENTES
-
-Caso para APIs
-ZAPI_<ID do App)
-ZAPI_GESTAO_CLIENTES
+ZUI_<ID do App>  
+ZUI_GESTAO_CLIENTES  
+  
+Caso para APIs  
+ZAPI_<ID do App)  
+ZAPI_GESTAO_CLIENTES  
 
 ## Service Binding
-Objeto para decidir qual versão do serviço oData será disponibilizada
-
-Mesmo nome do Service Definition mas com o sufixo da versão
-<Service Definition>_02 para oData v2
-<Service Definition>_04 para oData v4
-
+Objeto para decidir qual versão do serviço oData será disponibilizada  
+  
+Mesmo nome do Service Definition mas com o sufixo da versão:  
+* <Service Definition>_02 para oData v2  
+* <Service Definition>_04 para oData v4  
+ 
 ## Behavior Definition
 Mesmo nome da CDS View de interface ou consumo
 
@@ -50,12 +50,11 @@ Mesmo nome da CDS View de interface ou consumo
 Mesmo nome da CDS View de interface ou consumo
 
 ## Tabelas de banco
-ZZA_<entidade>
+ZZA_<entidade>  
 ZZA_CUSTOMER para tabelas normais
-
-ZZD_<entidade>
-ZZD_CUSTOMER para tabelas de rascunho
-
+  
+ZZD_<entidade>  
+ZZD_CUSTOMER para tabelas de rascunho  
 
 
 
