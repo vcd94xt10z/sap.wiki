@@ -31,6 +31,7 @@ method IF_RAP_QUERY_PROVIDER~SELECT.
   DATA(lo_elements)   = io_request->get_requested_elements( ).
   DATA(ld_search)     = io_request->get_search_expression( ).
   DATA(lo_filter)     = io_request->get_filter( ).
+  DATA(lt_sort_elements) = io_request->get_sort_elements( ).
 
   DATA(ld_filter)        = lo_filter->get_as_sql_string( ).
   DATA(lt_filter_ranges) = lo_filter->get_as_ranges( ).
@@ -38,6 +39,8 @@ method IF_RAP_QUERY_PROVIDER~SELECT.
   SELECT *
   INTO TABLE lt_data
   FROM zcliente.
+
+  " monte o SELECT dinâmico com a paginação, filtros e ordenação
 
   io_response->set_data( it_data = lt_data ).
   io_response->set_total_number_of_records( iv_total_number_of_records = lines( lt_data ) ).
@@ -53,5 +56,8 @@ define service ZI_CLIENTE_CE_SD {
 ```
 
 ## Crie o Service Binding
-- Crie e publique
+- Crie e publique pela transação /IWFND/MAINT_SERVICE para que fique transportável, se fizer pelo Eclipse, será somente local!
 - Teste o serviço oData pelo SAP Gateway Client
+
+Observações:
+* Ao clicar no botão "Go" para fazer uma requisição no backend, pode ser que o sistema passe duas vezes no backend, você vai perceber se colocar um breakpoint. Na primeira vez, os campos de ordenação por exemplo, vem vazios, na segunda vem preenchidos.
