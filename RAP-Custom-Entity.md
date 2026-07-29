@@ -60,4 +60,5 @@ define service ZI_CLIENTE_CE_SD {
 - Teste o serviço oData pelo SAP Gateway Client
 
 Observações:
-* Ao clicar no botão "Go" para fazer uma requisição no backend, pode ser que o sistema passe duas vezes no backend, você vai perceber se colocar um breakpoint. Na primeira vez, os campos de ordenação por exemplo, vem vazios, na segunda vem preenchidos.
+* Ao clicar no botão "Go" para fazer uma requisição no backend, pode ser que o sistema passe duas vezes no backend, você vai perceber se colocar um breakpoint. Na primeira vez, os campos de ordenação por exemplo, vem vazios, na segunda vem preenchidos.  
+* Se você esta convertendo um programa ABAP em Fiori, dependendo da complexidade das consultas, você não vai conseguir usar uma CDS View comum, será obrigado a implementar uma CustomEntity para fazer essa lógica no ABAP, não há nenhum problema nisso pois o Aplicativo não foi criado pensando na arquitetura do Fiori/RAP e sim de um Report ABAP por exemplo. Por esse motivo, não há necessidade de ficar se matando para não usar CustomEntity.
