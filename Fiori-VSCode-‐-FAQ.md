@@ -11,9 +11,9 @@ ignoreCertErrors: true
 ```
 
 * Passe vazio na versão ou passe uma versão válida do SAPUI5
-<img width="435" height="346" alt="image" src="https://github.com/user-attachments/assets/b7406d7f-a5e8-47d0-ab53-e8f42e70780c" />
+<img width="435" height="346" alt="image" src="https://github.com/user-attachments/assets/b7406d7f-a5e8-47d0-ab53-e8f42e70780c" />  
 
-* Reforçando que cada tipo de preview usa um arquivo de configuração yaml diferente
+* Reforçando que cada tipo de preview usa um arquivo de configuração yaml diferente  
 <img width="453" height="98" alt="image" src="https://github.com/user-attachments/assets/bc87af75-f2f4-4d33-9810-51f0990ba9b3" />  
 <img width="833" height="215" alt="image" src="https://github.com/user-attachments/assets/be410066-b0ff-440f-bcf7-2877c0f7f5bd" />
 
