@@ -80,6 +80,82 @@ method IF_RAP_QUERY_PROVIDER~SELECT.
 endmethod.
 ```
 
+Capture o erro no frontend
+```javascript
+oModel.read("/ZI_CUSTOMER", {
+  filters: aFilter,
+  urlParameters: { "$top": "500" },
+  success: function (oData) {
+    console.log("Serviço: Sucesso");
+    oBusyDialog.close();
+                    
+    // armazena os dados
+    oResultModel.setProperty("/results", oData.results);
+
+    // envia
+    var oRouter = that.getOwnerComponent().getRouter();
+    oRouter.navTo("RouteResultScreen");
+},
+error: function (oError) {
+  console.log("Serviço: Erro");
+  oBusyDialog.close();
+  
+  var oError2 = that.parseSapError(oError);
+  var sMessage = oError2.Texto+" ("+oError2.Classe+"-"+oError2.Numero+")";
+                    
+  MessageBox.error(sMessage, {
+    title: "Erro ao realizar consulta",
+    details: oError.responseText || "",
+    actions: [MessageBox.Action.CLOSE]
+  });
+  console.error("Erro OData ZI_CUSTOMER:", oError);
+}
+// ...
+/**
+ * Trata o erro do SAP Gateway e extrai as informações da mensagem
+ * @param {object} oError - O objeto de erro retornado pela requisição OData
+ * @returns {object|null} Objeto formatado { Tipo, Classe, Numero, Texto } ou null se não encontrar
+ */
+parseSapError: function(oError) {
+	try {
+		// 1. Faz o parse do responseText que veio como string JSON do backend
+		var oResponse = JSON.parse(oError.responseText);
+		
+		// 2. Captura a string da mensagem (ex: "I:ZFI064:000 &Nenhuma Regra Cadastrada&")
+		var sRawMessage = oResponse.error.message.value;
+		
+		// 3. Expressão regular para capturar os 4 grupos:
+		// Group 1: Tipo (I)
+		// Group 2: Classe (ZFI064)
+		// Group 3: Número (000)
+		// Group 4: Texto (Nenhuma Regra Cadastrada)
+		var oRegex = /^([A-Z]):([A-Z0-9_]+):(\d{3})\s*&?([^&]+)&?$/;
+		var aMatch = sRawMessage.match(oRegex);
+		
+		if (aMatch) {
+			return {
+				"Tipo":   aMatch[1],
+				"Classe": aMatch[2],
+				"Numero": aMatch[3],
+				"Texto":  aMatch[4].trim()
+			};
+		}
+		
+		// Caso a mensagem não venha no padrão esperado, retorna o texto bruto amigável
+		return {
+			"Tipo": "E",
+			"Classe": "",
+			"Numero": "",
+			"Texto": sRawMessage
+		};
+
+	} catch (e) {
+		console.error("Erro ao processar mensagem do SAP:", e);
+		return null;
+	}
+},    
+```
+
 ## Observações
 * Ao clicar no botão "Go" para fazer uma requisição no backend, pode ser que o sistema passe duas vezes no backend, você vai perceber se colocar um breakpoint. Na primeira vez, os campos de ordenação por exemplo, vem vazios, na segunda vem preenchidos.  
 * Se você esta convertendo um programa ABAP em Fiori, dependendo da complexidade das consultas, você não vai conseguir usar uma CDS View comum, será obrigado a implementar uma CustomEntity para fazer essa lógica no ABAP, não há nenhum problema nisso pois o Aplicativo não foi criado pensando na arquitetura do Fiori/RAP e sim de um Report ABAP por exemplo. Por esse motivo, não há necessidade de ficar se matando para não usar CustomEntity.
