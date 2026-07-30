@@ -62,10 +62,10 @@ define service ZI_CLIENTE_CE_SD {
 
 ## Tratamento de erros
 
-Crie a classe de exceção Z
-Exemplo: ZCX_RAP_QUERY_ERROR
-Classe Pai: CX_RAP_QUERY_PROVIDER
-
+Crie a classe de exceção Z  
+Exemplo: ZCX_RAP_QUERY_ERROR  
+Classe Pai: CX_RAP_QUERY_PROVIDER  
+ 
 Implemente o método de SELECT e lance a exceção quando precisar
 ```abap
 method IF_RAP_QUERY_PROVIDER~SELECT.
