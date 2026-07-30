@@ -35,6 +35,7 @@ method IF_RAP_QUERY_PROVIDER~SELECT.
 
   DATA(ld_filter)        = lo_filter->get_as_sql_string( ).
   DATA(lt_filter_ranges) = lo_filter->get_as_ranges( ).
+  DATA(lt_aggregation)   = io_request->get_aggregation( )->get_aggregated_elements( ).
 
   SELECT *
   INTO TABLE lt_data
