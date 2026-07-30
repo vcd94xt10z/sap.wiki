@@ -156,6 +156,64 @@ parseSapError: function(oError) {
 },    
 ```
 
+## Classe utilitária
+```abap
+class ZCL_RAP_UTILS definition
+  public
+  create public .
+
+public section.
+
+  class-methods BUILD_CE_SORT_STRING
+    importing
+      value(IT_SORT_ELEMENTS) type IF_RAP_QUERY_REQUEST=>TT_SORT_ELEMENTS
+    exporting
+      value(ED_OPENSQL_STRING) type STRING .
+protected section.
+private section.
+ENDCLASS.
+
+
+
+CLASS ZCL_RAP_UTILS IMPLEMENTATION.
+
+
+* <SIGNATURE>---------------------------------------------------------------------------------------+
+* | Static Public Method ZCL_RAP_UTILS=>BUILD_CE_SORT_STRING
+* +-------------------------------------------------------------------------------------------------+
+* | [--->] IT_SORT_ELEMENTS               TYPE        IF_RAP_QUERY_REQUEST=>TT_SORT_ELEMENTS
+* | [<---] ED_OPENSQL_STRING              TYPE        STRING
+* +--------------------------------------------------------------------------------------</SIGNATURE>
+method BUILD_CE_SORT_STRING.
+  DATA: lt_orderby   TYPE STANDARD TABLE OF string.
+  DATA: ld_sortorder TYPE string.
+
+  CLEAR lt_orderby.
+
+  LOOP AT it_sort_elements INTO DATA(ls_order).
+    IF ls_order-element_name = ''.
+      CONTINUE.
+    ENDIF.
+
+    TRANSLATE ls_order-element_name TO UPPER CASE.
+
+    ld_sortorder = ''.
+    IF ls_order-descending = 'X'.
+      ld_sortorder = 'DESCENDING'.
+    ELSE.
+      ld_sortorder = 'ASCENDING'.
+    ENDIF.
+    APPEND |{ ls_order-element_name } { ld_sortorder }|
+        TO lt_orderby.
+  ENDLOOP.
+
+  CONCATENATE LINES OF lt_orderby
+         INTO ed_opensql_string
+ SEPARATED BY ', '.
+endmethod.
+ENDCLASS.
+```
+
 ## Observações
 * Ao clicar no botão "Go" para fazer uma requisição no backend, pode ser que o sistema passe duas vezes no backend, você vai perceber se colocar um breakpoint. Na primeira vez, os campos de ordenação por exemplo, vem vazios, na segunda vem preenchidos.  
 * Se você esta convertendo um programa ABAP em Fiori, dependendo da complexidade das consultas, você não vai conseguir usar uma CDS View comum, será obrigado a implementar uma CustomEntity para fazer essa lógica no ABAP, não há nenhum problema nisso pois o Aplicativo não foi criado pensando na arquitetura do Fiori/RAP e sim de um Report ABAP por exemplo. Por esse motivo, não há necessidade de ficar se matando para não usar CustomEntity.
