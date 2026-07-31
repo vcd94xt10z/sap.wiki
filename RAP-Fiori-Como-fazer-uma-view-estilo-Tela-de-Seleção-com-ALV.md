@@ -49,6 +49,13 @@ Inicialmente, tentei usar SmartTable porém, tive diversos problemas como:
             </smartFilterBar:SmartFilterBar>
 
             <Table id="tbProcessos" items="{jmodel>/Processos}">
+                <headerToolbar>
+                    <OverflowToolbar>
+                        <Title text="Processos" level="H2"/>
+                        <ToolbarSpacer />
+                        <Button text="Novo" type="Emphasized" press="onNovo" />
+                    </OverflowToolbar>
+                </headerToolbar>
                 <columns>
                     <Column id="colProcesso">
                         <Text text="{i18n>lblProcesso}" />
