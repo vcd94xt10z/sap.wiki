@@ -243,3 +243,56 @@ filterPlant=Centro
 lblProcesso=Processo
 lblFornecedor=Fornecedor
 ```
+
+## CDS View
+```abap
+@EndUserText.label: 'Gestão de Clientes'
+@ObjectModel.query.implementedBy: 'ABAP:ZCL_CE_CUSTOMER'
+define custom entity ZI_CUSTOMER
+{
+   // ==========================================
+      // --- CAMPOS DA TELA DE SELEÇÃO (Filtros) ---
+      // ==========================================
+      @UI.selectionField: [{ position: 10 }]
+      @EndUserText.label: 'Empresa'
+  key ssCompanyCode       : bukrs;           // CHAR 4
+
+      @UI.selectionField: [{ position: 20 }]
+      @EndUserText.label: 'Centro'
+  key ssPlant             : werks_d;         // CHAR 4
+
+      @UI.selectionField: [{ position: 30 }]
+      @EndUserText.label: 'Número Processo'
+  key ssProcesso          : abap.numc( 6 ); //zel_imp_numpro;   // NUMC 6
+
+      // ==========================================
+      // --- CAMPOS DO RESULTADO (ALV / Table) ---
+      // ==========================================
+      @UI.lineItem: [{ position: 10, label: 'Processo' }]
+      @EndUserText.label: 'Processo'
+      @ObjectModel.sort.enabled: true
+      Processo            : abap.numc( 6 ); //zel_imp_numpro;
+
+      @UI.lineItem: [{ position: 20, label: 'Fornecedor' }]
+      @EndUserText.label: 'Fornecedor'
+      @EndUserText.quickInfo: 'Fornecedor'
+      @ObjectModel.sort.enabled: true
+      Fornecedor          : zvendor_name_e; //name1_gp;
+}
+```
+
+## CDS View Mensagens
+```abap
+@AbapCatalog.viewEnhancementCategory: [#NONE]
+@AccessControl.authorizationCheck: #NOT_REQUIRED
+@EndUserText.label: 'Mensagens'
+@Metadata.ignorePropagatedAnnotations: true
+define view entity ZI_MESSAGE 
+as select from t100
+{
+    key sprsl as Language,
+    key arbgb as MessageClass,
+    key msgnr as MessageNumber,
+    text as Text
+}
+```
