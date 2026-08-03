@@ -1,5 +1,5 @@
 ## Pré-requisitos obrigatórios
-- Adobe LiveCycle Designer(ALD)
+- Adobe LiveCycle Designer (ALD)
 
 ## Pré-requisitos para ambientes on premise sem usar o BTP
 - SAP GUI (transação SFP para fazer upload do arquivo)
@@ -21,7 +21,7 @@ https://www.youtube.com/watch?v=9YK8S2xefzU
 https://www.youtube.com/watch?v=vltuq-Zoy-U&list=PLM3lhmHjSeIRGW2wM3DxT82_1kTC7pdSu&index=2    
 
 ## Links
-Adobe LiveCycle Designer(ALD)  
+Adobe LiveCycle Designer (ALD)  
 https://www.sapvista.com/sap-ald-download-install-guide  
 
 Segundo o post abaixo, não é possível usar o Adobe sem um servidor Java AS rodando ADS ( Adobe Document Service )  
