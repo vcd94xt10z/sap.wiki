@@ -37,6 +37,146 @@ Programas para testar
 * FP_TEST_00
 * FP_PDF_TEST_00
 
+## Resumo On Premise x Cloud
+Para criar um Adobe Forms, você só precisa do editor que é o Adobe LiveCycle Designer, independente se é ambiente on premise com SAP GUI ou Public Cloud, sem SAP GUI. A única coisa que você precisa é do arquivo .xdp gerado, com esse arquivo você tem dois caminhos:
+- Fazer upload na transação SFP (quando o SAP GUI esta disponível)
+- Fazer upload no App "Maintain Form Templates" no Fiori Launchpad
+
+Para chamar o Adobe Forms, seria via ABAP ou API
+
+```abap
+DATA: lv_fm_name   TYPE rs38l_fnam,
+      ls_docparams TYPE sfpdocparams,
+      ls_formoutput TYPE fpformoutput,
+      lv_pdf       TYPE xstring.
+
+* 1. Descobre o Nome da Função gerada pelo Adobe Form criado na transação SFP ou BTP
+CALL FUNCTION 'FP_FUNCTION_MODULE_NAME'
+  EXPORTING
+    i_name     = 'Z_MEU_ADOBE_FORM'
+  IMPORTING
+    e_funcname = lv_fm_name.
+
+* 2. Abre o Job de Impressão (pedindo para retornar o PDF em XSTRING e não mandar para impressora física)
+ls_docparams-getpdf = 'X'.
+CALL FUNCTION 'FP_JOB_OPEN'
+  CHANGING
+    c_outputparams = ls_docparams.
+
+* 3. Chama a Função gerada passando os dados
+CALL FUNCTION lv_fm_name
+  EXPORTING
+    /bobf/s_doc_parameters = ls_docparams
+    iv_id                  = iv_sales_order " Seu parâmetro de negócio
+  IMPORTING
+    e_formoutput           = ls_formoutput.
+
+* 4. Fecha o Job
+CALL FUNCTION 'FP_JOB_CLOSE'.
+
+* O binário do PDF está em: ls_formoutput-pdf (tipo xstring)
+```
+
+Via Fiori
+```xml
+<mvc:View
+    controllerName="com.minhaempresa.controller.Detail"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page title="Detalhes do Pedido">
+        <content>
+            <!-- Conteúdo da sua tela -->
+        </content>
+        <footer>
+            <Bar>
+                <contentRight>
+                    <Button text="Imprimir / Visualizar PDF" icon="sap-icon://pdf" press="onPrintPDF"/>
+                </contentRight>
+            </Bar>
+        </footer>
+    </Page>
+</mvc:View>
+```
+
+```javascript
+"sap/ui/core/mvc/Controller",
+    "sap/m/MessageToast"
+], function (Controller, MessageToast) {
+    "use strict";
+
+    return Controller.extend("com.minhaempresa.controller.Detail", {
+
+        onPrintPDF: function () {
+            var sSalesOrderId = "0000000022"; // ID obtido dinamicamente da tela
+
+            // Monta a URL do serviço OData que aponta para o GetStream / Media Entity
+            // Exemplo para OData V2 On-Premise (SEGW) ou BTP RAP:
+            var sServiceUrl = this.getOwnerComponent().getModel().sServiceUrl;
+            
+            // Caminho para a entidade que retorna o PDF binário
+            var sPdfUrl = sServiceUrl + "/SalesOrderSet('" + sSalesOrderId + "')/$value";
+
+            // Opção A: Abrir o PDF direto em uma nova aba do navegador para visualização/impressão
+            window.open(sPdfUrl, "_blank");
+
+            /* 
+               Opção B: Se estiver usando rotas customizadas ou Action do RAP que retorna a URL 
+               do arquivo gerado na BTP Object Store / DMS:
+               
+               sap.m.URLHelper.redirect(sPdfUrl, true);
+            */
+        }
+    });
+});
+```
+
+Via API
+```abap
+CLASS zcl_call_ads_api DEFINITION
+  PUBLIC
+  FINAL
+  CREATE PUBLIC .
+
+  PUBLIC SECTION
+    METHODS generate_pdf_via_rest
+      RETURNING VALUE(rv_pdf_xstring) TYPE xstring
+      RAISING   cx_static_check.
+ENDCLASS.
+
+CLASS zcl_call_ads_api IMPLEMENTATION
+  METHOD generate_pdf_via_rest.
+    
+    DATA(lo_destination) = cl_http_destination_provider=>create_by_cloud_destination(
+      i_name       = 'Z_ADOBE_FORMS_BTP_DEST' 
+    ).
+    
+    DATA(lo_web_http_client) = cl_web_http_client_manager=>create_by_http_destination( lo_destination ).
+    DATA(lo_request) = lo_web_http_client->get_http_request( ).
+
+    " 1. Define o Header da Requisição REST
+    lo_request->set_header_field( i_name = 'Content-Type' i_value = 'application/json' ).
+    lo_request->set_header_field( i_name = 'Accept' i_value = 'application/json' ).
+
+    " 2. Monta o Payload JSON (Exemplo simplificado)
+    DATA(lv_body_json) = |{|  
+                         && |  "template": { "name": "Z_TEMPLATE_VENDA" },|  
+                         && |  "data": { "formular": { "pedidoId": "10029384" } }|  
+                         && |}|.
+
+    lo_request->set_text( lv_body_json ).
+
+    " 3. Executa a chamada POST para o endpoint de renderização
+    DATA(lo_response) = lo_web_http_client->execute( if_web_http_client=>post ).
+    DATA(lv_response_json) = lo_response->get_text( ).
+
+    " 4. O resultado vem em JSON contendo o arquivo em Base64. 
+    " Aqui você faria o parsing do JSON para extrair a string Base64 e convertê-la para XSTRING:
+    " rv_pdf_xstring = cl_web_http_utility=>decode_x_base64( lv_base64_string ).
+
+  ENDMETHOD.
+ENDCLASS.
+```
+
 ## End of support
 Application Server Java within SAP NetWeaver 7.50 will be supported in mainstream maintenance to end of 2027.  
 Extended maintenance will be offered until end of 2030.  
