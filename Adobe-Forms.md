@@ -1,8 +1,10 @@
-## Pré-requisitos
-- SAP GUI
+## Pré-requisitos obrigatórios
 - Adobe LiveCycle Designer(ALD)
+
+## Pré-requisitos para ambientes on premise sem usar o BTP
+- SAP GUI (transação SFP para fazer upload do arquivo)
 - Java AS (Application Server)
-- ADS ( Adobe Document Service ) configurado no servidor Java, destinations etc
+- ADS (Adobe Document Service) configurado no servidor Java, destinations etc
 
 ## Instalação
 2187332 - Adobe LiveCycle Designer 11.0 - Instalação/Patch
@@ -15,7 +17,8 @@ Você também cria o form de fato. Porém, o design é feito dentro do Adobe Liv
 transação SFP.
 
 # Tutoriais
-https://www.youtube.com/watch?v=9YK8S2xefzU
+https://www.youtube.com/watch?v=9YK8S2xefzU   
+https://www.youtube.com/watch?v=vltuq-Zoy-U&list=PLM3lhmHjSeIRGW2wM3DxT82_1kTC7pdSu&index=2    
 
 ## Links
 Adobe LiveCycle Designer(ALD)  
