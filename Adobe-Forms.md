@@ -1,5 +1,5 @@
 ## Pré-requisitos obrigatórios
-- Adobe LiveCycle Designer (ALD)
+- Adobe LiveCycle Designer (ALD), é o programa onde você cria e modifica seu formulário, fora do SAP GUI
 
 ## Pré-requisitos para ambientes on premise sem usar o BTP
 - SAP GUI (transação SFP para fazer upload do arquivo)
