@@ -74,6 +74,13 @@ make --version
 ## Gerando o arquivo
 Ao criar o projeto no VSCode, escolha deploy no Cloud Foundry e informe o nome da destination, não precisa mexer no Add Router Module.
 
+Caso precise refazer a configuração do deploy, basta deletar o arquivo ui5-deploy.yaml e outros arquivos gerados no deploy antigo.
+
+Para executar o assistente de configuração, execute o comando
+```shell
+npm run deploy-config
+```
+
 O arquivo "mta.yaml" deve estar presente na raiz do projeto para seguir os próximos passos.
 
 ## Build
@@ -85,5 +92,8 @@ mbt build
 ## Deploy
 O build vai gerar um arquivo ".mtar", para fazer o deploy, entre no diretório "mta_archives" e execute
 ```shell
-cf deploy seu-arquivo.mtar
+cf deploy mta_archives\seu-arquivo.mtar
 ```
+
+## Outros problemas
+Caso encontre outros problemas não descritos aqui, tente usar várias IAs (uma de cada vez) para tentar resolver os erros
