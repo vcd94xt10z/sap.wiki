@@ -96,5 +96,24 @@ O build vai gerar um arquivo ".mtar", para fazer o deploy, entre no raiz do proj
 cf deploy .\mta_archives\seu-arquivo.mtar
 ```
 
+## Error parsing xs-security.json data: Inconsistent xs-security.json: Invalid xsappname
+
+Quando você executar o deploy, se ocorrer o erro "Error updating application null (Error parsing xs-security.json data: Inconsistent xs-security.json: Invalid xsappname ABC. May only include characters 'a'-'z', 'A'-'Z', '0'-'9', '_', '-', '', and '/'.)", você deve corrigir o parâmetro "xsappname" no arquivo mta.yaml, exemplo:
+
+mta.yaml
+
+Antes
+```yaml
+xsappname: namespacemeuapp-${org}-${space}
+```
+
+Depois (remova os textos que contém os caracteres não permitidos, os textos podem vir de variáveis ou fixos).  
+No exemplo, deixei somente o namepace e o nome do app, sem pontos, traços, barras etc.
+```yaml
+xsappname: namespacemeuapp
+```
+
+Após salvar o arquivo, faça o build e o deploy novamente.
+
 ## Outros problemas
 Caso encontre outros problemas não descritos aqui, tente usar várias IAs (uma de cada vez) para tentar resolver os erros
