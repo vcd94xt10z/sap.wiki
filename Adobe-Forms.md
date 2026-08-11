@@ -40,6 +40,11 @@ Programas para testar
 * FP_TEST_00
 * FP_PDF_TEST_00
 
+## Problemas conhecidos / Bugs
+Quando for criar seus forms, alguns bugs podem ocorrer no processo
+- Para inserir uma tabela no formulário a partir de uma tabela interna, simplesmente arraste ela para o formulário, não é necessário mexer em nada para que ela funcione, inclusive, ela vai gerar páginas automaticamente conforme mais linhas a tabela tem! As vezes você arrasta e não funciona. Nesse caso, tente novamente, feche e abre o editor, reinicia o PC etc.
+- Quando você alterna em abas, a largura das células de uma tabela simplesmente diminui sem mexer em nada! Nesses casos, basta dar um control Z, evite de ficar mudando de abas dentro do editor sem necessidade.
+
 ## Resumo On Premise x Cloud
 Para criar um Adobe Forms, você só precisa do editor que é o Adobe LiveCycle Designer, independente se é ambiente on premise com SAP GUI ou Public Cloud, sem SAP GUI. A única coisa que você precisa é do arquivo .xdp gerado, com esse arquivo você tem dois caminhos:
 - Fazer upload na transação SFP (quando o SAP GUI esta disponível)
