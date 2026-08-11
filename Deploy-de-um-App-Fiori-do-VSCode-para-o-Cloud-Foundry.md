@@ -90,9 +90,10 @@ mbt build
 ```
 
 ## Deploy
-O build vai gerar um arquivo ".mtar", para fazer o deploy, entre no diretório "mta_archives" e execute
+O build vai gerar um arquivo ".mtar", para fazer o deploy, entre no raiz do projeto e execute. Nos meus testes, entrei no diretório "mta_archives" e executei o comando lá dentro, deu erro. Não tenho certeza se isso pode ter causado o problema mas por via das dúvidas, execute o comando somente na raiz do projeto!
+
 ```shell
-cf deploy mta_archives\seu-arquivo.mtar
+cf deploy .\mta_archives\seu-arquivo.mtar
 ```
 
 ## Outros problemas
