@@ -87,17 +87,17 @@ Porém, para garantir a sua chave (de negócio), um indice único é criado no b
 
 ## Expor as CBOs no BTP
 
-É necessário que as destinations abaixo estejam corretamente configuradas no BTP antes de qualquer coisa
-s4-cdm3-110: Importação dos objetos S/4 via CDM3 - Design-time do Content Provider
-s4-runtime-110: Runtime dos apps remotos do S/4 no Build Work Zone
+É necessário que as destinations abaixo estejam corretamente configuradas no BTP antes de qualquer coisa:  
+* s4-cdm3-110: Importação dos objetos S/4 via CDM3 - Design-time do Content Provider
+* s4-runtime-110: Runtime dos apps remotos do S/4 no Build Work Zone
 
-No ambiente S4/HANA On Premise
+No ambiente S4/HANA On Premise  
 * Acesse a transação /UI2/CDM3_EXP_SCOPE
 * Escolha versão 1, informe as roles e clique no botão "Preview Content"
 * Revise as informações
 * Clique no botão "Expose Content"
 
-No BTP (Build Work Zone)
+No BTP (Build Work Zone)  
 * Acessar Channel Manager no Site Manager do SAP Build Work Zone
 * Abrir o Content Provider
 * Executar Refresh/Update e aguardar o status Updated
