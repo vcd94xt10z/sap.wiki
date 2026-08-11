@@ -1,0 +1,87 @@
+## Pré requisitos
+
+### 1) Node
+A versão do Node.js deve estar 18 ou 20, recebi erros em versões superiores.   
+Recomendo baixar o nvm para poder alternar as vesões no Node com facilidade caso necessário
+```shell
+https://github.com/coreybutler/nvm-windows/releases
+```
+
+Depois do nvm instalado, você pode baixar e usar a versão 20
+```shell
+nvm install 20
+nvm use 20
+```
+
+### 2) Cloud Foundry CLI  
+Baixe
+```shell
+https://github.com/cloudfoundry/cli/wiki/V8-CLI-Installation-Guide#installers-and-compressed-binaries  
+```
+
+Instale
+```shell
+cf8_installer.exe
+```
+
+Confirme
+```shell
+cf --help
+```
+
+### 3) MultiApps Cloud Foundry CLI Plugin
+
+Baixe e instale
+```shell
+cf install-plugin multiapps -r CF-Community
+```
+
+Verifique
+```shell
+cf plugins
+```
+
+### 4) Cloud MTA Build Tool 
+```shell
+npm install -g mbt
+```
+
+Verifique
+```shell
+mbt --version
+```
+
+### 5) Make
+O Cloud MTA Build Tool exige GNU Make 4.2.1 ou posterior no Windows.   
+
+Para instalar a versão atualizada do Make, só consegui usando o Chocolatey, que é um gerenciador de pacotes
+```shell
+https://chocolatey.org/install
+```
+
+Após instalar, execute
+```shell
+choco install make
+```
+
+Verifique
+```shell
+make --version 
+```
+
+## Gerando o arquivo
+Ao criar o projeto no VSCode, escolha deploy no Cloud Foundry e informe o nome da destination, não precisa mexer no Add Router Module.
+
+O arquivo "mta.yaml" deve estar presente na raiz do projeto para seguir os próximos passos.
+
+## Build
+Para gerar o build
+```shell
+mbt build
+```
+
+## Deploy
+O build vai gerar um arquivo ".mtar", para fazer o deploy, entre no diretório "mta_archives" e execute
+```shell
+cf deploy seu-arquivo.mtar
+```
