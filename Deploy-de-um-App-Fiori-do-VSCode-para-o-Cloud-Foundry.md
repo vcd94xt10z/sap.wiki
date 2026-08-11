@@ -43,11 +43,13 @@ cf plugins
 
 ### 4) Cloud MTA Build Tool 
 ```shell
+npm install -g mta
 npm install -g mbt
 ```
 
 Verifique
 ```shell
+mta --version
 mbt --version
 ```
 
