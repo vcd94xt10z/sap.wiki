@@ -1,3 +1,6 @@
+## Pré-requisitos
+Instalar o Node.js e o NPM.  
+
 Para se comunicar com o ERP SAP, seja ECC ou S4 usando ADT, use o projeto
 https://github.com/DassianInc/dassian-adt
 
@@ -54,6 +57,28 @@ Preencha o formulário conforme exemplo:
 * Working directory: C:\Database\Workspace\VisualCode\dassian-adt
 
 ## Gemini
+O Gemini não possui aplicativo no Windows, mas podemos usar o Gemini CLI para fazer a mesma coisa em linha de comando.
+
+```bash
+npm install -g @google/gemini-cli
+```
+
+Configure a Chave de API do Gemini, obtenha uma chave no Google AI Studio e defina no seu terminal:
+```bash
+# powershell
+$env:GEMINI_API_KEY="sua_chave_api_aqui"
+
+# Adicione o seu MCP
+gemini mcp add --scope user sap-mcp node "C:\MCPServers\dassian-adt\dist\mcp.js"
+
+# Liste os MCPs para confirmar que deu certo
+gemini mcp list
+
+# Inicia o Gemini CLI
+gemini
+```
+
+Após abrir o CLI, é só pedir algo do ambiente SAP via linha de comando
 
 ## Como usar
 Sempre use o aplicativo local do Windows para desenvolver e não o site da IA, pois você precisa ter acesso ao servidor SAP da sua rede local. 
