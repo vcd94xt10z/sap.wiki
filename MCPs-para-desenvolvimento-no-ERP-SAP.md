@@ -44,10 +44,21 @@ e adicione esse código no final do JSON
 ```
 
 ## ChatGTP
+Ao abrir o App do ChatGTP, use o Codex, somente nele você conseguirá usar o MCP.
+* No Codex, clique no usuário > Settings > Pesquise por "MCP" e vá em "Plugins".
+* Clique no botão "Add" e depois em "Add MCP Server"  
+
+Preencha o formulário conforme exemplo:
+* Command to launch: C:\Program Files\nodejs\node.exe
+* Arguments: C:\MCPServers\dassian-adt\dist\index.js
+* Working directory: C:\Database\Workspace\VisualCode\dassian-adt
 
 ## Gemini
 
 ## Como usar
+Sempre use o aplicativo local do Windows para desenvolver e não o site da IA, pois você precisa ter acesso ao servidor SAP da sua rede local. 
+Exemplo, se você precisa de VPN para acessar o SAP do cliente, primeiro conecte. Assim, a IA conseguirá acessar também.   
+
 Após configurar, nos prompts referencie o ambiente que deseja usar, exemplo
 ```bash
 No ambiente SAP NPL-DEV, crie o report ZTESTE1 no pacote $TMP para escrever na tela "Hello World"
