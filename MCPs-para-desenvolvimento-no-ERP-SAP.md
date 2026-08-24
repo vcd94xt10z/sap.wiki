@@ -42,3 +42,13 @@ e adicione esse código no final do JSON
     }
   }
 ```
+
+## ChatGTP
+
+## Gemini
+
+## Como usar
+Após configurar, nos prompts referencie o ambiente que deseja usar, exemplo
+```bash
+No ambiente SAP NPL-DEV, crie o report ZTESTE1 no pacote $TMP para escrever na tela "Hello World"
+```
