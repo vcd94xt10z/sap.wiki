@@ -13,7 +13,7 @@ npm run build
 
 Veja no README.md com configura o arquivo para informar o IP/Nome do ambiente, usuário, senha etc.
 
-## Claude
+## Claude (Testado OK)
 Localize o arquivo de configuração no menu Usuário > Configurações > Desenvolvedor > Editar Config
 e adicione esse código no final do JSON
 
@@ -48,7 +48,7 @@ e adicione esse código no final do JSON
 
 Caso queira desenvolver o aplicativo Fiori no Visual Studio, é só instalar o plugin "Desktop Commander" para que o Claude consiga acessar seu disco e ler/gravar arquivos e diretórios. Se for gerar código só no frontend, ele não usará o MCP para acessar o SAP, a não ser que você diga para ele criar por exemplo, uma tela baseado nos campos de uma tabela no backend.
 
-## ChatGTP
+## ChatGTP (Testado OK)
 Ao abrir o App do ChatGTP, use o Codex, somente nele você conseguirá usar o MCP.
 * No Codex, clique no usuário > Settings > Pesquise por "MCP" e vá em "Plugins".
 * Clique no botão "Add" e depois em "Add MCP Server"  
@@ -58,7 +58,7 @@ Preencha o formulário conforme exemplo:
 * Arguments: C:\MCPServers\dassian-adt\dist\index.js
 * Working directory: C:\Database\Workspace\VisualCode\dassian-adt
 
-## Gemini
+## Gemini (Fazer mais testes com múltiplos ambientes)
 O Gemini não possui aplicativo no Windows, mas podemos usar o Gemini CLI para fazer a mesma coisa em linha de comando.
 
 ```bash
@@ -66,6 +66,7 @@ npm install -g @google/gemini-cli
 ```
 
 Configure a Chave de API do Gemini, obtenha uma chave no Google AI Studio e defina no seu terminal:
+
 ```bash
 # powershell
 $env:GEMINI_API_KEY="sua_chave_api_aqui"
@@ -91,7 +92,8 @@ Após abrir o CLI, é só pedir algo do ambiente SAP via linha de comando
 Sempre use o aplicativo local do Windows para desenvolver e não o site da IA, pois você precisa ter acesso ao servidor SAP da sua rede local. 
 Exemplo, se você precisa de VPN para acessar o SAP do cliente, primeiro conecte. Assim, a IA conseguirá acessar também.   
 
-Após configurar, nos prompts referencie o ambiente que deseja usar, exemplo
+Após configurar, nos prompts referencie o ambiente que deseja usar, exemplo:
+
 ```bash
 No ambiente SAP NPL-DEV, crie o report ZTESTE1 no pacote $TMP para escrever na tela "Hello World"
 ```
