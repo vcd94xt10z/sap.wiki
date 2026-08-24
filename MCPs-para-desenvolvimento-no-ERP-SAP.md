@@ -70,8 +70,13 @@ Configure a Chave de API do Gemini, obtenha uma chave no Google AI Studio e defi
 # powershell
 $env:GEMINI_API_KEY="sua_chave_api_aqui"
 
-# Adicione o seu MCP
-gemini mcp add --scope user sap-mcp node "C:\MCPServers\dassian-adt\dist\mcp.js"
+# adicione uma entrada usando as configurações do arquivo .env na raiz do projeto
+gemini mcp add --scope user sap-mcp node "C:\Users\diasv\Desktop\sap-mcp\mcp.js"
+
+# Adicione uma entrada para cada ambiente SAP, exemplo
+
+# DEV
+gemini mcp add --scope user NPL-DEV node "C:\MCPServers\dassian-adt\dist\mcp.js" --env SAP_URL="https://192.168.0.20:44300" --env SAP_USER="developer" --env SAP_PASSWORD="Down1oad" --env SAP_CLIENT="001"
 
 # Liste os MCPs para confirmar que deu certo
 gemini mcp list
