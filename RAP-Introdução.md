@@ -15,6 +15,12 @@ Caso você tenha algum requisito que o RAP Padrão não te atende, você pode cr
 
 Caso pode publicar uma aplicação RAP e gerar uma aplicação Fiori Elements em cima dela.
 
+# Problemas conhecidos
+* Você não pode dar COMMIT / ROLLBACK dentro de classes RAP, a não ser que seja aqueles comandos específicos do EML, pode pode contornar isso se chamar um módulo de função com destination NONE.
+* Sempre que tiver alguma coisa que não esteja funcionando dentro do RAP, teste fora do RAP, por exemplo, crie um report e teste o código pelo SAP GUI. Se funcionar, quer dizer que é uma limitação do RAP, principalmente para coisas antigas, exemplo: chamadas de AdobeForms
+* Qualquer comando ou instrução que remeta ao SAP GUI, telas, etc, não funciona no RAP
+* Você sempre pode usar soluções de contorno caso algo não funcione no RAP, chamando funções com destination NONE, chamar em background etc.
+
 # Consumo
 Você tem duas formas de consumir os objetos de negócio
 - Criando um serviço oData
