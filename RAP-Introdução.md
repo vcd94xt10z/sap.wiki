@@ -20,6 +20,7 @@ Caso pode publicar uma aplicação RAP e gerar uma aplicação Fiori Elements em
 * Sempre que tiver alguma coisa que não esteja funcionando dentro do RAP, teste fora do RAP, por exemplo, crie um report e teste o código pelo SAP GUI. Se funcionar, quer dizer que é uma limitação do RAP, principalmente para coisas antigas, exemplo: chamadas de AdobeForms
 * Qualquer comando ou instrução que remeta ao SAP GUI, telas, etc, não funciona no RAP
 * Você sempre pode usar soluções de contorno caso algo não funcione no RAP, chamando funções com destination NONE, chamar em background etc.
+* Para chamar um Adobe Forms dentro do RAP, tive que chamar uma função com destination NONE, não esqueça de habilitar o flag de chamadas remotas, depois criei um report que gera o PDF e coloca o xstring na memória compartilhada, depois na função pega os dados (IMPORT/EXPORT) e retorna pro RAP. Testei várias formas diferentes, a única que funcionou foi essa (RAP -> Função remota com destination NONE -> Submit que joga os dados na memória compartilhada (IMPORT/EXPORT)
 
 # Consumo
 Você tem duas formas de consumir os objetos de negócio
