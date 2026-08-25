@@ -185,6 +185,40 @@ CLASS zcl_call_ads_api IMPLEMENTATION
 ENDCLASS.
 ```
 
+## Problemas conhecidos
+Para chamar um Adobe Forms dentro do RAP, tive que chamar uma função com destination NONE, não esqueça de habilitar o flag de chamadas remotas, depois criei um report que gera o PDF e coloca o xstring na memória compartilhada, depois na função pega os dados (IMPORT/EXPORT) e retorna pro RAP. Testei várias formas diferentes, a única que funcionou foi essa (RAP -> Função remota com destination NONE -> Submit que joga os dados na memória compartilhada (IMPORT/EXPORT)
+
+Função com DESTINATION NONE e o flag de acesso remoto
+```abap
+FREE MEMORY ID 'ZMEMORIA1'.
+
+  SUBMIT zreport1
+    WITH p_codigo = '123'
+    AND RETURN.
+
+  IMPORT ev_xstring ev_filename ev_sucesso et_mensagens
+    FROM MEMORY ID 'ZMEMORIA1'.
+```
+
+REPORT
+```abap
+REPORT zreport1.
+
+PARAMETERS p_codigo TYPE zcodigo.
+
+START-OF-SELECTION.
+
+  DATA: ev_xstring   TYPE xstring,
+        ev_filename  TYPE string,
+        ev_sucesso   TYPE abap_boolean,
+        et_mensagens TYPE bapiret2_t.
+
+   " colocar o código do Adobe Forms, gerar o PDF e pegar o xstring
+
+  EXPORT ev_xstring ev_filename ev_sucesso et_mensagens
+    TO MEMORY ID 'ZMEMORIA1'.
+```
+
 ## End of support
 Application Server Java within SAP NetWeaver 7.50 will be supported in mainstream maintenance to end of 2027.  
 Extended maintenance will be offered until end of 2030.  
