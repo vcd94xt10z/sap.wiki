@@ -96,6 +96,46 @@ O build vai gerar um arquivo ".mtar", para fazer o deploy, entre no raiz do proj
 cf deploy .\mta_archives\seu-arquivo.mtar
 ```
 
+## App desatualizado mesmo após re-deploy
+Se você fez uma alteração no App, fez build e deploy, limpou o cache do navegador e mesmo assim seu App no Build WorkZone aparece desatualizado, faça o procedimento.
+No seu arquivo manifest.json, suba uma versão do sap.app.applicationVersion.version, exemplo
+
+Mude disso
+```json
+{
+  "_version": "1.60.0",
+  "sap.app": {
+    "id": "meuapp",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    ...
+```
+
+Para isso
+```json
+{
+  "_version": "1.60.0",
+  "sap.app": {
+    "id": "meuapp",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.2"
+    },
+    ...
+```
+
+Depois entre no Build WorkZone, entre no "Channel Manager", na linha do "HTML5 Apps" clique no botão "Update Content", aquele com o circulo de setas.
+
+<img width="602" height="259" alt="image" src="https://github.com/user-attachments/assets/340c8c29-6592-468c-ad57-81ec195c4d5f" />  
+
+<img width="139" height="151" alt="image" src="https://github.com/user-attachments/assets/31678903-db22-460e-b173-f142bf1d9b9d" />
+
+Após isso, pode entrar no App novamente que estará atualizado!
+
 ## Error parsing xs-security.json data: Inconsistent xs-security.json: Invalid xsappname
 
 Quando você executar o deploy, se ocorrer o erro "Error updating application null (Error parsing xs-security.json data: Inconsistent xs-security.json: Invalid xsappname ABC. May only include characters 'a'-'z', 'A'-'Z', '0'-'9', '_', '-', '', and '/'.)", você deve corrigir o parâmetro "xsappname" no arquivo mta.yaml, exemplo:
