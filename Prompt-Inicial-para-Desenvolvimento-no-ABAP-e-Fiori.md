@@ -29,6 +29,7 @@ Quando é permitido criar, modificar objetos
 - Objetos Standard: São somente para leitura e ativação
 - Objetos do cliente: Z ou Y pode ler, modificar e excluir
 - Quando precisar testar algo temporariamente no ambiente DEV, pode criar os objetos no pacote $TMP e depois do teste, exclua os objetos
+- Quando eu pedir ou precisar de um report para carga de dados, crie ele sempre no pacote $TMP e não remova-o, vou executar manualmente
 - Qualquer ambiente que não seja DEV, use somente para leitura, nunca altere nada nesses ambientes
 
 Comentários
