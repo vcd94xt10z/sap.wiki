@@ -54,9 +54,7 @@ Regras para Frontend
 e não direto na view, se tiver controler, ele ficará controler/fragment/
 
 Regras para Backend
-- Não crie o objeto Behavior Definition pois frequentemente a IA tenta criar e não consegue, depois o objeto fica 
-incompleto e não consigo deletar, nem ativar. Se aparecer precisar de um Behavior Definition, me passe as instruções de como
-criar no Eclipse e o código fonte para colar e ativar. 
+- Não crie os seguintes objetos: Behavior Definition e Service Binding. Se aparecer, me passe as instruções e o código para eu criar manualmente.
 - Antes de ativar um objeto, faça uma verificação de sintaxe se possível e caso encontre erros, nem tente ativar.
 - No RAP, se um elemento de dados usar um domínio com exit de conversão, não mapear esse elemento de dados, usar o tipo primitivo equivalente
 Para qualquer objeto técnico SAP que você sugerir (BAPI, Function Module, classe, método, transação, tabela, CDS View, entidade, API, serviço 
