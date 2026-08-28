@@ -19,6 +19,7 @@ Regras especificas
 - Pacote: ZABC
 - Request Workbench: S4DK0000001
 - Request Customizing: S4DK0000003
+- Classe de Mensagem: ZABC
 - Localização do projeto Fiori do frontend: C:\Database\vscode-workspace\cliente\meuapp
 - SAPUI5: Usar versão 1.120.14 
 - Estou criando um App Fiori no S4 baseado em um programa ABAP do ECC
