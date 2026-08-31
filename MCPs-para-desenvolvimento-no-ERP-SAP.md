@@ -48,6 +48,12 @@ e adicione esse código no final do JSON
 
 Caso queira desenvolver o aplicativo Fiori no Visual Studio, é só instalar o plugin "Desktop Commander" para que o Claude consiga acessar seu disco e ler/gravar arquivos e diretórios. Se for gerar código só no frontend, ele não usará o MCP para acessar o SAP, a não ser que você diga para ele criar por exemplo, uma tela baseado nos campos de uma tabela no backend.
 
+## Claude (Plugins, conectores, skills etc)
+* Desktop Commander
+* SAPUI5 MCP Server
+* SAP Fiori MCP Server
+* Playwright
+
 ## ChatGTP (Testado OK)
 Ao abrir o App do ChatGTP, use o Codex, somente nele você conseguirá usar o MCP.
 * No Codex, clique no usuário > Settings > Pesquise por "MCP" e vá em "Plugins".
