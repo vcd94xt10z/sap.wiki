@@ -103,3 +103,8 @@ Após configurar, nos prompts referencie o ambiente que deseja usar, exemplo:
 ```bash
 No ambiente SAP NPL-DEV, crie o report ZTESTE1 no pacote $TMP para escrever na tela "Hello World"
 ```
+
+## Comunicação com o SAP
+A comunicação do ADT é feita via HTTP. A IDE Eclipse usa ADT para se comunicar, portanto, a idéia era monitorar a rede usando proxys nas URIs "/sap/bc/adt" para entender o que o Eclipse enviar e recebe do SAP para cada solicitação como criar pacote, requests, programa etc. Após vários debugs e traces, percebi que em nenhum momento, o Eclipse fazia requisições para o SAP, causando estranheza. Após conversar com a IA sobre, encontramos um módulo de função que fazia as requisições indiretamente usando RFC. A partir desse ponto, tudo ficou mais claro e após colocar um break point externo, consegui finalmente debugar tudo que o Eclipse fazia "por baixo dos panos".
+
+O módulo de função em questão é esse "SADT_REST_RFC_ENDPOINT".
